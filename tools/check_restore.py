@@ -76,7 +76,7 @@ def check_required():
 
 
 # MixCut 里用到、必须有文件声明的类型（上次上传漏掉过）
-REQUIRED_TYPES = ["WindowsFeishuCredential"]
+REQUIRED_TYPES = ["WindowsFeishuCredential", "FeishuSecretStore"]
 
 
 def check_csharp():
