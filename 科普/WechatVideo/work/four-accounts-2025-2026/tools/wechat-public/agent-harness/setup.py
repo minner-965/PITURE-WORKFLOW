@@ -1,0 +1,2 @@
+from setuptools import setup, find_namespace_packages
+setup(name='cli-anything-wechat-public',version='0.1.0',description='Headless WeChat public article and verified local archive harness',packages=find_namespace_packages(include=['cli_anything.*']),include_package_data=True,package_data={'cli_anything.wechat_public':['skills/SKILL.md']},python_requires='>=3.10',install_requires=['click>=8','prompt-toolkit>=3','beautifulsoup4==4.13.5','tzdata==2026.2'],entry_points={'console_scripts':['cli-anything-wechat-public=cli_anything.wechat_public.wechat_public_cli:main']})

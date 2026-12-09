@@ -1,0 +1,332 @@
+{
+  "time": "2026-11-30T22:40:15",
+  "resources": [
+    {
+      "name": "studio.py",
+      "source_sha256": "5bddd04f0eb42a2cb1cd3eae5f4aa5a8bb6ab822de0ef53984f7dc46941c45a3",
+      "targets": [
+        {
+          "path": "F:\\codex\\WHFactory\\project\\work\\mixcut-windows-main\\src\\MixCut\\Resources\\Brand\\studio.py",
+          "sha256": "2ebba5c2277afb353aa1b5411f041afe08aef52b148af89ab17b456a6ec92a04",
+          "same": false
+        },
+        {
+          "path": "F:\\codex\\矩阵制片\\程序\\MixCut\\Resources\\Brand\\studio.py",
+          "sha256": "2ebba5c2277afb353aa1b5411f041afe08aef52b148af89ab17b456a6ec92a04",
+          "same": false
+        },
+        {
+          "path": "F:\\codex\\WHFactory\\project\\work\\mixcut-windows-main\\publish\\Resources\\Brand\\studio.py",
+          "sha256": "2ebba5c2277afb353aa1b5411f041afe08aef52b148af89ab17b456a6ec92a04",
+          "same": false
+        }
+      ]
+    },
+    {
+      "name": "render.py",
+      "source_sha256": "719e0b47ffefa1e3ed439f9c02c4ccc0d34ec7225302431c74469cd2a0b34b75",
+      "targets": [
+        {
+          "path": "F:\\codex\\WHFactory\\project\\work\\mixcut-windows-main\\src\\MixCut\\Resources\\Brand\\render.py",
+          "sha256": "719e0b47ffefa1e3ed439f9c02c4ccc0d34ec7225302431c74469cd2a0b34b75",
+          "same": true
+        },
+        {
+          "path": "F:\\codex\\矩阵制片\\程序\\MixCut\\Resources\\Brand\\render.py",
+          "sha256": "719e0b47ffefa1e3ed439f9c02c4ccc0d34ec7225302431c74469cd2a0b34b75",
+          "same": true
+        },
+        {
+          "path": "F:\\codex\\WHFactory\\project\\work\\mixcut-windows-main\\publish\\Resources\\Brand\\render.py",
+          "sha256": "719e0b47ffefa1e3ed439f9c02c4ccc0d34ec7225302431c74469cd2a0b34b75",
+          "same": true
+        }
+      ]
+    },
+    {
+      "name": "matching.py",
+      "source_sha256": "e13208b44baf441a834fe51e9a3b5d683667f78940646cde719a71123257ae81",
+      "targets": [
+        {
+          "path": "F:\\codex\\WHFactory\\project\\work\\mixcut-windows-main\\src\\MixCut\\Resources\\Brand\\matching.py",
+          "sha256": "e13208b44baf441a834fe51e9a3b5d683667f78940646cde719a71123257ae81",
+          "same": true
+        },
+        {
+          "path": "F:\\codex\\矩阵制片\\程序\\MixCut\\Resources\\Brand\\matching.py",
+          "sha256": "e13208b44baf441a834fe51e9a3b5d683667f78940646cde719a71123257ae81",
+          "same": true
+        },
+        {
+          "path": "F:\\codex\\WHFactory\\project\\work\\mixcut-windows-main\\publish\\Resources\\Brand\\matching.py",
+          "sha256": "e13208b44baf441a834fe51e9a3b5d683667f78940646cde719a71123257ae81",
+          "same": true
+        }
+      ]
+    },
+    {
+      "name": "network_shots.py",
+      "source_sha256": "34a5ccc117a4094ae1d32328c2a68d819c58631258947aee40c18b0559cbdb4f",
+      "targets": [
+        {
+          "path": "F:\\codex\\WHFactory\\project\\work\\mixcut-windows-main\\src\\MixCut\\Resources\\Brand\\network_shots.py",
+          "sha256": "34a5ccc117a4094ae1d32328c2a68d819c58631258947aee40c18b0559cbdb4f",
+          "same": true
+        },
+        {
+          "path": "F:\\codex\\矩阵制片\\程序\\MixCut\\Resources\\Brand\\network_shots.py",
+          "sha256": "34a5ccc117a4094ae1d32328c2a68d819c58631258947aee40c18b0559cbdb4f",
+          "same": true
+        },
+        {
+          "path": "F:\\codex\\WHFactory\\project\\work\\mixcut-windows-main\\publish\\Resources\\Brand\\network_shots.py",
+          "sha256": "34a5ccc117a4094ae1d32328c2a68d819c58631258947aee40c18b0559cbdb4f",
+          "same": true
+        }
+      ]
+    },
+    {
+      "name": "v2_video.py",
+      "source_sha256": "830c6517dd567f7db5ec3c0dac114434459448014113d41130cad6b64833b046",
+      "targets": [
+        {
+          "path": "F:\\codex\\WHFactory\\project\\work\\mixcut-windows-main\\src\\MixCut\\Resources\\Brand\\v2_video.py",
+          "sha256": "830c6517dd567f7db5ec3c0dac114434459448014113d41130cad6b64833b046",
+          "same": true
+        },
+        {
+          "path": "F:\\codex\\矩阵制片\\程序\\MixCut\\Resources\\Brand\\v2_video.py",
+          "sha256": "830c6517dd567f7db5ec3c0dac114434459448014113d41130cad6b64833b046",
+          "same": true
+        },
+        {
+          "path": "F:\\codex\\WHFactory\\project\\work\\mixcut-windows-main\\publish\\Resources\\Brand\\v2_video.py",
+          "sha256": "830c6517dd567f7db5ec3c0dac114434459448014113d41130cad6b64833b046",
+          "same": true
+        }
+      ]
+    },
+    {
+      "name": "factory_replenish.py",
+      "source_sha256": "0c713afd6b7a446d8a95cd80d623dfb9e51c4a18b265ef673f49c977cd94ca7f",
+      "targets": [
+        {
+          "path": "F:\\codex\\WHFactory\\project\\work\\mixcut-windows-main\\src\\MixCut\\Resources\\Brand\\factory_replenish.py",
+          "sha256": "0c713afd6b7a446d8a95cd80d623dfb9e51c4a18b265ef673f49c977cd94ca7f",
+          "same": true
+        },
+        {
+          "path": "F:\\codex\\矩阵制片\\程序\\MixCut\\Resources\\Brand\\factory_replenish.py",
+          "sha256": "0c713afd6b7a446d8a95cd80d623dfb9e51c4a18b265ef673f49c977cd94ca7f",
+          "same": true
+        },
+        {
+          "path": "F:\\codex\\WHFactory\\project\\work\\mixcut-windows-main\\publish\\Resources\\Brand\\factory_replenish.py",
+          "sha256": "0c713afd6b7a446d8a95cd80d623dfb9e51c4a18b265ef673f49c977cd94ca7f",
+          "same": true
+        }
+      ]
+    },
+    {
+      "name": "factory_auto.py",
+      "source_sha256": "4d6ab02947514a7dd8f3dd2042e2af9a929f56f9187df6ceb4d900a805d73e38",
+      "targets": [
+        {
+          "path": "F:\\codex\\WHFactory\\project\\work\\mixcut-windows-main\\src\\MixCut\\Resources\\Brand\\factory_auto.py",
+          "sha256": "4d6ab02947514a7dd8f3dd2042e2af9a929f56f9187df6ceb4d900a805d73e38",
+          "same": true
+        },
+        {
+          "path": "F:\\codex\\矩阵制片\\程序\\MixCut\\Resources\\Brand\\factory_auto.py",
+          "sha256": "4d6ab02947514a7dd8f3dd2042e2af9a929f56f9187df6ceb4d900a805d73e38",
+          "same": true
+        },
+        {
+          "path": "F:\\codex\\WHFactory\\project\\work\\mixcut-windows-main\\publish\\Resources\\Brand\\factory_auto.py",
+          "sha256": "4d6ab02947514a7dd8f3dd2042e2af9a929f56f9187df6ceb4d900a805d73e38",
+          "same": true
+        }
+      ]
+    },
+    {
+      "name": "factory_batch.py",
+      "source_sha256": "ad28209d495088150a26c1fa76b1ffed01684f6629ac6749e8771f8163e85f6e",
+      "targets": [
+        {
+          "path": "F:\\codex\\WHFactory\\project\\work\\mixcut-windows-main\\src\\MixCut\\Resources\\Brand\\factory_batch.py",
+          "sha256": "ad28209d495088150a26c1fa76b1ffed01684f6629ac6749e8771f8163e85f6e",
+          "same": true
+        },
+        {
+          "path": "F:\\codex\\矩阵制片\\程序\\MixCut\\Resources\\Brand\\factory_batch.py",
+          "sha256": "ad28209d495088150a26c1fa76b1ffed01684f6629ac6749e8771f8163e85f6e",
+          "same": true
+        },
+        {
+          "path": "F:\\codex\\WHFactory\\project\\work\\mixcut-windows-main\\publish\\Resources\\Brand\\factory_batch.py",
+          "sha256": "ad28209d495088150a26c1fa76b1ffed01684f6629ac6749e8771f8163e85f6e",
+          "same": true
+        }
+      ]
+    },
+    {
+      "name": "factory_title.py",
+      "source_sha256": "1d9e155356ddac8a868a056cc5916d21b675b80cb98a9004176e485d0aa1a61c",
+      "targets": [
+        {
+          "path": "F:\\codex\\WHFactory\\project\\work\\mixcut-windows-main\\src\\MixCut\\Resources\\Brand\\factory_title.py",
+          "sha256": "1d9e155356ddac8a868a056cc5916d21b675b80cb98a9004176e485d0aa1a61c",
+          "same": true
+        },
+        {
+          "path": "F:\\codex\\矩阵制片\\程序\\MixCut\\Resources\\Brand\\factory_title.py",
+          "sha256": "1d9e155356ddac8a868a056cc5916d21b675b80cb98a9004176e485d0aa1a61c",
+          "same": true
+        },
+        {
+          "path": "F:\\codex\\WHFactory\\project\\work\\mixcut-windows-main\\publish\\Resources\\Brand\\factory_title.py",
+          "sha256": "1d9e155356ddac8a868a056cc5916d21b675b80cb98a9004176e485d0aa1a61c",
+          "same": true
+        }
+      ]
+    },
+    {
+      "name": "factory_shot_smoothing.py",
+      "source_sha256": "b12bfd44fa53b6c6072dd309ef7e507bb7541b66557b7df1f332ae69aa6604e8",
+      "targets": [
+        {
+          "path": "F:\\codex\\WHFactory\\project\\work\\mixcut-windows-main\\src\\MixCut\\Resources\\Brand\\factory_shot_smoothing.py",
+          "sha256": "b12bfd44fa53b6c6072dd309ef7e507bb7541b66557b7df1f332ae69aa6604e8",
+          "same": true
+        },
+        {
+          "path": "F:\\codex\\矩阵制片\\程序\\MixCut\\Resources\\Brand\\factory_shot_smoothing.py",
+          "sha256": "b12bfd44fa53b6c6072dd309ef7e507bb7541b66557b7df1f332ae69aa6604e8",
+          "same": true
+        },
+        {
+          "path": "F:\\codex\\WHFactory\\project\\work\\mixcut-windows-main\\publish\\Resources\\Brand\\factory_shot_smoothing.py",
+          "sha256": "b12bfd44fa53b6c6072dd309ef7e507bb7541b66557b7df1f332ae69aa6604e8",
+          "same": true
+        }
+      ]
+    },
+    {
+      "name": "factory_planner.py",
+      "source_sha256": "e222ff236dd955cdfdfa4f931b1e228229b24efdc1299fc4790aa251b779b6b5",
+      "targets": [
+        {
+          "path": "F:\\codex\\WHFactory\\project\\work\\mixcut-windows-main\\src\\MixCut\\Resources\\Brand\\factory_planner.py",
+          "sha256": "e222ff236dd955cdfdfa4f931b1e228229b24efdc1299fc4790aa251b779b6b5",
+          "same": true
+        },
+        {
+          "path": "F:\\codex\\矩阵制片\\程序\\MixCut\\Resources\\Brand\\factory_planner.py",
+          "sha256": "e222ff236dd955cdfdfa4f931b1e228229b24efdc1299fc4790aa251b779b6b5",
+          "same": true
+        },
+        {
+          "path": "F:\\codex\\WHFactory\\project\\work\\mixcut-windows-main\\publish\\Resources\\Brand\\factory_planner.py",
+          "sha256": "e222ff236dd955cdfdfa4f931b1e228229b24efdc1299fc4790aa251b779b6b5",
+          "same": true
+        }
+      ]
+    },
+    {
+      "name": "factory_owned_replenish.py",
+      "source_sha256": "0f016b6d3a8b4d43a1cc3afa0fa2bd557bbac09a60aaaf19ff70944c9f9862c2",
+      "targets": [
+        {
+          "path": "F:\\codex\\WHFactory\\project\\work\\mixcut-windows-main\\src\\MixCut\\Resources\\Brand\\factory_owned_replenish.py",
+          "sha256": "0f016b6d3a8b4d43a1cc3afa0fa2bd557bbac09a60aaaf19ff70944c9f9862c2",
+          "same": true
+        },
+        {
+          "path": "F:\\codex\\矩阵制片\\程序\\MixCut\\Resources\\Brand\\factory_owned_replenish.py",
+          "sha256": "0f016b6d3a8b4d43a1cc3afa0fa2bd557bbac09a60aaaf19ff70944c9f9862c2",
+          "same": true
+        },
+        {
+          "path": "F:\\codex\\WHFactory\\project\\work\\mixcut-windows-main\\publish\\Resources\\Brand\\factory_owned_replenish.py",
+          "sha256": "0f016b6d3a8b4d43a1cc3afa0fa2bd557bbac09a60aaaf19ff70944c9f9862c2",
+          "same": true
+        }
+      ]
+    },
+    {
+      "name": "voice_timeline.py",
+      "source_sha256": "729ff8bf22d87c59bf6e6466c8d080dc60d736e943a64a5e3492dc0490c0ec0f",
+      "targets": [
+        {
+          "path": "F:\\codex\\WHFactory\\project\\work\\mixcut-windows-main\\src\\MixCut\\Resources\\Brand\\voice_timeline.py",
+          "sha256": "729ff8bf22d87c59bf6e6466c8d080dc60d736e943a64a5e3492dc0490c0ec0f",
+          "same": true
+        },
+        {
+          "path": "F:\\codex\\矩阵制片\\程序\\MixCut\\Resources\\Brand\\voice_timeline.py",
+          "sha256": "729ff8bf22d87c59bf6e6466c8d080dc60d736e943a64a5e3492dc0490c0ec0f",
+          "same": true
+        },
+        {
+          "path": "F:\\codex\\WHFactory\\project\\work\\mixcut-windows-main\\publish\\Resources\\Brand\\voice_timeline.py",
+          "sha256": "729ff8bf22d87c59bf6e6466c8d080dc60d736e943a64a5e3492dc0490c0ec0f",
+          "same": true
+        }
+      ]
+    },
+    {
+      "name": "factory_excluded_media.json",
+      "source_sha256": "f12edab0d674e24736c39327c96822175abe0bd506f73c009c5b60310b95cae6",
+      "targets": [
+        {
+          "path": "F:\\codex\\WHFactory\\project\\work\\mixcut-windows-main\\src\\MixCut\\Resources\\Brand\\factory_excluded_media.json",
+          "sha256": "f12edab0d674e24736c39327c96822175abe0bd506f73c009c5b60310b95cae6",
+          "same": true
+        },
+        {
+          "path": "F:\\codex\\矩阵制片\\程序\\MixCut\\Resources\\Brand\\factory_excluded_media.json",
+          "sha256": "f12edab0d674e24736c39327c96822175abe0bd506f73c009c5b60310b95cae6",
+          "same": true
+        },
+        {
+          "path": "F:\\codex\\WHFactory\\project\\work\\mixcut-windows-main\\publish\\Resources\\Brand\\factory_excluded_media.json",
+          "sha256": "f12edab0d674e24736c39327c96822175abe0bd506f73c009c5b60310b95cae6",
+          "same": true
+        }
+      ]
+    },
+    {
+      "name": "factory_excluded_intervals.json",
+      "source_sha256": "92a1be954aede8dc3dbca91cfbafe0f685f6030fc2502e6401df8b073afc15ed",
+      "targets": [
+        {
+          "path": "F:\\codex\\WHFactory\\project\\work\\mixcut-windows-main\\src\\MixCut\\Resources\\Brand\\factory_excluded_intervals.json",
+          "sha256": "92a1be954aede8dc3dbca91cfbafe0f685f6030fc2502e6401df8b073afc15ed",
+          "same": true
+        },
+        {
+          "path": "F:\\codex\\矩阵制片\\程序\\MixCut\\Resources\\Brand\\factory_excluded_intervals.json",
+          "sha256": "92a1be954aede8dc3dbca91cfbafe0f685f6030fc2502e6401df8b073afc15ed",
+          "same": true
+        },
+        {
+          "path": "F:\\codex\\WHFactory\\project\\work\\mixcut-windows-main\\publish\\Resources\\Brand\\factory_excluded_intervals.json",
+          "sha256": "92a1be954aede8dc3dbca91cfbafe0f685f6030fc2502e6401df8b073afc15ed",
+          "same": true
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "日常Resources/Brand studio 在隔离数据库执行 creative-library：41来源、47变体",
+    "实际日常资源目录导入factory_auto/factory_batch/factory_planner/factory_owned_replenish/factory_replenish/factory_title/voice_timeline",
+    "不存在工作区时补镜回退到日常Resources/Brand/content_prototypes，keyword_fetch可导入",
+    "仅在隔离数据库以已排除来源运行打包split_shots，确认范围拦截及依赖导入",
+    "独立发布输出包含voice_timeline、factory_shot_smoothing及4个content_prototypes文件",
+    "dotnet tests 239通过"
+  ],
+  "limitations": [
+    "studio 正由 writing 继续修改，需在其定稿后核对与同步",
+    "回退路径验证未调用在线下载或真实视频渲染，不证明外部下载依赖离线可用"
+  ]
+}

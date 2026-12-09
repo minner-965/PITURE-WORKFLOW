@@ -1,0 +1,34 @@
+{
+  "杨平": {
+    "version": "20261202",
+    "engine": "cosyvoice-cli",
+    "voice_file": "voices/yangping/杨平-新录训练.gguf",
+    "voice_sha256": "45f8b3dfa040db9b713b18a2ee27b8d8963bcf18e83fd3804f36e8735e4dfa29",
+    "base_model": "tools/q8/models/CosyVoice3-2512_Q8_0.gguf",
+    "base_model_sha256": "be133cb6154ca73cd1d213b1c9496def99ba9c1f7c14cd99f6b350af2eb7963d",
+    "tempo": 1.0,
+    "calibration": {
+      "identity": {
+        "engine": "cosyvoice-cli",
+        "voice_sha256": "45f8b3dfa040db9b713b18a2ee27b8d8963bcf18e83fd3804f36e8735e4dfa29",
+        "base_model_sha256": "be133cb6154ca73cd1d213b1c9496def99ba9c1f7c14cd99f6b350af2eb7963d",
+        "tempo": 1.0
+      },
+      "brand_timing_max_seconds": 0.21,
+      "approved_sentence": {
+        "text": "香港万物荟保健食品工厂会逐项留好记录，说清成分风险。",
+        "file": "../../矩阵制片/内容生产数据/整篇成片/20261202-11杨平厂名连读修订/逐句音频/句06.wav",
+        "sha256": "643759f2a696a9f787370e3ab43f1330f12ea7a8e2224a5c29393ec169af370c"
+      }
+    }
+  },
+  "真真": {
+    "version": "20261202",
+    "engine": "cosyvoice-cli",
+    "voice_file": "voices/zhenzhen/20261202-真真.gguf",
+    "voice_sha256": "78aeebb8ad49c08c8f06c8cd1d4b335c130208a33486a0e41f6788aecf7b24a9",
+    "base_model": "tools/q8/models/CosyVoice3-2512_Q8_0.gguf",
+    "base_model_sha256": "be133cb6154ca73cd1d213b1c9496def99ba9c1f7c14cd99f6b350af2eb7963d",
+    "tempo": 1.0
+  }
+}

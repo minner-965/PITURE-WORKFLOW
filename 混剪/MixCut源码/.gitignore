@@ -1,0 +1,56 @@
+# 构建产物
+bin/
+obj/
+artifacts/
+*.user
+
+# Visual Studio
+.vs/
+
+# 发布产物
+publish/
+*.msi
+*.exe
+
+# 本地配置
+*.local.json
+
+# Secrets
+.env
+.env.*
+*.key
+*.pfx
+
+# macOS
+.DS_Store
+*.swp
+*~
+
+# IDE
+.idea/
+*.suo
+*.vsidx
+
+# 内置二进制（从 ffmpeg/whisper 官方分发拷入，不入库）
+src/MixCut/Resources/bin/
+
+# Claude / 工具产物
+.claude/
+CLAUDE.local.md
+docs/superpowers/specs/*.draft.md
+
+# UI 优化临时截图/脚本（本地，不入库）
+.uiwork/
+
+# 配音烟测运行日志（运行产物）
+scripts/smoke/dubdiag.log
+
+# P2 构建日志（产物）
+p2build.log
+
+# 构建/发布日志 + 安装包产物 + 本地截图（产物，不入库）
+build_out.txt
+publish_out.txt
+installer/out/
+sidecar/dist/
+/*.png

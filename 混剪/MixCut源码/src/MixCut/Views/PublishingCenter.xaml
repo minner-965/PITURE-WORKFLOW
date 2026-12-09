@@ -1,0 +1,66 @@
+<UserControl x:Class="MixCut.Views.PublishingCenter" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Loaded="BoardLoaded" Unloaded="BoardUnloaded">
+    <DockPanel Margin="20">
+        <TextBlock DockPanel.Dock="Top" Text="发布中心" FontSize="22" FontWeight="SemiBold" Margin="0,0,0,12"/>
+        <TextBlock DockPanel.Dock="Top" x:Name="RunnerStatus" Foreground="#555" Margin="0,0,0,7"/>
+        <TextBox DockPanel.Dock="Bottom" x:Name="Feedback" IsReadOnly="True" MaxHeight="110" TextWrapping="Wrap"
+                 VerticalScrollBarVisibility="Auto" BorderThickness="0" Margin="0,5,0,0"/>
+        <TabControl x:Name="Tabs" SelectionChanged="TabChanged">
+            <TabItem x:Name="AccountTab" Header="账号"/>
+            <TabItem x:Name="ScheduleTab" Header="排期">
+                <DockPanel Margin="8">
+                    <StackPanel DockPanel.Dock="Top">
+                        <WrapPanel Margin="0,0,0,6">
+                            <TextBlock Text="排期日期" VerticalAlignment="Center"/><DatePicker x:Name="First" Width="135" Margin="6,0"/>
+                            <TextBlock Text="至" VerticalAlignment="Center"/><DatePicker x:Name="Last" Width="135" Margin="6,0"/>
+                        </WrapPanel>
+                        <WrapPanel Margin="0,0,0,6"><TextBlock Text="每日时段（留空全天）" VerticalAlignment="Center"/>
+                            <TextBox x:Name="WindowsBox" Width="290" Margin="6,0,12,0"/><TextBlock Text="最小间隔（分钟）" VerticalAlignment="Center"/>
+                            <TextBox x:Name="Gap" Width="60" Margin="6,0"/></WrapPanel>
+                        <WrapPanel Margin="0,0,0,6"><TextBlock Text="每日上限（留空不限）" VerticalAlignment="Center"/><TextBox x:Name="DailyLimitBox" Width="55" Margin="6,0,12,0"/>
+                            <TextBlock Text="每平台账号数" VerticalAlignment="Center"/><TextBox x:Name="AccountsPerPlatformBox" Width="55" Margin="6,0,12,0"/>
+                            <CheckBox x:Name="AiDouyin" Content="抖音 AI 声明" Margin="4"/><CheckBox x:Name="AiXhs" Content="小红书 AI 声明" Margin="4"/>
+                            <CheckBox x:Name="AiChannels" Content="视频号 AI 声明" Margin="4"/><Button Content="保存限制并重排自动任务" Click="SavePolicy"/></WrapPanel>
+                        <WrapPanel Margin="0,0,0,9"><Button x:Name="PlanAllButton" Content="自动排期全部草稿" Click="PlanAll"/>
+                            <Button x:Name="ConfirmRangeButton" Content="确认日期范围内的草稿" Click="ConfirmRange" Margin="6,0"/>
+                            <Button Content="刷新" Click="Refresh"/></WrapPanel>
+                        <WrapPanel Margin="0,0,0,8"><TextBlock Text="预览日期" VerticalAlignment="Center"/>
+                            <DatePicker x:Name="PreviewDay" Width="135" Margin="6,0" SelectedDateChanged="PreviewChanged"/>
+                            <TextBlock Text="点击任务可调整账号和时间" VerticalAlignment="Center" Foreground="#666"/></WrapPanel>
+                    </StackPanel>
+                    <ScrollViewer HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Auto"><Grid x:Name="Timeline"/></ScrollViewer>
+                </DockPanel>
+            </TabItem>
+            <TabItem x:Name="TaskTab" Header="任务">
+                <DockPanel Margin="8">
+                    <StackPanel DockPanel.Dock="Top">
+                        <WrapPanel Margin="0,0,0,8">
+                            <CheckBox x:Name="AutoImportBox" Content="自动导入成片" Click="ToggleAutoImport"
+                                      ToolTip="读取矩阵成片中的 01-工厂混剪、02-公众号科普。首次启用时已有的成片可用「导入成片」选择。"/>
+                            <TextBlock Margin="12,0,4,0" Text="目录接收平台"/>
+                            <CheckBox x:Name="InboxDouyin" Content="抖音" Tag="douyin" Click="ChangeInboxPlatforms"/>
+                            <CheckBox x:Name="InboxChannels" Content="视频号" Tag="channels" Margin="8,0" Click="ChangeInboxPlatforms"/>
+                            <CheckBox x:Name="InboxRed" Content="小红书" Tag="xiaohongshu" Click="ChangeInboxPlatforms"/>
+                            <TextBlock x:Name="InboxState" Margin="10,0,0,0" TextWrapping="Wrap" Foreground="#555"/>
+                        </WrapPanel>
+                        <WrapPanel Margin="0,0,0,6"><Button x:Name="ImportTasksButton" Content="导入成片" Click="ImportTasks"/><Button Content="排期所选草稿" Click="PlanSelected"/>
+                            <Button Content="确认所选" Click="ConfirmSelected"/><Button Content="调整 / 重新编辑" Click="EditSelected"/>
+                            <Button Content="撤回" Click="Withdraw"/><Button Content="重试失败任务" Click="RetryFailed"/><Button Content="查看截图" Click="OpenShot"/><Button Content="打开作品" Click="OpenPost"/></WrapPanel>
+                        <WrapPanel Margin="0,0,0,8"><ComboBox x:Name="StateFilter" Width="104" SelectionChanged="FilterChanged"/>
+                            <ComboBox x:Name="AccountFilter" Width="155" Margin="6,0" SelectionChanged="FilterChanged"/>
+                            <DatePicker x:Name="DateFilter" Width="138" ToolTip="计划日期（未排期任务按导入日期）" SelectedDateChanged="FilterChanged"/>
+                            <Button Content="清除筛选" Click="ClearFilter"/><Button Content="刷新" Click="Refresh"/></WrapPanel>
+                    </StackPanel>
+                    <DataGrid x:Name="TasksGrid" CanUserAddRows="False" IsReadOnly="True" SelectionMode="Extended" SelectionUnit="FullRow" AutoGenerateColumns="False" HeadersVisibility="Column">
+                        <DataGrid.Columns><DataGridTextColumn Header="状态" Binding="{Binding StatusLabel}"/><DataGridTextColumn Header="平台" Binding="{Binding PlatformLabel}"/>
+                            <DataGridTextColumn Header="账号" Binding="{Binding AccountName}"/><DataGridTextColumn Header="计划时间" Binding="{Binding ScheduledAt, StringFormat=MM-dd HH:mm}"/>
+                            <DataGridTextColumn Header="标题" Binding="{Binding Title}" MaxWidth="280"/>
+                            <DataGridTextColumn Header="排期 / 发布后待补" Binding="{Binding PlanLabel}"/><DataGridTextColumn Header="发布时间" Binding="{Binding PublishedAt, StringFormat=MM-dd HH:mm}"/>
+                            <DataGridTextColumn Header="失败原因" Binding="{Binding Error}" MaxWidth="290"/><DataGridTextColumn Header="批次" Binding="{Binding BatchKey}" MaxWidth="180"/>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </DockPanel>
+            </TabItem>
+        </TabControl>
+    </DockPanel>
+</UserControl>

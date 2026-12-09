@@ -1,0 +1,14 @@
+{
+  "version": "20261202",
+  "method": "CosyVoice3 Q8 frontend condition + cosine speaker-vector fit, Adam 400, no base model weights changed",
+  "trained_file": "F:\\codex\\万物荟\\WWHP\\voices\\zhenzhen\\20261202-真真.gguf",
+  "trained_sha256": "78aeebb8ad49c08c8f06c8cd1d4b335c130208a33486a0e41f6788aecf7b24a9",
+  "reference": "F:\\codex\\万物荟\\WWHP\\voices\\zhenzhen\\20261202-参考原句.wav",
+  "reference_sha256": "8461685854c3b8f4b47ffba61a143a877ffa9152d00c66b77ea0ed9a4cd3e1b5",
+  "reference_text": "F:\\codex\\万物荟\\WWHP\\voices\\zhenzhen\\20261202-参考逐字稿.txt",
+  "reference_source": "F:\\codex\\矩阵制片\\内容生产数据\\整篇成片\\20261201-22933ddadd71\\语音修订待验收\\逐句音频\\07-03-原句.wav",
+  "source_audio_provenance": "F:/codex/矩阵制片/内容生产数据/整篇成片/20261202-真真01与07音轨核查/音轨核查.json",
+  "fit_and_holdout": "F:\\codex\\矩阵制片\\内容生产数据\\验收样例\\方案一-20261202\\第3步-工厂音色\\候选拟合.json",
+  "speaker_verification": "F:\\codex\\矩阵制片\\内容生产数据\\验收样例\\方案一-20261202\\第3步-工厂音色\\候选小样实测.json",
+  "base_model_sha256": "be133cb6154ca73cd1d213b1c9496def99ba9c1f7c14cd99f6b350af2eb7963d"
+}

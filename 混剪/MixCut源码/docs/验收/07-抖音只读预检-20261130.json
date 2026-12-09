@@ -1,0 +1,34 @@
+{
+  "checked_at": "2026-11-30T22:53:42",
+  "account": {
+    "id": "d60dfb42-7e45-4a4b-a19b-5869601a269c",
+    "name": "游戏阅览者",
+    "live_login": true,
+    "local_daily_normal_published": 0,
+    "local_daily_test_published": 0,
+    "daily_limit": 3,
+    "confirmed": 0,
+    "publishing": 0
+  },
+  "task": {
+    "id": "93a19f1d-3fb6-48d5-b4e2-714193882881",
+    "sha256": "b5029ffd9b5e3c59ecd009df97d54ed471814307d0fed490750077432d374e57",
+    "title": "跨境保健品验厂，先跟着一双鞋走",
+    "status": "draft",
+    "is_test": true,
+    "require_public": true,
+    "confirmed_at": null,
+    "started_at": null,
+    "published_at": null,
+    "local_same_sha_or_title_count": 1
+  },
+  "platform_title_lookup": {
+    "status": "unknown",
+    "reason": "HTTP 200, readyState complete, body text 0, no navigation, 1 inline script, no request failures or page errors",
+    "screenshot": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\mixcut-douyin-readonly-manage.png",
+    "meaning": "未能确认平台同名是否存在或可见范围"
+  },
+  "execution": "已有一条公开授权，待按用户顺序完成05/06后确认这一项；经CLI确认唯一任务，由既有持锁worker执行；公开控件必须真实选中并回读",
+  "submitted": false,
+  "retry_policy": "尝试点击前记录一次事件；之后若回执不明，不自动再次点击或上传；须核对平台"
+}

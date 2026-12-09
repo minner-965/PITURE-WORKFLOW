@@ -1,0 +1,37 @@
+<template>
+  <div id="root" data-composition-id="inbound" data-width="1080" data-height="1920">
+    <div id="inbound-page" class="page">
+
+<figure class="photo-box inbound-visual">
+  <img class="photo" src="assets/images/warehouse.jpg" alt="保税物流仓储场景示意">
+  <div class="image-shade"></div>
+  <figcaption class="photo-tag">保税物流中心（B型）示意</figcaption>
+</figure>
+<header class="rail light"><span class="section">半成品进口</span><span>境内作业</span></header>
+<p class="inbound-label">半成品进境</p>
+<div class="crossing">
+  <div class="place"><strong>境外</strong><small>生产半成品</small></div>
+  <div class="flow-arrow" aria-hidden="true"></div>
+  <div class="place"><strong>境内</strong><small>进入保税物流中心</small></div>
+</div>
+<div class="tasks">
+  <div class="task-row"><b>改换包装</b><span>流通性简单加工</span><i class="focus-rule"></i></div>
+  <div class="task-row"><b>生产性灌装</b><span>另选合规场所</span><i class="focus-rule"></i></div>
+</div>
+<footer class="credits"><span>依据《海关对保税物流中心（B型）的暂行管理办法》</span><span class="folio">02 / 05</span></footer>
+    </div>
+  </div>
+  <script>
+  (() => {
+    const tl=gsap.timeline({paused:true});
+    
+tl.fromTo("#inbound-page .photo",{scale:1.09,x:-13},{scale:1.015,x:0,duration:12.483,ease:"sine.inOut"},0);
+tl.fromTo("#inbound-page .flow-arrow",{scaleX:.06},{scaleX:1,duration:1.05,ease:"power2.inOut"},.08);
+tl.fromTo("#inbound-page .task-row:first-child .focus-rule",{scaleX:0},{scaleX:1,duration:.78,ease:"power2.out"},4.5);
+tl.fromTo("#inbound-page .task-row:last-child .focus-rule",{scaleX:0},{scaleX:1,duration:.78,ease:"power2.out"},8.65);
+
+    window.__timelines=window.__timelines||{};
+    window.__timelines.inbound=tl;
+  })();
+  </script>
+</template>

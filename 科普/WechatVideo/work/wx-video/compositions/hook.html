@@ -1,0 +1,26 @@
+<template>
+  <div id="root" data-composition-id="hook" data-width="1080" data-height="1920">
+    <section id="hook-scene" class="scene">
+    <h1>海外灌装<br><em>就算海外原产？</em></h1>
+    <div class="hero">
+      <div class="orbit" aria-hidden="true"></div>
+      <div class="orb-dot" aria-hidden="true"></div>
+      <div class="bottle" aria-hidden="true"><div class="cap"></div><div class="label">半成品</div></div>
+      <div class="question" aria-hidden="true">?</div>
+      <p class="figure-note">粉剂 · 胶囊 · 片剂</p>
+    </div>
+  
+    </section>
+  </div>
+  <script>
+  (() => {
+    const tl = gsap.timeline({paused:true});
+    tl.fromTo("#hook-scene .bottle",{y:16,rotation:-6},{y:-10,rotation:5,duration:4.9,ease:"sine.inOut"},0);
+tl.fromTo("#hook-scene .question",{opacity:0,scale:.75},{opacity:1,scale:1,duration:.65,ease:"back.out(1.3)"},.6);
+tl.to("#hook-scene .orb-dot",{x:366,duration:4.6,ease:"sine.inOut"},.1);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines.hook = tl;
+  })();
+  </script>
+</template>

@@ -1,0 +1,106 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <!-- 根治 WPF 编译卡死：GenerateTemporaryTargetAssembly 会另起一个嵌套 MSBuild 去编译临时
+         .tmp_proj（XAML markup 两遍编译的第一遍），本机上非确定性挂死（进程停在 ~3s CPU 不动）。
+         命令行的 -nodeReuse:false / -p:UseSharedCompilation=false 传不进那个嵌套进程，所以照卡。
+         设 false 让 markup 在同进程/同 AppDomain 内编译，不生成临时项目、不递归 MSBuild，
+         从源头绕开卡死点。见 memory/wpf-build-hang-fix.md。 -->
+    <AlwaysCompileMarkupFilesInSeparateDomain>false</AlwaysCompileMarkupFilesInSeparateDomain>
+    <RootNamespace>MixCut</RootNamespace>
+    <AssemblyName>MixCut</AssemblyName>
+    <LangVersion>latest</LangVersion>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Resources\AppIcon.ico</ApplicationIcon>
+    <Platforms>AnyCPU;x64</Platforms>
+    <RuntimeIdentifier Condition="'$(SelfContained)' == 'true'">win-x64</RuntimeIdentifier>
+    <!-- v0.6.1：回退分镜 hover 播放到 v0.3.0 MediaElement 实现（消灭卡死，接受闪帧）。
+         同步清掉 v0.6.0 引入的 LibVLCSharp NuGet 包 + VlcBootstrap.cs（孤儿代码），
+         安装包体积从 ~200MB 降到 ~50MB。 -->
+    <!-- v0.7.0：Ctrl+Z 撤销栈（分镜/方案/策略删除）+ 启动闪屏 + 侧边栏微信入口 +
+         AsSplitQuery 性能修复 + 全局按钮样式/nav 淡入/卡片 hover + 一批边界 bug 修复 +
+         新建 MixCut.Tests 单元/集成测试工程。 -->
+    <!-- v0.8.1：导出鲁棒性修复 —— 客户 4K 竖屏素材 + 机器繁忙导致滤镜阶段 OOM
+         (exit -12 "Cannot allocate memory") 被无脑降级 CPU 再撞死 3 分钟写死超时。
+         修：默认导出 1080p（4K 仍可选）+ 动态超时（按时长×分辨率×软硬编码）+
+         4K 串行降并发 + OOM 与编码器崩溃区别处理（OOM 降 1080p 重试而非换 libx264）+
+         报错翻译人话。 -->
+    <Version>0.15.4</Version>
+    <AssemblyVersion>0.15.4.0</AssemblyVersion>
+    <FileVersion>0.15.4.0</FileVersion>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <MatrixBrandSource Condition="'$(MatrixBrandSource)' == '' and Exists('$(MSBuildProjectDirectory)\..\..\..\..\..\..\矩阵制片\content\brand_studio.py')">$(MSBuildProjectDirectory)\..\..\..\..\..\..\矩阵制片\content</MatrixBrandSource>
+    <MatrixBrandSource Condition="'$(MatrixBrandSource)' == ''">$(MSBuildProjectDirectory)\Resources\Brand</MatrixBrandSource>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- App 图标：声明为 Resource 让 Window.Icon="/Resources/AppIcon.ico" pack URI 可解析 -->
+    <Resource Include="Resources\AppIcon.ico" />
+    <FrameworkReference Include="Microsoft.WindowsDesktop.App.WindowsForms" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\LICENSE" Link="LICENSE" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <!-- All production modules/configs are sourced from the shared content tree.
+         A newly added module is included automatically; tests are never shipped. -->
+    <Content Include="$(MatrixBrandSource)\*.py;$(MatrixBrandSource)\forbidden_words.json;$(MatrixBrandSource)\public_food_sources.json;$(MatrixBrandSource)\source_caption_rules.json;$(MatrixBrandSource)\sync_features.json;$(MatrixBrandSource)\sync_generated.json;$(MatrixBrandSource)\factory_excluded_intervals.json;$(MatrixBrandSource)\factory_excluded_media.json;$(MatrixBrandSource)\music_manual_review.json;$(MatrixBrandSource)\*.cjs"
+             Exclude="$(MatrixBrandSource)\test_*.py;$(MatrixBrandSource)\*_test.py"
+             Link="Resources\Brand\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="..\..\tools\content-prototypes\split_shots.py;..\..\tools\content-prototypes\contact_sheet.py;..\..\tools\content-prototypes\keyword_fetch.py;..\..\tools\content-prototypes\search_douyin.py;..\..\tools\content-prototypes\search_batch.py" Link="Resources\Brand\content_prototypes\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="$(MatrixBrandSource)\..\delivery.py" Link="Resources\delivery.py" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="$(MatrixBrandSource)\vendor\feishu-python\**\*" Exclude="$(MatrixBrandSource)\vendor\feishu-python\**\__pycache__\**\*;$(MatrixBrandSource)\vendor\feishu-python\**\*.pyc;$(MatrixBrandSource)\vendor\feishu-python\**\tests\**\*" Link="Resources\Brand\vendor\feishu-python\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="$(MatrixBrandSource)\vendor\fastjsonschema-2.21.2-py3-none-any.whl" Link="Resources\Brand\vendor\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="..\..\sidecar\setup.ps1;..\..\sidecar\mixcut_sidecar.py;..\..\sidecar\publishing.py;..\..\sidecar\publish_events.py;..\..\sidecar\publish_receipt.py;..\..\sidecar\sau_conf.py;..\..\sidecar\apply_patches.py;..\..\sidecar\douyin_profile.py" Link="sidecar\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="..\..\sidecar\dist\runtime.*" Link="sidecar\dist\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <!-- AI Prompt 模板：随应用拷贝到输出目录 -->
+    <Content Include="Resources\Prompts\*.md">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- 内置二进制（FFmpeg/ffprobe/whisper-cli 及依赖 DLL）：拷贝到输出 bin\ 子目录 -->
+    <Content Include="Resources\bin\**\*" Condition="Exists('Resources\bin')">
+      <Link>bin\%(RecursiveDir)%(Filename)%(Extension)</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="8.0.11" />
+    <!-- 虚拟化 WrapPanel：分镜库 100+ 卡片场景下视口外不实例化，消除首次进入卡顿。
+         参考 https://github.com/sbaeumlisberger/VirtualizingWrapPanel -->
+    <PackageReference Include="VirtualizingWrapPanel" Version="2.0.11" />
+    <!-- hover 预览音频输出：纯托管，把 ffmpeg 解出的 PCM 管道喂给声卡（§兼容性总纲：预览自带解码，
+         与视频帧泵同一时刻起跑，各自跟真实时间，短片段音画漂移不可感）。 -->
+    <PackageReference Include="NAudio" Version="2.2.1" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.1" />
+    <PackageReference Include="Serilog.Extensions.Hosting" Version="8.0.0" />
+    <PackageReference Include="Serilog.Sinks.Console" Version="6.0.0" />
+    <PackageReference Include="Serilog.Sinks.File" Version="6.0.0" />
+    <!-- DPAPI 加密 API Key（QW-13）：封装 Windows crypt32.dll（系统自带，Win10/11 全有），
+         self-contained 发布带托管 dll，无新增 native 依赖，双平台兼容无忧。 -->
+    <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="8.0.0" />
+    <!-- v0.5.0 配音字幕渲染：GDI+ 文字→PNG（libass-free）。Windows 自带 GDI+，self-contained 无新增 native 依赖。 -->
+    <PackageReference Include="System.Drawing.Common" Version="8.0.10" />
+  </ItemGroup>
+
+  <Target Name="GenerateSharedRuleResources" BeforeTargets="BeforeBuild" Condition="Exists('$(MatrixBrandSource)\sync_rules.py') and Exists('$(MatrixBrandSource)\..\..\.agents\skills\rewrite-wanwuhui-videos\SKILL.md')">
+    <Exec Command="python -X utf8 &quot;$(MatrixBrandSource)\sync_rules.py&quot; --write" />
+    <ItemGroup>
+      <WorkspaceProductionResource Include="$(MatrixBrandSource)\*.py;$(MatrixBrandSource)\forbidden_words.json;$(MatrixBrandSource)\public_food_sources.json;$(MatrixBrandSource)\source_caption_rules.json;$(MatrixBrandSource)\sync_features.json;$(MatrixBrandSource)\sync_generated.json;$(MatrixBrandSource)\factory_excluded_intervals.json;$(MatrixBrandSource)\factory_excluded_media.json;$(MatrixBrandSource)\music_manual_review.json;$(MatrixBrandSource)\*.cjs"
+          Exclude="$(MatrixBrandSource)\test_*.py;$(MatrixBrandSource)\*_test.py" />
+    </ItemGroup>
+    <Copy SourceFiles="@(WorkspaceProductionResource)" DestinationFolder="$(MSBuildProjectDirectory)\Resources\Brand" SkipUnchangedFiles="true" />
+  </Target>
+
+  <Target Name="RequirePublishingRuntime" BeforeTargets="PrepareForPublish">
+    <Error Condition="!Exists('$(MSBuildProjectDirectory)\..\..\sidecar\dist\runtime.zip') Or !Exists('$(MSBuildProjectDirectory)\..\..\sidecar\dist\runtime.sha256')"
+           Text="发布组件离线包缺失。请使用 Windows x64 的 Python 3.12 运行 sidecar/build_bundle.py 后重新发布。" />
+  </Target>
+</Project>

@@ -1,0 +1,25 @@
+<template>
+  <div id="root" data-composition-id="warehouse" data-width="1080" data-height="1920">
+    <section id="warehouse-scene" class="scene">
+    <h2>境内灌装<br><em>先问仓里能做什么</em></h2>
+    <div class="stack">
+      <div class="card cell reveal"><span class="badge">包</span><div><b>改换包装</b><small>可属于流通性简单加工</small></div></div>
+      <div class="divider reveal">作业性质不同</div>
+      <div class="card cell alert reveal"><span class="badge">灌</span><div><b>生产性灌装</b><small>另查场所和许可范围</small></div></div>
+    </div>
+  
+    </section>
+  </div>
+  <script>
+  (() => {
+    const tl = gsap.timeline({paused:true});
+    tl.fromTo("#warehouse-scene h2",{opacity:0,y:18},{opacity:1,y:0,duration:.36,ease:"power2.out"},0);
+tl.fromTo(document.querySelectorAll("#warehouse-scene .reveal")[0],{opacity:0,y:23},{opacity:1,y:0,duration:.38,ease:"power2.out"},0.85);
+tl.fromTo(document.querySelectorAll("#warehouse-scene .reveal")[1],{opacity:0,y:23},{opacity:1,y:0,duration:.38,ease:"power2.out"},2.65);
+tl.fromTo(document.querySelectorAll("#warehouse-scene .reveal")[2],{opacity:0,y:23},{opacity:1,y:0,duration:.38,ease:"power2.out"},3.3);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines.warehouse = tl;
+  })();
+  </script>
+</template>

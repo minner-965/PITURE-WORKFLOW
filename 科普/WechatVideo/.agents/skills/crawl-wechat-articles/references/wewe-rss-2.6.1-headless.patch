@@ -1,0 +1,42 @@
+diff --git a/apps/server/src/trpc/trpc.service.ts b/apps/server/src/trpc/trpc.service.ts
+index 1f20397..5b9ec9a 100644
+--- a/apps/server/src/trpc/trpc.service.ts
++++ b/apps/server/src/trpc/trpc.service.ts
+@@ -160,6 +160,18 @@ export class TrpcService {
+           );
+           return res;
+         });
++
++      // The archived relay can intermittently return an empty array for a
++      // page that contains data. Retry empty responses before treating the
++      // page as the end of the account history.
++      if (res.length === 0 && retryCount > 0) {
++        this.logger.warn(
++          `retry empty getMpArticles(${mpId}) page: ${page}, remaining: ${retryCount}`,
++        );
++        await new Promise((resolve) => setTimeout(resolve, 1500));
++        return this.getMpArticles(mpId, page, retryCount - 1);
++      }
++
+       return res;
+     } catch (err) {
+       this.logger.error(`retry(${4 - retryCount}) getMpArticles  error: `, err);
+@@ -261,7 +273,17 @@ export class TrpcService {
+           mpId,
+         },
+       });
+-      this.inProgressHistoryMp.page = Math.ceil(total / defaultCount);
++      // The current relay returns roughly 50 articles per history page,
++      // while defaultCount (20) is the dashboard pagination size. Using the
++      // dashboard size here skips page 2 after the initial 51-article sync.
++      const platformHistoryPageSize = 50;
++      this.inProgressHistoryMp.page =
++        total > 0
++          ? Math.max(
++              2,
++              Math.floor((total - 1) / platformHistoryPageSize) + 1,
++            )
++          : 1;
+ 
+       // 最多尝试一千次
+       let i = 1e3;

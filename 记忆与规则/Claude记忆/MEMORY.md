@@ -1,0 +1,13 @@
+- [换人片自然优先于脸像](animateswap-no-invented-accessories.md) — 不显 AI 优先；手表不强制；参考照片 yp0090_160.png
+- [配乐比人声低约 6 dB](music-level-6db-under-voice.md) — 混剪和科普用；换人片嫌大，改按 1–4 kHz 低 12 dB
+- [字幕不带标点](captions-no-punctuation.md) — 所有视频字幕只显示文字，文案保留标点
+- [混剪和科普只用真真](voice-zhenzhen-only.md) — 杨平暂停不删，ComfyUI 那边照用杨平，互不影响
+- [自动化不控制电脑](no-computer-use-in-automation.md) — 发布和账号检查走后台脚本，只有扫码和验证由用户处理
+- [科普每条换新形式和新配乐](science-film-new-form-each-time.md) — 只换颜色或速度不算；没有合适的就上网找参考
+- [换人片不加清晰度放大](animateswap-no-upscaler.md) — 用户嫌人脸假；脸小要在生成时放大
+- [口播和发布文字都加「跨境」](scripts-cross-border-wording.md) — 收尾要说清帮老板什么；总管在飞书审稿
+- [换人片先做坐着口播](animateswap-seated-first.md) — 坐着的先批量，全身和动作多的排后面
+- [坐播换人回到正式 ComfyUI](animateswap-mocha-chosen.md) — 2026-12-07 测试环境和 MoCha 已删，用 8189 Wan2.2-Animate 流程
+- [工厂素材不收液体设备](factory-footage-no-liquid-equipment.md) — 配液罐、口服液灌装不收；去字幕要修补不留模糊块
+- [换人片文案只用飞书通过稿](animateswap-scripts-feishu-approved.md) — approved_scripts.py 读 MixCut 飞书审稿表加本地已通过稿
+- [中文回答，英文干活](reply-in-chinese.md) — 最后回答用中文；工作过程、进度和代码用英文

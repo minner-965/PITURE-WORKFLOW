@@ -1,0 +1,28 @@
+{
+  "frames": 104,
+  "look": "迁移验收",
+  "css": "section{position:absolute;inset:0;background:#16252d;color:white;padding:15%;font:70px sans-serif}.caption{position:absolute;left:10%;bottom:18%;color:white;font:55px sans-serif}",
+  "shots": [
+    {
+      "start": 0,
+      "end": 104,
+      "emphasis": 0,
+      "classes": "proof",
+      "body": "<p>礼盒打样排期</p>"
+    }
+  ],
+  "captions": [
+    {
+      "start": 0,
+      "end": 54,
+      "classes": "caption",
+      "body": "先确认收货日"
+    },
+    {
+      "start": 54,
+      "end": 104,
+      "classes": "caption",
+      "body": "再排打样时间"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "checkedAt": "2026-11-27T21:33:57-05:00",
+  "entry": "MixCut 爆款对标与仿写 / studio.py fetch",
+  "realDownloadAccountLogin": "小红书",
+  "videos": [
+    {
+      "platform": "抖音",
+      "sourceUrl": "https://v.douyin.com/ws-nNBXzgjk/",
+      "platformItemId": "7656717340914060585",
+      "title": "小成本做大健康品牌！源头代工厂，低门槛贴牌定制",
+      "author": "赋禹·大健康产业链",
+      "sha256": "8b2843f25314f7089ad928e3c0c2a90a0002dba89a083affc2c64876da7c7e0b",
+      "libraryFile": "F:\\codex\\矩阵制片\\内容生产数据\\references\\8b2843f25314f7089ad928e3c0c2a90a0002dba89a083affc2c64876da7c7e0b\\reference.mp4",
+      "format": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ],
+        "format": {
+          "duration": "7.616009",
+          "size": "3381270"
+        }
+      },
+      "fullDecode": true,
+      "archiveMatchesInbox": true,
+      "referenceRows": 1,
+      "publishingTasks": 0,
+      "template": "镜点",
+      "templateStatus": "已提取模板",
+      "hookEnd": 2.533333,
+      "endingStart": 6.466667,
+      "transcriptCues": 1
+    },
+    {
+      "platform": "小红书",
+      "sourceUrl": "https://xhslink.cn/o/70oFpxr9xtH",
+      "platformItemId": "69defa9c000000001f0039a6",
+      "title": "工厂沉浸式生产，跨境保健品OEM/ODM",
+      "author": "加蓓康保健食品工厂",
+      "sha256": "a09c178b52fbfe71eda6521068b0e870f84be05a1f0d13982fd46e86393b4cd9",
+      "libraryFile": "F:\\codex\\矩阵制片\\内容生产数据\\references\\a09c178b52fbfe71eda6521068b0e870f84be05a1f0d13982fd46e86393b4cd9\\reference.mp4",
+      "format": {
+        "streams": [
+          {
+            "codec_name": "hevc",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ],
+        "format": {
+          "duration": "21.548163",
+          "size": "3252817"
+        }
+      },
+      "fullDecode": true,
+      "archiveMatchesInbox": true,
+      "referenceRows": 1,
+      "publishingTasks": 0,
+      "template": "镜点",
+      "templateStatus": "已提取模板",
+      "hookEnd": 2.0,
+      "endingStart": 21.52,
+      "transcriptCues": 15
+    }
+  ],
+  "imageNote": {
+    "url": "https://xhslink.cn/o/4XlmPfo4pWO",
+    "status": "跳过",
+    "reason": "这条小红书笔记是图文（4 张图片），没有视频可导入",
+    "item_id": "68233086000000002001f270",
+    "image_count": 4
+  },
+  "repeatFetch": [
+    {
+      "url": "https://v.douyin.com/ws-nNBXzgjk/",
+      "status": "跳过",
+      "reason": "链接或作品已入库",
+      "id": "8b2843f25314f7089ad928e3c0c2a90a0002dba89a083affc2c64876da7c7e0b"
+    },
+    {
+      "url": "https://xhslink.cn/o/70oFpxr9xtH",
+      "status": "跳过",
+      "reason": "链接或作品已入库",
+      "id": "a09c178b52fbfe71eda6521068b0e870f84be05a1f0d13982fd46e86393b4cd9"
+    }
+  ]
+}

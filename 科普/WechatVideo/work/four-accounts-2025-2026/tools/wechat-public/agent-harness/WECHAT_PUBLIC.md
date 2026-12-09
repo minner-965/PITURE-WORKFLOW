@@ -1,0 +1,9 @@
+# Architecture: WeChat public archive
+
+Target: F:/codex/WechatVideo, four-account reader/sources archive and existing `wanwuhui-science-video/scripts/article.py` public-HTML extraction patterns. The back end is the actual existing local archive, plus a small HTMLParser public page reader; no GUI, session, client database or private interfaces. The CLI preserves native reader items and verifies account biz, source_id, original file and frozen hashes. Read commands are stateless; undo/redo are intentionally absent because archive import is create-only and existing records are never replaced. Explicit trusted HTML imports are dry-run unless --apply, validate account/author/title/date/Beijing scope and publish complete fsynced files atomically without overwrite; an interrupted import with identical orphan body and strong article identity may recreate its missing metadata. Public fetch has no retries, no cookie handling and stops on verification or paywall.
+
+CLI-Anything upstream https://github.com/HKUDS/CLI-Anything , Apache-2.0; its cli-hub subpackage is MIT, installed checkout is F:/codex/CLI-Anything; REPL skin copied from the vendored local skill. The local target article parser is reused as a documented design reference; the dedicated public_web backend supplies stronger validation. This is not an adapter to WeChat desktop or a claim to bypass access controls.
+
+Pinned public-source parsing dependency: Beautiful Soup 4.13.5, MIT, https://pypi.org/project/beautifulsoup4/4.13.5/ , entry `bs4.BeautifulSoup`; installed CLI-Anything checkout commit `34f519533bc175d2fe287ab8316b0dd99bb9cc43`.
+
+Timezone dependency `tzdata==2026.2` (Python Software Foundation / Apache-2.0, https://pypi.org/project/tzdata/2026.2/), entry `zoneinfo.ZoneInfo`, supplies America/New_York conversion on Windows. Official instants remain authoritative; converted New York time is labelled derived, never as a client screenshot.

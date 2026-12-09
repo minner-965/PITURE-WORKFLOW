@@ -1,0 +1,22 @@
+{
+  "shots": [
+    {
+      "source": "media/工厂操作.mp4",
+      "sourceStart": 0.5,
+      "sourceEnd": 4.5,
+      "start": 0,
+      "end": 4,
+      "purpose": "展示生产操作"
+    },
+    {
+      "source": "media/来源信息卡.png",
+      "sourceStart": 0,
+      "sourceEnd": 5,
+      "start": 4,
+      "end": 9,
+      "purpose": "核对原文",
+      "exception": "原文证据",
+      "reason": "保留来源机构和日期文字供阅读"
+    }
+  ]
+}

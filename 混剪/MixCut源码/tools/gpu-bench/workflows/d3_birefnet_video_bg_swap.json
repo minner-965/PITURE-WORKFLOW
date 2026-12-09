@@ -1,0 +1,9 @@
+{
+  "1": {"class_type": "VHS_LoadVideo", "inputs": {"video": "animate_out.mp4", "force_rate": 0, "custom_width": 0, "custom_height": 0, "frame_load_cap": 0, "skip_first_frames": 0, "select_every_nth": 1, "format": "None"}},
+  "2": {"class_type": "BiRefNetRMBG", "inputs": {"image": ["1", 0], "model": "BiRefNet-general", "sensitivity": 1.0, "mask_blur": 0, "mask_offset": 0, "invert_output": false, "refine_foreground": true, "unload_model": false, "background": "Alpha", "background_color": "#000000"}},
+  "3": {"class_type": "LoadImage", "inputs": {"image": "env.png"}},
+  "4": {"class_type": "ImageScale", "inputs": {"image": ["3", 0], "upscale_method": "lanczos", "width": 480, "height": 832, "crop": "center"}},
+  "5": {"class_type": "RepeatImageBatch", "inputs": {"image": ["4", 0], "amount": 49}},
+  "6": {"class_type": "ImageCompositeMasked", "inputs": {"destination": ["5", 0], "source": ["1", 0], "x": 0, "y": 0, "resize_source": false, "mask": ["2", 1]}},
+  "7": {"class_type": "VHS_VideoCombine", "inputs": {"images": ["6", 0], "frame_rate": 20, "loop_count": 0, "filename_prefix": "bench/d3_birefnet_bg_swap", "format": "video/h264-mp4", "pingpong": false, "save_output": true}}
+}

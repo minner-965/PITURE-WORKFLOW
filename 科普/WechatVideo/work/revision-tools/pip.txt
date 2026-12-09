@@ -1,0 +1,19 @@
+Collecting sherpa-onnx
+  Downloading sherpa_onnx-2.0.3-cp312-cp312-win_amd64.whl.metadata (63 kB)
+Collecting scipy
+  Downloading scipy-1.18.1-cp312-cp312-win_amd64.whl.metadata (61 kB)
+Collecting sherpa-onnx-core==2.0.3 (from sherpa-onnx)
+  Downloading sherpa_onnx_core-2.0.3-py3-none-win_amd64.whl.metadata (531 bytes)
+Collecting numpy<2.8,>=2.0.0 (from scipy)
+  Downloading numpy-2.5.5-cp312-cp312-win_amd64.whl.metadata (6.6 kB)
+Downloading sherpa_onnx-2.0.3-cp312-cp312-win_amd64.whl (2.5 MB)
+   ---------------------------------------- 2.5/2.5 MB 690.8 kB/s  0:00:03
+Downloading sherpa_onnx_core-2.0.3-py3-none-win_amd64.whl (17.2 MB)
+   ---------------------------------------- 17.2/17.2 MB 880.8 kB/s  0:00:19
+Downloading scipy-1.18.1-cp312-cp312-win_amd64.whl (36.7 MB)
+   ---------------------------------------- 36.7/36.7 MB 841.8 kB/s  0:00:43
+Downloading numpy-2.5.5-cp312-cp312-win_amd64.whl (12.6 MB)
+   ---------------------------------------- 12.6/12.6 MB 785.2 kB/s  0:00:15
+Installing collected packages: sherpa-onnx-core, sherpa-onnx, numpy, scipy
+
+Successfully installed numpy-2.5.5 scipy-1.18.1 sherpa-onnx-2.0.3 sherpa-onnx-core-2.0.3

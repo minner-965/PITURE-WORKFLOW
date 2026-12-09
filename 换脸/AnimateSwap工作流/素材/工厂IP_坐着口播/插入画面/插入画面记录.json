@@ -1,0 +1,94 @@
+[
+ {
+  "id": "a",
+  "start": 6.0,
+  "end": 8.12,
+  "engine": "HyperFrames 0.9.86 (Apache-2.0, github.com/heygen-com/hyperframes)",
+  "card": "播放高≠有人买"
+ },
+ {
+  "id": "b",
+  "start": 10.16,
+  "end": 12.56,
+  "engine": "HyperFrames 0.9.86 (Apache-2.0, github.com/heygen-com/hyperframes)",
+  "footageFrame": {
+   "rect": [
+    81,
+    716,
+    918,
+    689
+   ],
+   "titleRect": [
+    0,
+    612,
+    1080,
+    80
+   ],
+   "title": "一批货做出来了",
+   "fit": "cover (ffmpeg crop=iw:iw*3/4:0:ih*0.14, no stretch)",
+   "borderPx": 4,
+   "cornerRadiusPx": 28,
+   "source": "E:/共享文件夹/素材库/万物荟工厂/工厂竖屏素材/26.10.30/硬胶囊制作3.mp4",
+   "sourceStart": 0.3
+  }
+ },
+ {
+  "id": "c",
+  "start": 15.92,
+  "end": 21.28,
+  "engine": "HyperFrames 0.9.86 (Apache-2.0, github.com/heygen-com/hyperframes)",
+  "card": "30万播放评论聊剧情 / 3000播放评论问购买（举例）"
+ },
+ {
+  "id": "d",
+  "start": 23.32,
+  "end": 25.64,
+  "engine": "HyperFrames 0.9.86 (Apache-2.0, github.com/heygen-com/hyperframes)",
+  "footageFrame": {
+   "rect": [
+    81,
+    716,
+    918,
+    689
+   ],
+   "titleRect": [
+    0,
+    612,
+    1080,
+    80
+   ],
+   "title": "称料 定配方",
+   "fit": "cover (ffmpeg crop=ih*4/3:ih:iw*0.02:0, no stretch)",
+   "borderPx": 4,
+   "cornerRadiusPx": 28,
+   "source": "E:/共享文件夹/素材库/万物荟工厂/横屏剪辑素材/26.10.30/2026-10-08 164932.mp4",
+   "sourceStart": 7.2
+  }
+ },
+ {
+  "id": "e",
+  "start": 29.6,
+  "end": 32.56,
+  "engine": "HyperFrames 0.9.86 (Apache-2.0, github.com/heygen-com/hyperframes)",
+  "footageFrame": {
+   "rect": [
+    81,
+    716,
+    918,
+    689
+   ],
+   "titleRect": [
+    0,
+    612,
+    1080,
+    80
+   ],
+   "title": "香港万物荟保健食品工厂",
+   "fit": "cover (ffmpeg crop=ih*4/3:ih:iw*0.06:0, no stretch)",
+   "borderPx": 4,
+   "cornerRadiusPx": 28,
+   "source": "E:/共享文件夹/素材库/万物荟工厂/横屏剪辑素材/26.10.30/2026-10-08 170546_20261030_172050.mp4",
+   "sourceStart": 25.6
+  }
+ }
+]

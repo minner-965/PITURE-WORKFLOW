@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信公众号文章爬取"
+  short_description: "直连微信读书归档公众号历史文章，保留公开正文、付费预览和可核验缺口"
+  default_prompt: "Use $crawl-wechat-articles to sync a public WeChat account and export articles matching my keyword."

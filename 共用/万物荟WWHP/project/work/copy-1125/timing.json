@@ -1,0 +1,146 @@
+﻿[
+    {
+        "id":  "01A",
+        "duration":  41.09,
+        "blocks":  [
+                       3.818,
+                       11.191,
+                       13.479,
+                       12.6
+                   ],
+        "voice":  "Microsoft Huihui Desktop",
+        "rate":  0
+    },
+    {
+        "id":  "01B",
+        "duration":  44.084,
+        "blocks":  [
+                       3.439,
+                       15.489,
+                       12.254,
+                       12.9
+                   ],
+        "voice":  "Microsoft Huihui Desktop",
+        "rate":  0
+    },
+    {
+        "id":  "01C",
+        "duration":  43.76,
+        "blocks":  [
+                       3.598,
+                       14.39,
+                       14,
+                       11.77
+                   ],
+        "voice":  "Microsoft Huihui Desktop",
+        "rate":  0
+    },
+    {
+        "id":  "02A",
+        "duration":  42.81,
+        "blocks":  [
+                       4.128,
+                       12.76,
+                       15.834,
+                       10.086
+                   ],
+        "voice":  "Microsoft Huihui Desktop",
+        "rate":  0
+    },
+    {
+        "id":  "02B",
+        "duration":  42.54,
+        "blocks":  [
+                       3.643,
+                       13.19,
+                       12.63,
+                       13.075
+                   ],
+        "voice":  "Microsoft Huihui Desktop",
+        "rate":  0
+    },
+    {
+        "id":  "02C",
+        "duration":  41.765,
+        "blocks":  [
+                       4.028,
+                       15.254,
+                       11.271,
+                       11.21
+                   ],
+        "voice":  "Microsoft Huihui Desktop",
+        "rate":  0
+    },
+    {
+        "id":  "03A",
+        "duration":  46.844,
+        "blocks":  [
+                       4.188,
+                       17.459,
+                       14.09,
+                       11.105
+                   ],
+        "voice":  "Microsoft Huihui Desktop",
+        "rate":  0
+    },
+    {
+        "id":  "03B",
+        "duration":  48.712,
+        "blocks":  [
+                       3.923,
+                       17.563,
+                       14.929,
+                       12.295
+                   ],
+        "voice":  "Microsoft Huihui Desktop",
+        "rate":  0
+    },
+    {
+        "id":  "03C",
+        "duration":  38.552,
+        "blocks":  [
+                       3.838,
+                       14.02,
+                       10.761,
+                       9.931
+                   ],
+        "voice":  "Microsoft Huihui Desktop",
+        "rate":  0
+    },
+    {
+        "id":  "04A",
+        "duration":  44.334,
+        "blocks":  [
+                       3.209,
+                       15.938,
+                       12.16,
+                       13.025
+                   ],
+        "voice":  "Microsoft Huihui Desktop",
+        "rate":  0
+    },
+    {
+        "id":  "04B",
+        "duration":  43.844,
+        "blocks":  [
+                       4.078,
+                       13.559,
+                       17.234,
+                       8.971
+                   ],
+        "voice":  "Microsoft Huihui Desktop",
+        "rate":  0
+    },
+    {
+        "id":  "04C",
+        "duration":  47.479,
+        "blocks":  [
+                       4.378,
+                       16.064,
+                       16.884,
+                       10.151
+                   ],
+        "voice":  "Microsoft Huihui Desktop",
+        "rate":  0
+    }
+]

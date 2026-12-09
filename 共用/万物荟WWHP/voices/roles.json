@@ -1,0 +1,4 @@
+{
+  "ddl": "CREATE TABLE voice_profiles (\n        id TEXT PRIMARY KEY,\n        name TEXT NOT NULL,\n        ref_audio_path TEXT,\n        ref_text TEXT DEFAULT '',\n        instruct TEXT DEFAULT '',\n        language TEXT DEFAULT 'Auto',\n        locked_audio_path TEXT DEFAULT '',\n        seed INTEGER DEFAULT NULL,\n        is_locked INTEGER DEFAULT 0,\n        personality TEXT DEFAULT '',\n        description TEXT DEFAULT '',\n        is_demo INTEGER DEFAULT 0,\n        verified_own_voice INTEGER DEFAULT 0,\n        consent_text TEXT DEFAULT '',\n        consent_audio_path TEXT DEFAULT '',\n        consent_recorded_at REAL DEFAULT NULL,\n        kind TEXT DEFAULT 'clone',\n        vd_states TEXT DEFAULT NULL,\n        design_recipe TEXT DEFAULT NULL,\n        created_at REAL,\n        sync_id TEXT DEFAULT NULL,\n        consent_basis TEXT DEFAULT '',\n        consent_attested_at TEXT DEFAULT NULL\n    )",
+  "profiles": []
+}

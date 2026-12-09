@@ -1,0 +1,1204 @@
+{
+  "generated_at": "2026-11-30T07:14:52-05:00",
+  "reference_count": 53,
+  "source_status_counts": {
+    "疑似幻觉": 11,
+    "待核转写": 29,
+    "画面字幕": 1,
+    "已提供": 5,
+    "画面固定文字": 4,
+    "纯画面": 3
+  },
+  "references_with_v2": 46,
+  "v2_count": 56,
+  "effective_review_counts": {
+    "warn": 52,
+    "block": 3,
+    "pass": 1
+  },
+  "quality_counts": {
+    "待人工审阅": 34,
+    "需修改": 9,
+    "正文核对通过，镜头待核": 3,
+    "来源待核": 7,
+    "阻止制作": 3
+  },
+  "curated_count": 5,
+  "note": "状态快照；自动识别未视为可信原文；独立内容核查不是人员A审批。",
+  "items": [
+    {
+      "index": 1,
+      "id": "6108b0b6905c41c54f166c83aa8282b186a26996f18dfef34d00ff9c6ec2780b",
+      "rev": 7,
+      "title": "进口保健品供应链｜从业者自述",
+      "source_status": "已提供",
+      "transcript_source": "",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "183136cfe5694a1995b28baf55ddede0",
+          "review": "warn",
+          "quality": "待人工审阅"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "已有候选，仍须结合逐稿审核与独立内容核查；未获人员A审批；此前失败：参考原文缺少可安全摘录的具体产品或工序，请核对原片"
+    },
+    {
+      "index": 2,
+      "id": "c35c820cf677839d9bd8b26fa50797ad1ec3c18e026df73072f8ecd2f17f186d",
+      "rev": 6,
+      "title": "小规模合作｜首单门槛与询盘",
+      "source_status": "已提供",
+      "transcript_source": "",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "50dbb4f8f8c7472e93918050801f6db2",
+          "review": "block",
+          "quality": "阻止制作"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "已有候选，仍须结合逐稿审核与独立内容核查；未获人员A审批"
+    },
+    {
+      "index": 3,
+      "id": "901fbd416f76b6f5fd1c721e009ccb73735923831dc0fcbed9892551ea1f65b2",
+      "rev": 8,
+      "title": "功能性食品代工｜验厂三问",
+      "source_status": "已提供",
+      "transcript_source": "已有字幕",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "36aa4a1af8284d9b8e72173fb0a66154",
+          "review": "warn",
+          "quality": "待人工审阅"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "已有候选，仍须结合逐稿审核与独立内容核查；未获人员A审批"
+    },
+    {
+      "index": 4,
+      "id": "df5be748f5d876380ec3ebbcec8a274f1e390a5097d56fe4e9cf6edacb0a54bc",
+      "rev": 6,
+      "title": "营养品行业观察｜品牌案例",
+      "source_status": "已提供",
+      "transcript_source": "",
+      "reference_kind": "subtitles",
+      "output_kind": "subtitles",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "fe8def88f74a4d7b94ca09d8f8b1ac38",
+          "review": "warn",
+          "quality": "待人工审阅"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "已有候选，仍须结合逐稿审核与独立内容核查；未获人员A审批"
+    },
+    {
+      "index": 5,
+      "id": "8b2843f25314f7089ad928e3c0c2a90a0002dba89a083affc2c64876da7c7e0b",
+      "rev": 110,
+      "title": "小成本做大健康品牌！源头代工厂，低门槛贴牌定制",
+      "source_status": "画面固定文字",
+      "transcript_source": "疑似识别幻觉，待核实",
+      "reference_kind": "fixed",
+      "output_kind": "fixed",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "fc8c93aacec04eab8d3691f9ea223085",
+          "review": "pass",
+          "quality": "待人工审阅"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 15,
+      "reason": "已有候选，仍须结合逐稿审核与独立内容核查；未获人员A审批"
+    },
+    {
+      "index": 6,
+      "id": "a09c178b52fbfe71eda6521068b0e870f84be05a1f0d13982fd46e86393b4cd9",
+      "rev": 9,
+      "title": "工厂沉浸式生产，跨境保健品OEM/ODM",
+      "source_status": "纯画面",
+      "transcript_source": "疑似识别幻觉，待核实",
+      "reference_kind": "silent",
+      "output_kind": "silent",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "6d1aa0e014534a68a9be8ee9665385d1",
+          "review": "warn",
+          "quality": "待人工审阅"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "参考方画面观察原创1稿；非原片口播；复审warn，收尾能力需核实，未获人员A审批"
+    },
+    {
+      "index": 7,
+      "id": "f2b0feb2ddf4d20b6772fe0ec6ff17c036f443de64cd22b63ae4b8494e894cdb",
+      "rev": 18,
+      "title": "1万元就可以做自己的品牌代加工，OEM贴牌代加工就找金源药业，专注保健食品、特膳、蓝帽等产品的研发生产，我们提供设计、生产、包装一站式服务，支持来样定制，多种合作方式，强大的研发团队和多种仓储体系，多种产品类型，成熟配方，快至7天出货#oem贴牌代加工 #源头工厂 #保健食品 #保健品#大健康",
+      "source_status": "待核转写",
+      "transcript_source": "Whisper",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "b1b9c0d1464e4cf583d8093f8d82057e",
+          "review": "warn",
+          "quality": "需修改"
+        },
+        {
+          "id": "e2adf623a5b94477be4e26db210956d3",
+          "review": "warn",
+          "quality": "需修改"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "已有候选，仍须结合逐稿审核与独立内容核查；未获人员A审批"
+    },
+    {
+      "index": 8,
+      "id": "a0d20a59c7c8e1d2db664800e974ffc5d9263040c8b25e03adbe6290c7487762",
+      "rev": 4,
+      "title": "OEM贴牌代加工工厂即食燕窝花胶粥海参粥自热汤小罐茶代用茶#选专业服务 #花胶粥",
+      "source_status": "待核转写",
+      "transcript_source": "Whisper",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "4ad1536a08394d95b8a9d409b32ce474",
+          "review": "warn",
+          "quality": "需修改"
+        },
+        {
+          "id": "b5d87260f36b40f9a1476dfff6de8d01",
+          "review": "warn",
+          "quality": "待人工审阅"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "已有候选，仍须结合逐稿审核与独立内容核查；未获人员A审批"
+    },
+    {
+      "index": 9,
+      "id": "2dd0dc837e4b9f2fc6b145d5392fb0605f5a98b70a83778293a16ca509050da3",
+      "rev": 8,
+      "title": "广州专做代加工的功能性食品源头工厂！ #源头工厂 #供应链 #代加工 #oem贴牌代加工 #工厂实拍视频",
+      "source_status": "待核转写",
+      "transcript_source": "Whisper",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "2c49cda793854d4b8f3bd43b8d33cdb7",
+          "review": "warn",
+          "quality": "需修改"
+        },
+        {
+          "id": "03b10bf4f61f4562818213c263e17c3d",
+          "review": "warn",
+          "quality": "待人工审阅"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "已有候选，仍须结合逐稿审核与独立内容核查；未获人员A审批；此前失败：模型返回的结构仍然无效：每个变体需要两行标题"
+    },
+    {
+      "index": 10,
+      "id": "9f86cd1990ea41425f4b8d96920acc9d59f2fb3b23cdaf50bcb053d5537d5c70",
+      "rev": 2,
+      "title": "仙佑医药，深耕外用大健康产品贴牌代工10余年自有工厂12万平，能够为您提供产品定制，来样定制免费包装设计，免费广审提报等360°贴心服务。#工厂实拍视频 #膏药贴牌代工 #膏药 #膏药代加工 #膏药OEM",
+      "source_status": "疑似幻觉",
+      "transcript_source": "Whisper",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "异业",
+      "scope_reason": "参考方为外用膏药代工，非已核实保健食品项目",
+      "v2": [],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "参考方为外用膏药代工，非已核实保健食品项目"
+    },
+    {
+      "index": 11,
+      "id": "4ad563845338e9b089006f7c177a495ec71e2a3d7b5c185e9f01a16623c086e9",
+      "rev": 9,
+      "title": "想找靠谱药食同源源头工厂的伙伴们看过来！ #源头工厂 #药食同源 #工厂实拍视频",
+      "source_status": "待核转写",
+      "transcript_source": "Whisper",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "cc09eb34fe2f4cfa8f557ceb4945e252",
+          "review": "warn",
+          "quality": "需修改"
+        },
+        {
+          "id": "9a047c07959e4f09b132e92288815fe1",
+          "review": "warn",
+          "quality": "待人工审阅"
+        }
+      ],
+      "curated_count": 1,
+      "legacy_segments": 0,
+      "reason": "已有候选，仍须结合逐稿审核与独立内容核查；未获人员A审批"
+    },
+    {
+      "index": 12,
+      "id": "261e718bd6bc8c407b299fa59bb116237b8e808f81c737bc01c03b95112703c3",
+      "rev": 3,
+      "title": "敢把生产线展示给你看的，才是真·大健康！ #生产车间现场 #自动化生产线#西安佑生制药 #揭秘 #大健康",
+      "source_status": "疑似幻觉",
+      "transcript_source": "Whisper",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "840b73854dbd42399a8eb4d761d55a53",
+          "review": "warn",
+          "quality": "来源待核"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "原识别含疑似幻觉；须核对原片，旧稿不得按可信原文使用"
+    },
+    {
+      "index": 13,
+      "id": "1a293fb0bd5908641f6f6011a104adbedb4b25d16bc2d3919f5dff9d27701457",
+      "rev": 3,
+      "title": "2025美国保健品市场复盘：3大热门赛道#美国保健品#跨境保健品#美国保健品代工#跨境保健品代工#保健品出海",
+      "source_status": "待核转写",
+      "transcript_source": "Whisper",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "51a6aae6eeeb45f9b5306e92569a3060",
+          "review": "block",
+          "quality": "阻止制作"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "已有候选，仍须结合逐稿审核与独立内容核查；未获人员A审批"
+    },
+    {
+      "index": 14,
+      "id": "94b9cd707d47218db33f58b2579dd9f020ff9432331894a4a34caaf68d6120d3",
+      "rev": 4,
+      "title": "植物饮品生产——轧盖 工厂沉浸式视频 药食同源大健康产品源头工厂#大健康 #源头工厂 #沉浸式 #工厂实拍 #oem",
+      "source_status": "纯画面",
+      "transcript_source": "",
+      "reference_kind": "silent",
+      "output_kind": "silent",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "08d27288dcc34ab59a49d2d1fccbcfe3",
+          "review": "warn",
+          "quality": "待人工审阅"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "参考方画面观察原创1稿；非原片口播；复审warn，收尾能力需核实，未获人员A审批"
+    },
+    {
+      "index": 15,
+      "id": "8007bf637f4e263a588990b442e7c8b2e9398105c04d24f9fb990dcfdb42c287",
+      "rev": 3,
+      "title": "18年大健康食品保健品源头工厂配方研发定制代加工 专业大健康功能性食品保健品源头工厂，承接配方研发定制oem贴牌一条龙服务。涵盖片剂，粉剂，胶囊，口服液，滋补花胶等全剂型生产线。欢迎咨询洽谈。#大健康源头工厂 #oem代加工 #大健康工厂哪家好",
+      "source_status": "待核转写",
+      "transcript_source": "Whisper",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "b480a44f5a6c4ad1b15bdcd9b58e33f7",
+          "review": "warn",
+          "quality": "需修改"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "已有候选，仍须结合逐稿审核与独立内容核查；未获人员A审批"
+    },
+    {
+      "index": 16,
+      "id": "9a53cdb4593bf8a4e15fb98793d9bba6cdd8a2477231421e20fb4e46f56e1c3a",
+      "rev": 5,
+      "title": "保健食品车间探秘之“进个车间不容易”富硒玉米粉混粉、灌装、贴标#源头实力厂家 #工厂实拍视频 #记录真实生活 #制造业 ",
+      "source_status": "疑似幻觉",
+      "transcript_source": "Whisper",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "6ebf3a1d00504509b8c7d8fc88cf6ae4",
+          "review": "warn",
+          "quality": "来源待核"
+        }
+      ],
+      "curated_count": 1,
+      "legacy_segments": 0,
+      "reason": "原识别含疑似幻觉；须核对原片，旧稿不得按可信原文使用"
+    },
+    {
+      "index": 17,
+      "id": "cf05c28b7edbb5f978bb9cbf83e31d77d8279a1310a1b32c1dd88d18781ee7e4",
+      "rev": 3,
+      "title": "大健康产业看清远#大健康食品源头工厂#药食同源代工#口服液代工#固体饮料代工#全剂型代工",
+      "source_status": "待核转写",
+      "transcript_source": "Whisper",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "48076e392f254917ac5cbfb216972f6f",
+          "review": "warn",
+          "quality": "需修改"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "已有候选，仍须结合逐稿审核与独立内容核查；未获人员A审批"
+    },
+    {
+      "index": 18,
+      "id": "0ae4a65aa8fe4e5b84109ead916ae669e26dfad6966cf9d337e1736ce4299cb4",
+      "rev": 3,
+      "title": "三分钟了解十万级保健品生产无尘车间#无尘车间 #保健品生产 #十万级净化车间",
+      "source_status": "疑似幻觉",
+      "transcript_source": "Whisper",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "844376123d3d4d65b6df7408880c1cb4",
+          "review": "warn",
+          "quality": "来源待核"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "原识别含疑似幻觉；须核对原片，旧稿不得按可信原文使用"
+    },
+    {
+      "index": 19,
+      "id": "90f4e6c00e8816a3ddf9ff7c956bb8c0658a9b985c9ccbea36078d029f1ab682",
+      "rev": 2,
+      "title": "蓝帽保健品超级工厂🔥🔥🔥 蓝帽保健品超级工厂!!!\n专业蓝帽保健品超级工厂!拥有十几年生产经验，10万级GMP净化车间。拥有近百个蓝帽批文，质量保证。欢迎各位到厂参观 #保健品 #专业生产厂家 #大健康 #源头工厂 #厂家直发品质保证",
+      "source_status": "待核转写",
+      "transcript_source": "Whisper",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "1df5571ea0d6448a96d7a6ae7d6fac8c",
+          "review": "warn",
+          "quality": "待人工审阅"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "已有候选，仍须结合逐稿审核与独立内容核查；未获人员A审批"
+    },
+    {
+      "index": 20,
+      "id": "453f0947be5ef8b8c48e2ba01ec8c17389f756f76250e134745483eba875b75f",
+      "rev": 7,
+      "title": "今天我们来纯元健康肇庆生产基地啦~ 这里占地8w+平方米，拥有多条自动生产线，八大剂型全矩阵生产体系落地！#纯元健康 #工厂溯源 #oem贴牌代加工 #大健康产业 #实拍工厂视频",
+      "source_status": "疑似幻觉",
+      "transcript_source": "Whisper",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "8ee76c784bb742a6890a3a41eb5beb15",
+          "review": "warn",
+          "quality": "来源待核"
+        },
+        {
+          "id": "52d30b7bbd624601936a40e55dadfccc",
+          "review": "warn",
+          "quality": "待人工审阅"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "原识别含疑似幻觉；须核对原片，旧稿不得按可信原文使用；此前失败：原文疑似识别幻觉，请先核对原片并填写原文"
+    },
+    {
+      "index": 21,
+      "id": "2ee82e64ebc461438d95509f0766176c26c3efd7f57713566d111035ac3b200a",
+      "rev": 2,
+      "title": "车间视频 #车间视频 #保健食品代加工 #保健食品OEM #源头厂家 #实力厂家",
+      "source_status": "待核转写",
+      "transcript_source": "Whisper",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "df0981ac59d64e8580d3ce7a92224b1b",
+          "review": "warn",
+          "quality": "待人工审阅"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "已有候选，仍须结合逐稿审核与独立内容核查；未获人员A审批；此前失败：模型返回的结构仍然无效：beed86c189674fb3b2e1f7ef9b60b3a1 的问题须引用该条原文，并提供修改建议"
+    },
+    {
+      "index": 22,
+      "id": "63af130ae5bfb9ef7e82a4e7f1314c137870770c1211aab784b824809854a930",
+      "rev": 7,
+      "title": "大健康源头工厂#跨境电商 #源头工厂 #加蓓康 #加蓓康保健食品工厂",
+      "source_status": "待核转写",
+      "transcript_source": "Whisper",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "cc8188c71a0142d4a3a6a1a166210402",
+          "review": "warn",
+          "quality": "待人工审阅"
+        }
+      ],
+      "curated_count": 1,
+      "legacy_segments": 0,
+      "reason": "已有候选，仍须结合逐稿审核与独立内容核查；未获人员A审批；此前失败：参考原文缺少可安全摘录的具体产品或工序，请核对原片"
+    },
+    {
+      "index": 23,
+      "id": "0c0e19315c01710646caa75780c97b6bce1e4f70d8edcda54a826febd28c309d",
+      "rev": 6,
+      "title": "跨境保健品oem全链路流程？#跨境 #跨境电商 #进口 #海外工厂 #海关",
+      "source_status": "待核转写",
+      "transcript_source": "Whisper",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "20bfb3dda0c4408b94c1a6917eac4706",
+          "review": "block",
+          "quality": "阻止制作"
+        },
+        {
+          "id": "1bc93423f6ff4b0bb6b886023f205e8b",
+          "review": "warn",
+          "quality": "待人工审阅"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "已有候选，仍须结合逐稿审核与独立内容核查；未获人员A审批"
+    },
+    {
+      "index": 24,
+      "id": "77ff57a317b819a701b3ebcf006b0a10561280d796d3c478352e13fc4c75e31d",
+      "rev": 2,
+      "title": "注意！近期平台新规来了！跨境保健品政策突变！品牌方所需合规指南💡#跨境电商 #进口保健品 #电商#跨境供应链",
+      "source_status": "待核转写",
+      "transcript_source": "Whisper",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "1745afe89bf4486b8f92f713c8bd091f",
+          "review": "warn",
+          "quality": "待人工审阅"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "已有候选，仍须结合逐稿审核与独立内容核查；未获人员A审批"
+    },
+    {
+      "index": 25,
+      "id": "1da5957e606a9d3b3a32754cbb8fe0e9eb485b4ce494d8f1e09c67690696b7df",
+      "rev": 4,
+      "title": "想挣钱就干保健品 #跨境保健品 #新西兰保健品#源头工厂#海外保健品#保健品",
+      "source_status": "待核转写",
+      "transcript_source": "Whisper",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "6b8456ec7a8141f3b5ca9dc1dddbfc43",
+          "review": "warn",
+          "quality": "待人工审阅"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "已有候选，仍须结合逐稿审核与独立内容核查；未获人员A审批；此前失败：参考原文缺少可安全摘录的具体产品或工序，请核对原片"
+    },
+    {
+      "index": 26,
+      "id": "e2bfdb7373a2a3db528c8f603227a0c9bbc58d48331118aec1773963c63db94b",
+      "rev": 3,
+      "title": "软胶囊代加工生产中#工厂实拍视频 山东美之健大健康食品贴牌代加工源头工厂，，2000➕成熟爆品配方，一站式OEM/ODM贴牌代加工，品牌现货批发（现有50多种现货批发代发）、包装设计、品牌策划、一件代发、出口代工，贴牌，备案，软胶囊，硬胶囊，特殊膳食，凝胶糖果，压片糖果，固体饮料，植物饮料、蓝帽落户、蓝帽备案#oem贴牌代加工 #源头工厂 #保健食品#软胶囊",
+      "source_status": "疑似幻觉",
+      "transcript_source": "Whisper",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "c00a6ee9b04f425982395995a370b9a8",
+          "review": "warn",
+          "quality": "来源待核"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "原识别含疑似幻觉；须核对原片，旧稿不得按可信原文使用"
+    },
+    {
+      "index": 27,
+      "id": "06368c9d88880347450cf328d2c0d69d6860ff6eeab1e91fef374de5a66720dd",
+      "rev": 2,
+      "title": "揭秘软胶囊生产车间，选择对的更省心 #保健食品代加工 #保健食品贴牌代加工 #软胶囊代加工 #凝胶糖果代加工 #凝胶糖果oem",
+      "source_status": "待核转写",
+      "transcript_source": "Whisper",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "b03aefa1b51549e7889badca2978c96a",
+          "review": "warn",
+          "quality": "待人工审阅"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "已有候选，仍须结合逐稿审核与独立内容核查；未获人员A审批"
+    },
+    {
+      "index": 28,
+      "id": "fa9e9a262e7688d9da7bd958854cb649005c7f576c5abcd7f41f9bf7df57f8e5",
+      "rev": 4,
+      "title": "百合生物技术股份有限公司 软胶囊生产工厂#软胶囊#高新技术企业 #工厂实拍视频",
+      "source_status": "待核转写",
+      "transcript_source": "Whisper",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "d3fd1210ff814e5e9c3dd8646a5a493d",
+          "review": "warn",
+          "quality": "待人工审阅"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "已有候选，仍须结合逐稿审核与独立内容核查；未获人员A审批"
+    },
+    {
+      "index": 29,
+      "id": "dd6bdfada954e7d8c505ab73299a729e5c850bfb9be9de6bdf41bc3a9796a515",
+      "rev": 9,
+      "title": "源头厂家多列粉剂包装机，专门用来灌装条包粉剂，代餐粉、中药粉、调味粉都可以生产，计量精准，产能高，支持定制。 #多列粉剂包装机  #代餐粉包装机  #中药粉包装机  #调料粉包装机  #粉剂条包机",
+      "source_status": "待核转写",
+      "transcript_source": "Whisper底稿，独立画面字幕校对（未独立听辨）",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "cf0d46d92f2043e9a1a112abb389a092",
+          "review": "warn",
+          "quality": "需修改"
+        },
+        {
+          "id": "d40f0757f62c467e982640fc67f606dd",
+          "review": "warn",
+          "quality": "待人工审阅"
+        }
+      ],
+      "curated_count": 1,
+      "legacy_segments": 0,
+      "reason": "已有候选，仍须结合逐稿审核与独立内容核查；未获人员A审批"
+    },
+    {
+      "index": 30,
+      "id": "9d21f6c51043cff9aa08c7dffc22acce05e9cf9fa4af5db0b6ce54da31e37f46",
+      "rev": 2,
+      "title": "多列背封粉末/粉剂包装机，1-100克小袋条包条形条状灌装机 #多列包装机 #多列粉末包装机 #多列背封粉末包装机 #多列粉剂包装机 #多列机厂家 占地面积小，2-10列定制，长/短螺杆，伺服电机控制，适用于食品：咖啡粉、奶粉、蛋白粉、可可粉、调味料、白砂糖，保健品：中药粉、三七粉、人参粉、益生菌粉，医药：药粉、颗粒剂（细粉），日化：洗衣粉、洗衣液粉、香体粉。",
+      "source_status": "画面固定文字",
+      "transcript_source": "Whisper",
+      "reference_kind": "fixed",
+      "output_kind": "fixed",
+      "scope_status": "食品用途待核",
+      "scope_reason": "通用粉剂包装设备，食品用途尚未核实",
+      "v2": [],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "通用粉剂包装设备，食品用途尚未核实"
+    },
+    {
+      "index": 31,
+      "id": "8b4cb6c740ea400381e375ab17d9b20ef1a6b5fd12b4e578ea8248de7b3b69bf",
+      "rev": 2,
+      "title": "惠泽制药宣传片 #大健康产品代工 #日本保健品代工 #跨境保健品",
+      "source_status": "待核转写",
+      "transcript_source": "Whisper",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "ec6c79256006402982506ae3c0b77f67",
+          "review": "warn",
+          "quality": "待人工审阅"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "已有候选，仍须结合逐稿审核与独立内容核查；未获人员A审批"
+    },
+    {
+      "index": 32,
+      "id": "72bdc8d2afc14930e578e832017e3dccde7c59075e10b55b5852010d46356ca9",
+      "rev": 3,
+      "title": "#源头实力厂家 #专业生产厂家 #保健食品 #跨境",
+      "source_status": "疑似幻觉",
+      "transcript_source": "Whisper",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "7994d1945f574851aa01272ee5d7c85b",
+          "review": "warn",
+          "quality": "来源待核"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "原识别含疑似幻觉；须核对原片，旧稿不得按可信原文使用"
+    },
+    {
+      "index": 33,
+      "id": "cf4fadc139f60c813f2d078f794bf3a5cbedad606a5cb2b889c170dc3249e86c",
+      "rev": 3,
+      "title": "牛至油软胶囊膳食营养补充剂源头厂家海外保健品贴牌定制加工跨境出口专供#软胶囊代加工 #牛至油胶囊 #跨境保健品供应链 #海外工厂贴牌 #软胶囊出口",
+      "source_status": "画面固定文字",
+      "transcript_source": "",
+      "reference_kind": "fixed",
+      "output_kind": "subtitles",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "dabe756006df447d8bc359a76d731d6f",
+          "review": "warn",
+          "quality": "待人工审阅"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "已有候选，仍须结合逐稿审核与独立内容核查；未获人员A审批"
+    },
+    {
+      "index": 34,
+      "id": "0f48e3f7c3b8678cf1831bb8c7567a4d38d2cf922e88e7eeac2532471532165b",
+      "rev": 2,
+      "title": "认准科瑞德，解决你的代工难题。 #大健康 #代加工 #ODM #OEM #保健品",
+      "source_status": "待核转写",
+      "transcript_source": "Whisper",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "c7c00c1b62624aefa4469400699a9da4",
+          "review": "warn",
+          "quality": "待人工审阅"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "已有候选，仍须结合逐稿审核与独立内容核查；未获人员A审批"
+    },
+    {
+      "index": 35,
+      "id": "9cdd0e10dcfe6aa9896ed9b8e90202008cbde4dd59511902ef2e13a49e961ba5",
+      "rev": 2,
+      "title": "DHA藻油软胶囊代加工 源头工厂 一站式服务 #oem贴牌代加工 #源头工厂 #保健食品 #代工厂 #软胶囊代加工",
+      "source_status": "待核转写",
+      "transcript_source": "Whisper",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "ed3974f9354b4541bc8d2c3dc45f639f",
+          "review": "warn",
+          "quality": "待人工审阅"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "已有候选，仍须结合逐稿审核与独立内容核查；未获人员A审批"
+    },
+    {
+      "index": 36,
+      "id": "81faf896602629887d3f200252d98f8ae2112478b22a9081d7eafddf0c1325fb",
+      "rev": 2,
+      "title": "大健康时代，想找大健康食品代工厂的老板看过来！中山美太支持 OEM 贴牌、ODM 定制，可小批量打样试产，大单排产稳定，欢迎洽谈新品合作。#保健食品OEM贴牌 #保健食品ODM定制 #保健食品代加工  #功能性食品代工  #特膳食品代工厂  #广东保健食品代工 #固体饮料代工 #口服液代加工 #大健康食品贴牌 #中山美太保健食品",
+      "source_status": "待核转写",
+      "transcript_source": "Whisper",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "bd7e950017cf4edc8bf33ab8970e36d3",
+          "review": "warn",
+          "quality": "待人工审阅"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "已有候选，仍须结合逐稿审核与独立内容核查；未获人员A审批"
+    },
+    {
+      "index": 37,
+      "id": "7f8813a173755f105fbcbefdaa4bf86034b02ac34652bd5982ee6bf03b692683",
+      "rev": 2,
+      "title": "做大健康食品一定要知道这家代工厂🏭 #保健品代工 #保健品oem代加工 #大健康食品代加工 #跨境保健品供应链 #保健品代工厂家",
+      "source_status": "待核转写",
+      "transcript_source": "Whisper",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "03a22037e3c64220b2908f64a954de6f",
+          "review": "warn",
+          "quality": "待人工审阅"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "已有候选，仍须结合逐稿审核与独立内容核查；未获人员A审批"
+    },
+    {
+      "index": 38,
+      "id": "7f71e9ad1efd3a30d74af192c460bd6f43eb9adc72aaae6b6e4ed6c64e2fe748",
+      "rev": 2,
+      "title": "跨境系列-肌酸运动固体饮料，可一站式承接海外代工，适配欧美营养赛道需求#海外膳食补充剂 #大健康食品 #OEM #ODM",
+      "source_status": "待核转写",
+      "transcript_source": "Whisper",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "914236bd42a54204bece5e0fbfdd815c",
+          "review": "warn",
+          "quality": "待人工审阅"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "已有候选，仍须结合逐稿审核与独立内容核查；未获人员A审批"
+    },
+    {
+      "index": 39,
+      "id": "3967cf14a6da1fd19877d7b2de8dec574d102d510721f91c8a72718ae1a9ac36",
+      "rev": 2,
+      "title": "一起来参观胶原蛋白实验室#胶原蛋白#胶原蛋白肽 #源头实力厂家 #胶原满满 #只做高品质  #抖音好物年货节",
+      "source_status": "待核转写",
+      "transcript_source": "Whisper",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "b9067e61bedf4af0a380a85146b13c75",
+          "review": "warn",
+          "quality": "待人工审阅"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "已有候选，仍须结合逐稿审核与独立内容核查；未获人员A审批"
+    },
+    {
+      "index": 40,
+      "id": "551879de8fde167bf2a3647e66b3e4164e3b5ddf35dbcfc84b1023f7a4be97a6",
+      "rev": 2,
+      "title": "【💊研发员的内心独白】\n🔬实验室里的每一次较真\n让苦涩变甜蜜～\n每一款产品 都是对健康的❤️承诺！\n#加蓓健康 #保健品 #代工厂  #研发 #实验室",
+      "source_status": "待核转写",
+      "transcript_source": "Whisper",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "fb53afe841654327b49302f48a14eb44",
+          "review": "warn",
+          "quality": "待人工审阅"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "已有候选，仍须结合逐稿审核与独立内容核查；未获人员A审批"
+    },
+    {
+      "index": 41,
+      "id": "283606f9e7d33f85513147a4eca82eb13a243dfd9257216853ee8388d59177fa",
+      "rev": 2,
+      "title": "香港保健品质检检测实验室案例#香港实验室 #质检实验室 #保健品 #实验室 #实验室建设一站式服务",
+      "source_status": "待核转写",
+      "transcript_source": "Whisper",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "9c7d20a0eddf4ff6b02c87792f503e90",
+          "review": "warn",
+          "quality": "待人工审阅"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "已有候选，仍须结合逐稿审核与独立内容核查；未获人员A审批"
+    },
+    {
+      "index": 42,
+      "id": "56d7bb65b0af9ee4a63648944851ae427ab02580efbd4e2033e41fb5102bd1ca",
+      "rev": 6,
+      "title": "全产业链保健品源头工厂\n带您揭秘百万级物流云仓的魅力，订单再多，也能当天发完，爆单不爆仓👍\n#源头实力厂家 #仓库实拍 #云仓一件代发 #佐宁物流",
+      "source_status": "纯画面",
+      "transcript_source": "疑似识别幻觉：背景音乐歌词非口播，待核实",
+      "reference_kind": "silent",
+      "output_kind": "subtitles",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "444aaf4898b04c8da54a4c724ea0dfe0",
+          "review": "warn",
+          "quality": "待人工审阅"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "无可靠口播/字幕原文；仅可使用已核对画面观察；此前失败：参考原文缺少可安全摘录的具体产品或工序，请核对原片"
+    },
+    {
+      "index": 43,
+      "id": "5ddd53dfca5b4e5b751ed33c5a4f1948b0a1283f528f6de317f35b17f23a5b96",
+      "rev": 3,
+      "title": "做好的保健品，最后都到这儿 走出洁净车间，进成品仓库。一箱箱码在托盘上，等着发货。 \n希尔福｜中美两地自有保健品工厂，OEM/ODM 贴牌代工。品牌方合作看主页。\n#保健品 #oem贴牌代加工 #保健品代工 #源头工厂 #工厂实拍视频 #仓库 #希尔福",
+      "source_status": "画面固定文字",
+      "transcript_source": "Whisper",
+      "reference_kind": "fixed",
+      "output_kind": "subtitles",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "f082d98ef92d4ddd94d7354677d0d2ae",
+          "review": "warn",
+          "quality": "待人工审阅"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "已有候选，仍须结合逐稿审核与独立内容核查；未获人员A审批；此前失败：参考原文缺少可安全摘录的具体产品或工序，请核对原片"
+    },
+    {
+      "index": 44,
+      "id": "2b2b8a8a042aad7d42d529d8ad46b62cd1247e9b9a7d7aa6147d45c2ee239186",
+      "rev": 4,
+      "title": "走进一家保健品代工厂：从车间走廊到仓库出货 #保健品代工 #OEM工厂 #源头工厂 #工厂实拍",
+      "source_status": "待核转写",
+      "transcript_source": "Whisper",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "b87884cefa01422e952b5f1fa81d1c5a",
+          "review": "warn",
+          "quality": "待人工审阅"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "已有候选，仍须结合逐稿审核与独立内容核查；未获人员A审批；此前失败：模型返回的结构仍然无效：每个锚点须逐字摘自参考原文或已校正画面，短原文可直接使用全文，另填写讲述角度"
+    },
+    {
+      "index": 45,
+      "id": "538d2bfc95e35bfff24f00a0f3c8b462fd020a4b6daf16e8d5890a246262764d",
+      "rev": 3,
+      "title": "十万级洁净车间闭着眼随便建？ #洁净车间 #净化工程 #净化车间 #无尘车间 #洁净工程",
+      "source_status": "待核转写",
+      "transcript_source": "Whisper",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "异业",
+      "scope_reason": "参考方主题为净化工程建设，非已核实保健食品生产服务",
+      "v2": [
+        {
+          "id": "b3e483619f6d4ed38fd38242f3e4afca",
+          "review": "warn",
+          "quality": "来源待核"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "参考方主题为净化工程建设，非已核实保健食品生产服务"
+    },
+    {
+      "index": 46,
+      "id": "aafd8cc4adf8525c91845189156879426e2ab283ab327cc0dc91e928d9e2312c",
+      "rev": 11,
+      "title": "#汇包装3D云打样 #包装设计  #包装盒渲染  #包装盒打样  #3D包装效果图",
+      "source_status": "已提供",
+      "transcript_source": "已有人工核对原文：包装原片实验记录",
+      "reference_kind": "subtitles",
+      "output_kind": "subtitles",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "8a095a3cf7a44b62aea4247c1de028c0",
+          "review": "warn",
+          "quality": "需修改"
+        },
+        {
+          "id": "a1403efca960468f8f3e68cd9dbcc4d5",
+          "review": "warn",
+          "quality": "正文核对通过，镜头待核"
+        },
+        {
+          "id": "bafa367584f5469faacc6fd163bc5457",
+          "review": "warn",
+          "quality": "正文核对通过，镜头待核"
+        },
+        {
+          "id": "cb10b25b85504d02b7dcb74b86e82fd2",
+          "review": "warn",
+          "quality": "正文核对通过，镜头待核"
+        }
+      ],
+      "curated_count": 1,
+      "legacy_segments": 0,
+      "reason": "已有候选，仍须结合逐稿审核与独立内容核查；未获人员A审批"
+    },
+    {
+      "index": 47,
+      "id": "f777f1a3a36e4849f399de8beb2e6d52fa4c91005271e8acc641286b6e772701",
+      "rev": 2,
+      "title": "香港御安营养品制造有限公司，大健康产业OEM，香港自有工厂，ISO22000，GMP，HACCP，FDA资质齐全#香港保健品 #香港保健品代工 #oem贴牌代加工 #源头工厂 #药食同源",
+      "source_status": "待核转写",
+      "transcript_source": "Whisper",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "34dc327aeae74679b78b3792060043e7",
+          "review": "warn",
+          "quality": "待人工审阅"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "已有候选，仍须结合逐稿审核与独立内容核查；未获人员A审批"
+    },
+    {
+      "index": 48,
+      "id": "3a98fb11fc8549ee835c505b21cc616dcf7876b9a1af18d3df913899d89d41b8",
+      "rev": 2,
+      "title": "半自动胶囊填充机，胶囊自动灌装设备，操作简单，产量大，适合小批量生产。#胶囊灌装机 #胶囊填充机 #胶囊填充设备",
+      "source_status": "疑似幻觉",
+      "transcript_source": "Whisper",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "食品用途待核",
+      "scope_reason": "半自动胶囊设备展示，食品用途尚未核实",
+      "v2": [],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "半自动胶囊设备展示，食品用途尚未核实"
+    },
+    {
+      "index": 49,
+      "id": "5f98f61ff24464ddacd22b3c0b6ce775688537a638d9f70a3f8ed47af3b07d4d",
+      "rev": 3,
+      "title": "自动胶囊填充机，自动分离胶囊壳，自动填粉，自动合体锁囊。#胶囊灌装机 #胶囊填充机 #胶囊机",
+      "source_status": "疑似幻觉",
+      "transcript_source": "疑似语音识别幻觉，待核实",
+      "reference_kind": "unknown",
+      "output_kind": "unknown",
+      "scope_status": "食品用途待核",
+      "scope_reason": "胶囊填充设备展示，食品用途尚未核实",
+      "v2": [],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "胶囊填充设备展示，食品用途尚未核实"
+    },
+    {
+      "index": 50,
+      "id": "52a3bde08f55fd5104453a53ddfdd2b4f8321b2ae3f9bb32b1b05e9c51a1bef5",
+      "rev": 2,
+      "title": "3.4号内\n大片剂压片机@\n干粉/颗粒☞直接压片✔\n模具可定制✔\n在线指导✔\n#设备生产厂家 \n#制药设备 \n#压片 \n#机械设备",
+      "source_status": "疑似幻觉",
+      "transcript_source": "Whisper",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "食品用途待核",
+      "scope_reason": "压片设备展示，食品用途尚未核实",
+      "v2": [],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "压片设备展示，食品用途尚未核实"
+    },
+    {
+      "index": 51,
+      "id": "096f18867efa3935c7e28430af825a97e1a9fef7b4b64f14020566e66a4c214d",
+      "rev": 2,
+      "title": "旋转式压片机。#压片机生产厂家 #旋转式压片机 #压片机",
+      "source_status": "画面字幕",
+      "transcript_source": "",
+      "reference_kind": "subtitles",
+      "output_kind": "subtitles",
+      "scope_status": "食品用途待核",
+      "scope_reason": "旋转压片设备展示，食品用途尚未核实",
+      "v2": [],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "旋转压片设备展示，食品用途尚未核实"
+    },
+    {
+      "index": 52,
+      "id": "3d140819857814fc9177db08e6b6092e0a1432f4ca23352b96e3f4744811657c",
+      "rev": 2,
+      "title": "全产业链源头代加工厂#企业实拍 #源头实力厂家 #oem贴牌代加工 #代加工#大健康",
+      "source_status": "待核转写",
+      "transcript_source": "Whisper GPU 自动转写，待逐字核对",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [
+        {
+          "id": "44e10096a7d64d2fb55ab8f089391d88",
+          "review": "warn",
+          "quality": "待人工审阅"
+        }
+      ],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "已有候选，仍须结合逐稿审核与独立内容核查；未获人员A审批"
+    },
+    {
+      "index": 53,
+      "id": "7a7aa4f944221fcf0a6c9fb48ed60e6aed5629c6c075b3d817f4c8c6ad519889",
+      "rev": 1,
+      "title": "今天带大家沉浸式体验员工的一天#oem贴牌代加工 #贴牌代加工 #源头工厂 #贵州正道生物科技有限公司 #工厂实拍视频",
+      "source_status": "疑似幻觉",
+      "transcript_source": "Whisper",
+      "reference_kind": "spoken",
+      "output_kind": "spoken",
+      "scope_status": "适用性待核",
+      "scope_reason": "",
+      "v2": [],
+      "curated_count": 0,
+      "legacy_segments": 0,
+      "reason": "抽帧见膏状物装罐及涂布，食品用途未核实，不生成工厂稿；原ASR疑似幻觉"
+    }
+  ]
+}

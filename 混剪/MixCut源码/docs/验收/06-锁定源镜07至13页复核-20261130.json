@@ -1,0 +1,2844 @@
+{
+  "created": "2026-11-30T22:36:37",
+  "source_manifest": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\mixcut-stage06-all-sources\\名单.json",
+  "current_ref_rev": 227,
+  "scope": "序号121–241，中帧与部分实际裁切抽核，非已完成成片验收",
+  "rows": [
+    {
+      "index": 121,
+      "source": "山东美之健医药科技有限公司企业店_7444419568115731738",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\山东美之健医药科技有限公司企业店_7444419568115731738\\shot_03_011.7-017.9.mp4",
+      "sha256": "59cd85d8ff895f93d063d0420e13d6a37f6da7a214d1ae97afa074f7bd778340",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 1,
+          "shot": 5,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "接着把还没问清的细节逐项记下来。"
+        },
+        {
+          "film": 7,
+          "shot": 14,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "再按项目和目标市场讨论需要核对哪些记录。"
+        },
+        {
+          "film": 8,
+          "shot": 14,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "再把来料信息与项目要求放在一起核对。"
+        },
+        {
+          "film": 9,
+          "shot": 5,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "对照这次项目，把需要核对的地方标出来。"
+        },
+        {
+          "film": 12,
+          "shot": 12,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "手上已有配方或参考样，就把想保留的剂型、"
+        }
+      ]
+    },
+    {
+      "index": 122,
+      "source": "山东美之健医药科技有限公司企业店_7444419568115731738",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\山东美之健医药科技有限公司企业店_7444419568115731738\\shot_04_017.9-020.8.mp4",
+      "sha256": "ea0ba90171f81ac5077c2f4a6d9ef960cdd5e75d69ec3883050846f13e9ba935",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 5,
+          "shot": 18,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "这样从手上的样品回到具体批次，"
+        }
+      ]
+    },
+    {
+      "index": 123,
+      "source": "山东鲲龙健康产业集团有限公司官方号_7713856859547728377",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\山东鲲龙健康产业集团有限公司官方号_7713856859547728377\\shot_01_000.0-002.2.mp4",
+      "sha256": "83dcdc0f3e45331f0e5a02738cd8d694ea35bd47c40ef687255b365145b328c6",
+      "exists": true,
+      "review": "同行10万级GMP净化车间硬字居中",
+      "recommendation": "替换或排除文字后复核",
+      "uses": [
+        {
+          "film": 3,
+          "shot": 18,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "如果有不一致，先请对方说明差异和处理方式，"
+        },
+        {
+          "film": 10,
+          "shot": 8,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "先把你已经定下来的东西写清楚。"
+        }
+      ]
+    },
+    {
+      "index": 124,
+      "source": "山东鲲龙健康产业集团有限公司官方号_7713856859547728377",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\山东鲲龙健康产业集团有限公司官方号_7713856859547728377\\shot_02_002.2-004.3.mp4",
+      "sha256": "200357f96f044ae60a989e0b8aadd31af12300c491cd6ece32ee1ea6e8e48242",
+      "exists": true,
+      "review": "同行10万级GMP净化车间硬字居中",
+      "recommendation": "替换或排除文字后复核",
+      "uses": [
+        {
+          "film": 1,
+          "shot": 18,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "再继续下一步。"
+        },
+        {
+          "film": 7,
+          "shot": 5,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "接着把还没问清的细节逐项记下来。"
+        },
+        {
+          "film": 12,
+          "shot": 20,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "两家工厂都拿到这张需求单后，把答复放在一起看。"
+        }
+      ]
+    },
+    {
+      "index": 125,
+      "source": "山东鲲龙健康产业集团有限公司官方号_7713856859547728377",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\山东鲲龙健康产业集团有限公司官方号_7713856859547728377\\shot_03_004.3-006.4.mp4",
+      "sha256": "5eb52fd89a419ecc008d8e35e13ee4b1f6990ffbebd573d37087409f3e5eceab",
+      "exists": true,
+      "review": "同行10万级GMP净化车间硬字居中",
+      "recommendation": "替换或排除文字后复核",
+      "uses": [
+        {
+          "film": 9,
+          "shot": 1,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "拿起手里的资料，先核哪项？"
+        }
+      ]
+    },
+    {
+      "index": 126,
+      "source": "广东昊锐净化机电工程_7346048674952236328",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\广东昊锐净化机电工程_7346048674952236328\\shot_03_033.3-045.1.mp4",
+      "sha256": "2238e926767920d77ee0069de870b277b98c30781a6ea5a1f5d070b4a72ce9ff",
+      "exists": true,
+      "review": "原始标题为十万级保健品生产无尘车间，作者为工程方；可作为洁净工程示例，不证明本厂资质或具体生产",
+      "recommendation": "按统一方案标明同类洁净工程参考",
+      "uses": [
+        {
+          "film": 14,
+          "shot": 10,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "再拿项目的品名去核。"
+        }
+      ]
+    },
+    {
+      "index": 127,
+      "source": "广东昊锐净化机电工程_7346048674952236328",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\广东昊锐净化机电工程_7346048674952236328\\shot_04_045.1-047.3.mp4",
+      "sha256": "5ec5866af6d4f85b7bd877272fa0e1ee591115d981b1f46a31b15c12bacf0100",
+      "exists": true,
+      "review": "原始标题为十万级保健品生产无尘车间，作者为工程方；可作为洁净工程示例，不证明本厂资质或具体生产",
+      "recommendation": "按统一方案标明同类洁净工程参考",
+      "uses": [
+        {
+          "film": 7,
+          "shot": 1,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "看过样品，选厂就定了吗？"
+        }
+      ]
+    },
+    {
+      "index": 128,
+      "source": "广东昊锐净化机电工程_7346048674952236328",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\广东昊锐净化机电工程_7346048674952236328\\shot_05_047.3-048.5.mp4",
+      "sha256": "e5ca5b451269ea31c2dcd60163c12b1a92328b26f333127fcb8ace28a76a4076",
+      "exists": true,
+      "review": "原始标题为十万级保健品生产无尘车间，作者为工程方；可作为洁净工程示例，不证明本厂资质或具体生产",
+      "recommendation": "按统一方案标明同类洁净工程参考",
+      "uses": [
+        {
+          "film": 11,
+          "shot": 3,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "去跨境保健食品工厂，先看哪儿？"
+        }
+      ]
+    },
+    {
+      "index": 129,
+      "source": "广东昊锐净化机电工程_7346048674952236328",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\广东昊锐净化机电工程_7346048674952236328\\shot_08_063.6-065.3.mp4",
+      "sha256": "8331a2b303a9fc4bcdd8ddad467e10a47a905218ed7680bbeccb75d500a06a33",
+      "exists": true,
+      "review": "原始标题为十万级保健品生产无尘车间，作者为工程方；可作为洁净工程示例，不证明本厂资质或具体生产",
+      "recommendation": "按统一方案标明同类洁净工程参考",
+      "uses": [
+        {
+          "film": 1,
+          "shot": 3,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "看过样品，选厂就定了吗？"
+        },
+        {
+          "film": 15,
+          "shot": 7,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "再拿项目的品名去核。"
+        }
+      ]
+    },
+    {
+      "index": 130,
+      "source": "广东昊锐净化机电工程_7346048674952236328",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\广东昊锐净化机电工程_7346048674952236328\\shot_14_076.3-087.4.mp4",
+      "sha256": "5b92f921d681b2c52511c5458914953de3fa15966b46f77ae117b979799efd0d",
+      "exists": true,
+      "review": "原始标题为十万级保健品生产无尘车间，作者为工程方；可作为洁净工程示例，不证明本厂资质或具体生产",
+      "recommendation": "按统一方案标明同类洁净工程参考",
+      "uses": [
+        {
+          "film": 13,
+          "shot": 13,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "装量和想调整的地方分开写。"
+        }
+      ]
+    },
+    {
+      "index": 131,
+      "source": "广东昊锐净化机电工程_7346048674952236328",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\广东昊锐净化机电工程_7346048674952236328\\shot_15_087.4-090.5.mp4",
+      "sha256": "28335e72b207ba855120eadcbb350c5dda07d4f20e209104b9a8616cac29d9cf",
+      "exists": true,
+      "review": "原始标题为十万级保健品生产无尘车间，作者为工程方；可作为洁净工程示例，不证明本厂资质或具体生产",
+      "recommendation": "按统一方案标明同类洁净工程参考",
+      "uses": [
+        {
+          "film": 4,
+          "shot": 13,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "再把来料信息与项目要求放在一起核对。"
+        },
+        {
+          "film": 10,
+          "shot": 6,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "给香港保健食品工厂发新品需求时，"
+        }
+      ]
+    },
+    {
+      "index": 132,
+      "source": "广东昊锐净化机电工程_7346048674952236328",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\广东昊锐净化机电工程_7346048674952236328\\shot_18_101.1-102.0.mp4",
+      "sha256": "0fc354717e5db178889e5482551b369a26dfac4e23697d3f6c45daaab9ef64dc",
+      "exists": true,
+      "review": "原始标题为十万级保健品生产无尘车间，作者为工程方；可作为洁净工程示例，不证明本厂资质或具体生产",
+      "recommendation": "按统一方案标明同类洁净工程参考",
+      "uses": [
+        {
+          "film": 12,
+          "shot": 24,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "把这些问题记进打样单，等样品到手，"
+        }
+      ]
+    },
+    {
+      "index": 133,
+      "source": "广东昊锐净化机电工程_7346048674952236328",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\广东昊锐净化机电工程_7346048674952236328\\shot_23_146.5-151.9.mp4",
+      "sha256": "fc2c32e7b53aa8524b28849d032927bb3485a92e66deeff9603d27ca2228f258",
+      "exists": true,
+      "review": "原始标题为十万级保健品生产无尘车间，作者为工程方；可作为洁净工程示例，不证明本厂资质或具体生产",
+      "recommendation": "按统一方案标明同类洁净工程参考",
+      "uses": [
+        {
+          "film": 8,
+          "shot": 2,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "拿起手里的资料，先核哪项？"
+        },
+        {
+          "film": 12,
+          "shot": 2,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "先准备同一份需求，再看答复里的具体细节。"
+        }
+      ]
+    },
+    {
+      "index": 134,
+      "source": "广元生物大健康贴牌代工源头工厂_7526834988160322873",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\广元生物大健康贴牌代工源头工厂_7526834988160322873\\shot_02_012.9-014.7.mp4",
+      "sha256": "8c0fffb858597aba970dc8e0a773e99e71c097f841038662ddf2a5ef74cc26d7",
+      "exists": true,
+      "review": "原片同行宣传字，锁定计划已裁切；134–136抽样已避开",
+      "recommendation": "其余裁切后逐条复核",
+      "uses": [
+        {
+          "film": 13,
+          "shot": 8,
+          "still_matches_current_sha": true,
+          "crop_area": [
+            0,
+            0,
+            720,
+            800
+          ],
+          "label": "同类食品工厂实拍参考",
+          "cue": "可以请我们拿样品对着规格讲，哪些能沿用，"
+        }
+      ]
+    },
+    {
+      "index": 135,
+      "source": "广元生物大健康贴牌代工源头工厂_7526834988160322873",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\广元生物大健康贴牌代工源头工厂_7526834988160322873\\shot_03_014.7-016.0.mp4",
+      "sha256": "17520db295ed3919f957d1d60c9a26c154561fd228e0d7cd323cdd8e7f0e0a0b",
+      "exists": true,
+      "review": "原片同行宣传字，锁定计划已裁切；134–136抽样已避开",
+      "recommendation": "其余裁切后逐条复核",
+      "uses": [
+        {
+          "film": 15,
+          "shot": 1,
+          "still_matches_current_sha": true,
+          "crop_area": [
+            0,
+            0,
+            720,
+            800
+          ],
+          "label": "同类食品工厂实拍参考",
+          "cue": "拿起手里的资料，先核哪项？"
+        }
+      ]
+    },
+    {
+      "index": 136,
+      "source": "广元生物大健康贴牌代工源头工厂_7526834988160322873",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\广元生物大健康贴牌代工源头工厂_7526834988160322873\\shot_04_016.0-017.6.mp4",
+      "sha256": "989fe7ad5da9f4723520c8afa80b7a2470d919c84b45da172fc812e001f4d7f3",
+      "exists": true,
+      "review": "原片同行宣传字，锁定计划已裁切；134–136抽样已避开",
+      "recommendation": "其余裁切后逐条复核",
+      "uses": [
+        {
+          "film": 7,
+          "shot": 2,
+          "still_matches_current_sha": true,
+          "crop_area": [
+            0,
+            0,
+            720,
+            800
+          ],
+          "label": "同类食品工厂实拍参考",
+          "cue": "看过样品，选厂就定了吗？"
+        }
+      ]
+    },
+    {
+      "index": 137,
+      "source": "广元生物大健康贴牌代工源头工厂_7526834988160322873",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\广元生物大健康贴牌代工源头工厂_7526834988160322873\\shot_07_020.5-021.3.mp4",
+      "sha256": "0c186d6bbcc6c23df63877dc698c5cbfc5edf6dd3270590f18b0d68ad6f58f22",
+      "exists": true,
+      "review": "原片同行宣传字，锁定计划已裁切；134–136抽样已避开",
+      "recommendation": "其余裁切后逐条复核",
+      "uses": [
+        {
+          "film": 14,
+          "shot": 2,
+          "still_matches_current_sha": true,
+          "crop_area": [
+            0,
+            0,
+            720,
+            800
+          ],
+          "label": "同类食品工厂实拍参考",
+          "cue": "看过样品，选厂就定了吗？"
+        }
+      ]
+    },
+    {
+      "index": 138,
+      "source": "广元生物大健康贴牌代工源头工厂_7526834988160322873",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\广元生物大健康贴牌代工源头工厂_7526834988160322873\\shot_10_023.9-025.0.mp4",
+      "sha256": "52a8c4c4c22bbf90f5fa3081ae1fc9887377be11481061c238cf3a01b6e0db3a",
+      "exists": true,
+      "review": "原片同行宣传字，锁定计划已裁切；134–136抽样已避开",
+      "recommendation": "其余裁切后逐条复核",
+      "uses": [
+        {
+          "film": 10,
+          "shot": 3,
+          "still_matches_current_sha": true,
+          "crop_area": [
+            0,
+            0,
+            720,
+            800
+          ],
+          "label": "同类食品工厂实拍参考",
+          "cue": "从你的项目出发，把要核对的事情列清楚。"
+        }
+      ]
+    },
+    {
+      "index": 139,
+      "source": "广元生物大健康贴牌代工源头工厂_7526834988160322873",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\广元生物大健康贴牌代工源头工厂_7526834988160322873\\shot_11_025.0-026.3.mp4",
+      "sha256": "22a38a9046cc8a96fe4cbce4c2d5ca8fa24bd04d63080174e9b1c2dfc521e17a",
+      "exists": true,
+      "review": "原片同行宣传字，锁定计划已裁切；134–136抽样已避开",
+      "recommendation": "其余裁切后逐条复核",
+      "uses": [
+        {
+          "film": 11,
+          "shot": 6,
+          "still_matches_current_sha": true,
+          "crop_area": [
+            0,
+            0,
+            720,
+            800
+          ],
+          "label": "同类食品工厂实拍参考",
+          "cue": "看完包装，再问工厂出货时能给你看哪些单据。"
+        }
+      ]
+    },
+    {
+      "index": 140,
+      "source": "广元生物大健康贴牌代工源头工厂_7526834988160322873",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\广元生物大健康贴牌代工源头工厂_7526834988160322873\\shot_15_029.2-030.8.mp4",
+      "sha256": "1432d99c24733c7b12218c0ecfa0f9e8996bf7777163cdad5b269cf191b8f88c",
+      "exists": true,
+      "review": "原片同行宣传字，锁定计划已裁切；134–136抽样已避开",
+      "recommendation": "其余裁切后逐条复核",
+      "uses": [
+        {
+          "film": 4,
+          "shot": 3,
+          "still_matches_current_sha": true,
+          "crop_area": [
+            0,
+            0,
+            720,
+            800
+          ],
+          "label": "同类食品工厂实拍参考",
+          "cue": "先准备同一份需求，再看答复里的具体细节。"
+        }
+      ]
+    },
+    {
+      "index": 141,
+      "source": "广元生物大健康贴牌代工源头工厂_7526834988160322873",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\广元生物大健康贴牌代工源头工厂_7526834988160322873\\shot_16_030.8-032.7.mp4",
+      "sha256": "f5a330b60696b52b254687a163b83f5f430e4c32c67c3f7e6481dbf87027708a",
+      "exists": true,
+      "review": "原片同行宣传字，锁定计划已裁切；134–136抽样已避开",
+      "recommendation": "其余裁切后逐条复核",
+      "uses": [
+        {
+          "film": 12,
+          "shot": 3,
+          "still_matches_current_sha": true,
+          "crop_area": [
+            0,
+            0,
+            720,
+            800
+          ],
+          "label": "同类食品工厂实拍参考",
+          "cue": "给香港保健食品工厂发新品需求时，"
+        }
+      ]
+    },
+    {
+      "index": 142,
+      "source": "广元生物大健康贴牌代工源头工厂_7526834988160322873",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\广元生物大健康贴牌代工源头工厂_7526834988160322873\\shot_17_032.7-034.1.mp4",
+      "sha256": "1b4ad41978271137885d561aec3784f3b015d147ee49b1438e5ea2ea14ca7d1a",
+      "exists": true,
+      "review": "原片同行宣传字，锁定计划已裁切；134–136抽样已避开",
+      "recommendation": "其余裁切后逐条复核",
+      "uses": [
+        {
+          "film": 8,
+          "shot": 9,
+          "still_matches_current_sha": true,
+          "crop_area": [
+            0,
+            0,
+            720,
+            800
+          ],
+          "label": "同类食品工厂实拍参考",
+          "cue": "先请对方说清原料名称、供货批号和这次计划用量，"
+        }
+      ]
+    },
+    {
+      "index": 143,
+      "source": "广元生物大健康贴牌代工源头工厂_7526834988160322873",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\广元生物大健康贴牌代工源头工厂_7526834988160322873\\shot_18_034.1-035.7.mp4",
+      "sha256": "e66642a6638a68a5e88eaaf6744c95e01f4d51104be6742a8cb39ec19bdf5b1b",
+      "exists": true,
+      "review": "原片同行宣传字，锁定计划已裁切；134–136抽样已避开",
+      "recommendation": "其余裁切后逐条复核",
+      "uses": [
+        {
+          "film": 1,
+          "shot": 4,
+          "still_matches_current_sha": true,
+          "crop_area": [
+            0,
+            0,
+            720,
+            800
+          ],
+          "label": "同类食品工厂实拍参考",
+          "cue": "接着把还没问清的细节逐项记下来。"
+        }
+      ]
+    },
+    {
+      "index": 144,
+      "source": "广州沃霖实验室设备有限公司_7637113780124246521",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\广州沃霖实验室设备有限公司_7637113780124246521\\shot_01_000.0-008.6.mp4",
+      "sha256": "00f5b2b45c8f852a78311e45c7491f7e387f0ad1a833838648784e510f4b34e0",
+      "exists": true,
+      "review": "香港保健品实验室案例及设备广告",
+      "recommendation": "裁切去字或替换",
+      "uses": [
+        {
+          "film": 6,
+          "shot": 10,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "再把来料信息与项目要求放在一起核对。"
+        },
+        {
+          "film": 15,
+          "shot": 3,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "对照这次项目，把需要核对的地方标出来。"
+        }
+      ]
+    },
+    {
+      "index": 145,
+      "source": "广州沃霖实验室设备有限公司_7637113780124246521",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\广州沃霖实验室设备有限公司_7637113780124246521\\shot_02_008.6-024.8.mp4",
+      "sha256": "16577c691ce936e2ca4df7a6ea93f126b81dc0804bd0ae2ccc637a99d089e23c",
+      "exists": true,
+      "review": "香港保健品实验室案例及设备广告",
+      "recommendation": "裁切去字或替换",
+      "uses": [
+        {
+          "film": 4,
+          "shot": 5,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "先准备同一份需求，再看答复里的具体细节。"
+        },
+        {
+          "film": 11,
+          "shot": 7,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "看完包装，再问工厂出货时能给你看哪些单据。"
+        },
+        {
+          "film": 13,
+          "shot": 2,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "先把已经确定和仍需比较的项目分开。"
+        },
+        {
+          "film": 14,
+          "shot": 4,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "接着把还没问清的细节逐项记下来。"
+        }
+      ]
+    },
+    {
+      "index": 146,
+      "source": "广州沃霖实验室设备有限公司_7637113780124246521",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\广州沃霖实验室设备有限公司_7637113780124246521\\shot_04_025.7-030.1.mp4",
+      "sha256": "2b17cc6f4a36d5684d6dbee42ca6879c5446c5750f307bb1fe16e939806035dd",
+      "exists": true,
+      "review": "香港保健品实验室案例及设备广告",
+      "recommendation": "裁切去字或替换",
+      "uses": [
+        {
+          "film": 3,
+          "shot": 1,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "去跨境保健食品工厂，先看哪儿？"
+        }
+      ]
+    },
+    {
+      "index": 147,
+      "source": "广州沃霖实验室设备有限公司_7637113780124246521",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\广州沃霖实验室设备有限公司_7637113780124246521\\shot_05_030.1-033.3.mp4",
+      "sha256": "307279cc5efde089b356c8e3eccb89d105e6b10cd83cee2ce39e6f9afe832c8e",
+      "exists": true,
+      "review": "香港保健品实验室案例及设备广告",
+      "recommendation": "裁切去字或替换",
+      "uses": [
+        {
+          "film": 9,
+          "shot": 2,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "拿起手里的资料，先核哪项？"
+        },
+        {
+          "film": 10,
+          "shot": 2,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "去跨境保健食品工厂，先看哪儿？"
+        },
+        {
+          "film": 12,
+          "shot": 9,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "可以请我们拿样品对着规格讲，哪些能沿用，"
+        }
+      ]
+    },
+    {
+      "index": 148,
+      "source": "广州美春堂健康食品工厂_7517564219596803368",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\广州美春堂健康食品工厂_7517564219596803368\\shot_09_039.9-041.9.mp4",
+      "sha256": "1d9070a53a53f120004609605e65cbf8dd6e8c902019f7780caa8e1eeee306c0",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 1,
+          "shot": 17,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "如果有不一致，先请对方说明差异和处理方式，"
+        },
+        {
+          "film": 12,
+          "shot": 26,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "你就知道该看哪几处，也方便和同事交接。"
+        }
+      ]
+    },
+    {
+      "index": 149,
+      "source": "广州美春堂健康食品工厂_7517564219596803368",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\广州美春堂健康食品工厂_7517564219596803368\\shot_11_043.9-045.9.mp4",
+      "sha256": "25f46b113994dc2f04bdeb7aa768bc933624631e58bd0546cecfba5708229bf9",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 7,
+          "shot": 11,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "再按项目和目标市场讨论需要核对哪些记录。"
+        }
+      ]
+    },
+    {
+      "index": 150,
+      "source": "广州美春堂健康食品工厂_7517564219596803368",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\广州美春堂健康食品工厂_7517564219596803368\\shot_12_045.9-048.1.mp4",
+      "sha256": "89a0ac268becb086db46f506fb529e83c869e7738c31db7eb366ac3218b8f3ba",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 4,
+          "shot": 4,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "先准备同一份需求，再看答复里的具体细节。"
+        }
+      ]
+    },
+    {
+      "index": 151,
+      "source": "广州美春堂健康食品工厂_7517564219596803368",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\广州美春堂健康食品工厂_7517564219596803368\\shot_13_048.1-050.1.mp4",
+      "sha256": "d1651b0040b37252fa41011b4eac5fab9c4a5bd10d188676dc34f47339e6ef7a",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 8,
+          "shot": 1,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "拿起手里的资料，先核哪项？"
+        }
+      ]
+    },
+    {
+      "index": 152,
+      "source": "广州美春堂健康食品工厂_7517564219596803368",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\广州美春堂健康食品工厂_7517564219596803368\\shot_14_050.1-052.1.mp4",
+      "sha256": "a02d5043001156713e1b2fd0877be7576621fc812ee254404a59cd83687bc5d2",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 10,
+          "shot": 17,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "手上已有配方或参考样，就把想保留的剂型、"
+        }
+      ]
+    },
+    {
+      "index": 153,
+      "source": "日本惠泽健康品OEMODM_7709179182382697769",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\日本惠泽健康品OEMODM_7709179182382697769\\shot_02_003.5-004.8.mp4",
+      "sha256": "745cf940c34711b3993a4235daa9807d95efefdcd2dbe0c1820185310ea6c2b5",
+      "exists": true,
+      "review": "日本惠泽GMP及产品宣传画框",
+      "recommendation": "替换",
+      "uses": [
+        {
+          "film": 10,
+          "shot": 13,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "可以请我们拿样品对着规格讲，哪些能沿用，"
+        }
+      ]
+    },
+    {
+      "index": 154,
+      "source": "日本惠泽健康品OEMODM_7709179182382697769",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\日本惠泽健康品OEMODM_7709179182382697769\\shot_03_004.8-010.0.mp4",
+      "sha256": "176c558562589b9b88de3e786620c4ceb11b135a12c2840f61150e47da00d8a1",
+      "exists": true,
+      "review": "日本惠泽GMP及产品宣传画框",
+      "recommendation": "替换",
+      "uses": [
+        {
+          "film": 1,
+          "shot": 15,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "拿到结果后，把样本信息与前面的来料记录对一遍；"
+        },
+        {
+          "film": 3,
+          "shot": 10,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "再问取出的样本如何和这锅原料对应。"
+        }
+      ]
+    },
+    {
+      "index": 155,
+      "source": "日本惠泽健康品OEMODM_7709179182382697769",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\日本惠泽健康品OEMODM_7709179182382697769\\shot_06_016.5-021.0.mp4",
+      "sha256": "d90e88cdd8432a5f5a7d4f804dc436fc3cd8d0baf4582281f014b3e131285348",
+      "exists": true,
+      "review": "日本惠泽GMP及产品宣传画框",
+      "recommendation": "替换",
+      "uses": [
+        {
+          "film": 8,
+          "shot": 4,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "对照这次项目，把需要核对的地方标出来。"
+        },
+        {
+          "film": 12,
+          "shot": 10,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "可以请我们拿样品对着规格讲，哪些能沿用，"
+        },
+        {
+          "film": 14,
+          "shot": 12,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "自由销售证如果只看到认证封页，"
+        },
+        {
+          "film": 15,
+          "shot": 10,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "自由销售证如果只看到认证封页，"
+        }
+      ]
+    },
+    {
+      "index": 156,
+      "source": "日本惠泽健康品OEMODM_7709179182382697769",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\日本惠泽健康品OEMODM_7709179182382697769\\shot_11_037.0-039.5.mp4",
+      "sha256": "5cb27f74495ca4089d05d64b708755ffe15db02887f7a3c6cb41f7f90be4da2d",
+      "exists": true,
+      "review": "日本惠泽GMP及产品宣传画框",
+      "recommendation": "替换",
+      "uses": [
+        {
+          "film": 11,
+          "shot": 13,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "自由销售证如果只看到认证封页，"
+        },
+        {
+          "film": 13,
+          "shot": 6,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "先把你已经定下来的东西写清楚。"
+        }
+      ]
+    },
+    {
+      "index": 157,
+      "source": "日本惠泽健康品OEMODM_7709179182382697769",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\日本惠泽健康品OEMODM_7709179182382697769\\shot_12_039.5-041.5.mp4",
+      "sha256": "71325ead0ac152c04e195dc41fe58df9eb0e51a788077caaf0ea132bf2b7d156",
+      "exists": true,
+      "review": "日本惠泽GMP及产品宣传画框",
+      "recommendation": "替换",
+      "uses": [
+        {
+          "film": 5,
+          "shot": 20,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "双方就知道下一步要核对什么。"
+        }
+      ]
+    },
+    {
+      "index": 158,
+      "source": "朗力福工厂_7101164383224499497",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\朗力福工厂_7101164383224499497\\shot_27_086.1-101.6.mp4",
+      "sha256": "ee220bcb8a08e27b06e7719fc678454cf73f5fb2fcd03d418d0107507c1e97ec",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 13,
+          "shot": 10,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "哪些还得打样确认。"
+        }
+      ]
+    },
+    {
+      "index": 159,
+      "source": "朗力福工厂_7101164383224499497",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\朗力福工厂_7101164383224499497\\shot_30_111.9-115.2.mp4",
+      "sha256": "413452b213d52e4ce49d33910bedc02288995184b23fe4f551b6e1522a7bb387",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 10,
+          "shot": 22,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "两家工厂都拿到这张需求单后，把答复放在一起看。"
+        }
+      ]
+    },
+    {
+      "index": 160,
+      "source": "朗力福工厂_7101164383224499497",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\朗力福工厂_7101164383224499497\\shot_32_123.0-133.2.mp4",
+      "sha256": "ff9f179a145a90da330ba5fb60a717ba724d6cb43e9ebaf983d0400a83765ec1",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 14,
+          "shot": 16,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "还有一份大家口头叫产品检查证书，"
+        },
+        {
+          "film": 15,
+          "shot": 11,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "就请对方把列明产品的附件一起给你。"
+        }
+      ]
+    },
+    {
+      "index": 161,
+      "source": "朗力福工厂_7101164383224499497",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\朗力福工厂_7101164383224499497\\shot_45_180.3-185.3.mp4",
+      "sha256": "ca45b19ebad673cf9e264ff15e24727df01410245012a4b7c2a4f396f3479354",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 3,
+          "shot": 9,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "可以先和工厂确认这次混料对应哪个批次，"
+        },
+        {
+          "film": 12,
+          "shot": 25,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "你就知道该看哪几处，也方便和同事交接。"
+        }
+      ]
+    },
+    {
+      "index": 162,
+      "source": "朗力福工厂_7101164383224499497",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\朗力福工厂_7101164383224499497\\shot_48_198.9-201.6.mp4",
+      "sha256": "e9e4b6ec046896f145b10a04512296e94af7740a8b4ea943e17e93e1b01c2bb8",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 12,
+          "shot": 1,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "两家工厂怎么谈得更清楚？"
+        }
+      ]
+    },
+    {
+      "index": 163,
+      "source": "林诺大健康食品代工厂_7446340983454846227",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\林诺大健康食品代工厂_7446340983454846227\\shot_05_015.1-018.1.mp4",
+      "sha256": "ae565f3f3598dbcbb9ea921b4ada2d5fcfc49b9d85f0ba8615349a9a57a7b790",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 14,
+          "shot": 18,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "这张样本给你看的是首页，核对你那批货时，"
+        }
+      ]
+    },
+    {
+      "index": 164,
+      "source": "林诺大健康食品代工厂_7446340983454846227",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\林诺大健康食品代工厂_7446340983454846227\\shot_07_024.2-027.1.mp4",
+      "sha256": "3f2c04b321df29892cceb12b6cd93e389f10be64d6520f288a0d1efe08700827",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 3,
+          "shot": 11,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "再问取出的样本如何和这锅原料对应。"
+        }
+      ]
+    },
+    {
+      "index": 165,
+      "source": "林诺大健康食品代工厂_7446340983454846227",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\林诺大健康食品代工厂_7446340983454846227\\shot_09_033.1-035.1.mp4",
+      "sha256": "29b69441e9fa5ca8e39ebe976023363bd6744f6d3666a0af9713d0b41e9b662a",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 1,
+          "shot": 1,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "看过样品，选厂就定了吗？"
+        }
+      ]
+    },
+    {
+      "index": 166,
+      "source": "林诺大健康食品代工厂_7446340983454846227",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\林诺大健康食品代工厂_7446340983454846227\\shot_16_051.5-054.9.mp4",
+      "sha256": "08ba5be8627c1b3fbad326e42aebb7bddc55694383c0a972eac40f312d4f8ff9",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 15,
+          "shot": 12,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "还有一份大家口头叫产品检查证书，"
+        }
+      ]
+    },
+    {
+      "index": 167,
+      "source": "林诺大健康食品代工厂_7446340983454846227",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\林诺大健康食品代工厂_7446340983454846227\\shot_18_056.1-058.5.mp4",
+      "sha256": "1aaa1d86c34e2e143377c49904b929f96b452cd77597b358c0ec34110b6bce89",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 13,
+          "shot": 12,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "手上已有配方或参考样，就把想保留的剂型、"
+        }
+      ]
+    },
+    {
+      "index": 168,
+      "source": "林诺大健康食品代工厂_7446340983454846227",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\林诺大健康食品代工厂_7446340983454846227\\shot_20_060.9-063.5.mp4",
+      "sha256": "468bf40900c0b77966193d1faa0db044e1a983f21db63a2cc859056460addd03",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 2,
+          "shot": 9,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "可以先和工厂确认这次混料对应哪个批次，"
+        }
+      ]
+    },
+    {
+      "index": 169,
+      "source": "林诺大健康食品代工厂_7446340983454846227",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\林诺大健康食品代工厂_7446340983454846227\\shot_26_081.6-085.0.mp4",
+      "sha256": "2dd9e36771052379003fa102af5b3ca187acd1c4d3ab325999dbd2a250097972",
+      "exists": true,
+      "review": "原片橙色广告字居中",
+      "recommendation": "替换",
+      "uses": [
+        {
+          "film": 12,
+          "shot": 18,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "两家工厂都拿到这张需求单后，把答复放在一起看。"
+        }
+      ]
+    },
+    {
+      "index": 170,
+      "source": "林诺大健康食品代工厂_7446340983454846227",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\林诺大健康食品代工厂_7446340983454846227\\shot_28_090.3-091.7.mp4",
+      "sha256": "eaa0ca6da3db8a1b9fbd20015724587f80653d4fa0be7ef1df42127a579eb774",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 10,
+          "shot": 23,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "两家工厂都拿到这张需求单后，把答复放在一起看。"
+        }
+      ]
+    },
+    {
+      "index": 171,
+      "source": "林诺大健康食品代工厂_7446340983454846227",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\林诺大健康食品代工厂_7446340983454846227\\shot_29_091.7-093.2.mp4",
+      "sha256": "a390b5c061a9755583f7d27fd50c991f74d59a2b16c84c74f0176a42d62dfebd",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 9,
+          "shot": 7,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "拿到一粒软糖样品，别急着只看外观。"
+        }
+      ]
+    },
+    {
+      "index": 172,
+      "source": "林诺大健康食品代工厂_7446340983454846227",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\林诺大健康食品代工厂_7446340983454846227\\shot_30_093.2-096.2.mp4",
+      "sha256": "9cbb9a984ff107c3bf437836fd1af1db0adfd420897deb5125c2e1fb24e85b76",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 7,
+          "shot": 8,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "拿到一粒软糖样品，别急着只看外观。"
+        }
+      ]
+    },
+    {
+      "index": 173,
+      "source": "林诺大健康食品代工厂_7446340983454846227",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\林诺大健康食品代工厂_7446340983454846227\\shot_31_096.2-099.2.mp4",
+      "sha256": "316047b5b4293cc8be21e90eee1ceccc4ea8358e1bd8604ecfe79bd21666d715",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 11,
+          "shot": 25,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "接货的同事就知道下一步该问谁。"
+        }
+      ]
+    },
+    {
+      "index": 174,
+      "source": "汕头市澄海区杏园食品厂_7705628058959388106",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\汕头市澄海区杏园食品厂_7705628058959388106\\shot_01_000.0-005.7.mp4",
+      "sha256": "97374c0791deb2ccfb0fc7314a6797870c76593fa98db25bca846a1f34241bbe",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 2,
+          "shot": 2,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "打样之前怎么讲清需求？"
+        },
+        {
+          "film": 4,
+          "shot": 7,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "同一种原料，换了供货批次，采购时还要对什么？"
+        },
+        {
+          "film": 6,
+          "shot": 4,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "同一种原料，换了供货批次，采购时还要对什么？"
+        }
+      ]
+    },
+    {
+      "index": 175,
+      "source": "汕头市澄海区杏园食品厂_7705628058959388106",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\汕头市澄海区杏园食品厂_7705628058959388106\\shot_02_005.7-011.1.mp4",
+      "sha256": "768d7a477a2b645da163219c472d31ee58a609474dd582b1eee6223c89a1cddb",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 9,
+          "shot": 12,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "再按项目和目标市场讨论需要核对哪些记录。"
+        }
+      ]
+    },
+    {
+      "index": 176,
+      "source": "汤臣倍健_7624352606135110939",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\汤臣倍健_7624352606135110939\\shot_25_058.8-061.2.mp4",
+      "sha256": "a6d4380935274410817392afef1176820b6c3fccf73671dead8a546d3d2b132f",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 13,
+          "shot": 15,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "两家工厂都拿到这张需求单后，把答复放在一起看。"
+        }
+      ]
+    },
+    {
+      "index": 177,
+      "source": "汤臣倍健_7624352606135110939",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\汤臣倍健_7624352606135110939\\shot_28_068.4-069.6.mp4",
+      "sha256": "4fdf79cbfcb05874dce9995ba27f31ae7229ec854c6073bef2e922e735b6bd1d",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 12,
+          "shot": 13,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "手上已有配方或参考样，就把想保留的剂型、"
+        }
+      ]
+    },
+    {
+      "index": 178,
+      "source": "汤臣倍健_7624352606135110939",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\汤臣倍健_7624352606135110939\\shot_32_086.2-091.7.mp4",
+      "sha256": "29a3f55c614186e090b6f71b85a9769ddc294a9d6cd490cbc7bed8a8791ecff0",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 9,
+          "shot": 18,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "双方就知道下一步要核对什么。"
+        }
+      ]
+    },
+    {
+      "index": 179,
+      "source": "汤臣倍健_7624352606135110939",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\汤臣倍健_7624352606135110939\\shot_36_100.3-102.3.mp4",
+      "sha256": "c345f4a822249fecb023caa235528a9ffab46c6c71d5814ef38b32ae6038d4e0",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 8,
+          "shot": 3,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "对照这次项目，把需要核对的地方标出来。"
+        }
+      ]
+    },
+    {
+      "index": 180,
+      "source": "汤臣倍健_7624352606135110939",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\汤臣倍健_7624352606135110939\\shot_53_171.4-173.2.mp4",
+      "sha256": "1823a54472392d5de7c76ad79b34a5ee8ae8476ccf1e91e7d035723f1d7c2c81",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 3,
+          "shot": 19,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "再继续下一步。"
+        }
+      ]
+    },
+    {
+      "index": 181,
+      "source": "汤臣倍健_7624352606135110939",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\汤臣倍健_7624352606135110939\\shot_59_184.8-186.6.mp4",
+      "sha256": "58b097ba09f81bf55773ece9b6141b71ad66d01d63b5bfafc488b367a7eb1c6c",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 14,
+          "shot": 13,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "就请对方把列明产品的附件一起给你。"
+        }
+      ]
+    },
+    {
+      "index": 182,
+      "source": "汤臣倍健_7624352606135110939",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\汤臣倍健_7624352606135110939\\shot_61_187.4-188.7.mp4",
+      "sha256": "bb668c41f03981e9add8742778802a6185dee21fd47dcf2338af684e768de5f1",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 7,
+          "shot": 3,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "接着把还没问清的细节逐项记下来。"
+        }
+      ]
+    },
+    {
+      "index": 183,
+      "source": "汤臣倍健_7624352606135110939",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\汤臣倍健_7624352606135110939\\shot_64_191.1-193.5.mp4",
+      "sha256": "a12e3bde99c9f2ab5d486108c2f7892cfe7154c0d1b459d5eedefb1011a88fdb",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 10,
+          "shot": 26,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "能不能指出哪一项要你补资料，下一版样品准备验证什么？"
+        },
+        {
+          "film": 11,
+          "shot": 26,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "接货的同事就知道下一步该问谁。"
+        }
+      ]
+    },
+    {
+      "index": 184,
+      "source": "汤臣倍健_7624352606135110939",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\汤臣倍健_7624352606135110939\\shot_65_193.5-195.9.mp4",
+      "sha256": "f113550bc66c1fe388c867a549a74cd5a2122d74b008fd39a0c50256f5666ffa",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 15,
+          "shot": 15,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "这张样本给你看的是首页，核对你那批货时，"
+        }
+      ]
+    },
+    {
+      "index": 185,
+      "source": "汤臣倍健_7624352606135110939",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\汤臣倍健_7624352606135110939\\shot_74_207.0-208.4.mp4",
+      "sha256": "291390fd09ae80e13869675c1ed53facc1e22b941847e83fb233954a1e7419f6",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 1,
+          "shot": 9,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "接下来怎么知道大家讨论的是同一锅？"
+        }
+      ]
+    },
+    {
+      "index": 186,
+      "source": "漉鼎记大健康产业_7569525590551679483",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\漉鼎记大健康产业_7569525590551679483\\shot_02_004.5-005.9.mp4",
+      "sha256": "24c364fe38be3976bbee8d8ccee54cc6938a87bfffc0a80b62b828e2fdbfe7e0",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 15,
+          "shot": 18,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "还得对着对应批次和附录看。"
+        }
+      ]
+    },
+    {
+      "index": 187,
+      "source": "漉鼎记大健康产业_7569525590551679483",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\漉鼎记大健康产业_7569525590551679483\\shot_06_010.4-011.4.mp4",
+      "sha256": "a4406d75ee58a93dc6d51602730250295f2f78e66952238d05e8651af37ac35e",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 11,
+          "shot": 17,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "还有一份大家口头叫产品检查证书，"
+        }
+      ]
+    },
+    {
+      "index": 188,
+      "source": "漉鼎记大健康产业_7569525590551679483",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\漉鼎记大健康产业_7569525590551679483\\shot_08_012.3-013.5.mp4",
+      "sha256": "66d7cc75151feddb022558d85d3e0a03e54cf2fd722434ae7836a033ffd2f82e",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 6,
+          "shot": 5,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "同一种原料，换了供货批次，采购时还要对什么？"
+        }
+      ]
+    },
+    {
+      "index": 189,
+      "source": "漉鼎记大健康产业_7569525590551679483",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\漉鼎记大健康产业_7569525590551679483\\shot_10_014.4-015.7.mp4",
+      "sha256": "8ea5ef763ccd65784e74178e296cf2915111882badab0f6133e52f12ac500930",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 13,
+          "shot": 18,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "能不能指出哪一项要你补资料，下一版样品准备验证什么？"
+        }
+      ]
+    },
+    {
+      "index": 190,
+      "source": "漉鼎记大健康产业_7569525590551679483",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\漉鼎记大健康产业_7569525590551679483\\shot_14_019.4-020.8.mp4",
+      "sha256": "a1fade46c3e97fae38248bc219c094c4d6fcce9cd0083b400dd489a0e0515910",
+      "exists": false,
+      "review": "名单中的三个源文件当前缺失",
+      "recommendation": "核对最新版本并替换",
+      "uses": [
+        {
+          "film": 4,
+          "shot": 11,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "先请对方说清原料名称、供货批号和这次计划用量，"
+        }
+      ]
+    },
+    {
+      "index": 191,
+      "source": "漉鼎记大健康产业_7569525590551679483",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\漉鼎记大健康产业_7569525590551679483\\shot_16_021.9-023.0.mp4",
+      "sha256": "4e6a1865fb04e953acb48ccb4413f924b0b69d7b99083f39c4e32f7d86073b42",
+      "exists": false,
+      "review": "名单中的三个源文件当前缺失",
+      "recommendation": "核对最新版本并替换",
+      "uses": [
+        {
+          "film": 1,
+          "shot": 8,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "接下来怎么知道大家讨论的是同一锅？"
+        }
+      ]
+    },
+    {
+      "index": 192,
+      "source": "漉鼎记大健康产业_7569525590551679483",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\漉鼎记大健康产业_7569525590551679483\\shot_18_024.1-025.2.mp4",
+      "sha256": "3333c8faa393637dfb910dddb4b6606bd578d3bbac625bfdbe8b87eb2cbbfd1f",
+      "exists": false,
+      "review": "名单中的三个源文件当前缺失",
+      "recommendation": "核对最新版本并替换",
+      "uses": [
+        {
+          "film": 12,
+          "shot": 14,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "手上已有配方或参考样，就把想保留的剂型、"
+        }
+      ]
+    },
+    {
+      "index": 193,
+      "source": "漉鼎记大健康产业_7569525590551679483",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\漉鼎记大健康产业_7569525590551679483\\shot_32_044.4-046.6.mp4",
+      "sha256": "ad2fd778eb44fc0c2b8165214982cb1f6a834704c2c82ed0ec702acb2943927c",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 2,
+          "shot": 10,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "可以先和工厂确认这次混料对应哪个批次，"
+        },
+        {
+          "film": 3,
+          "shot": 8,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "可以先和工厂确认这次混料对应哪个批次，"
+        }
+      ]
+    },
+    {
+      "index": 194,
+      "source": "漉鼎记大健康产业_7569525590551679483",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\漉鼎记大健康产业_7569525590551679483\\shot_34_049.2-050.8.mp4",
+      "sha256": "5f7c3e40ba24557d5df7b6d09eb2bd8008c39cec3539d6e337761561bc31faf2",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 14,
+          "shot": 23,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "接货的同事就知道下一步该问谁。"
+        }
+      ]
+    },
+    {
+      "index": 195,
+      "source": "漉鼎记大健康产业_7569525590551679483",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\漉鼎记大健康产业_7569525590551679483\\shot_38_055.5-056.8.mp4",
+      "sha256": "751a5cb4753159de50b799f04ca0b722cdebf9e0fa812364a32b46e46e4bbe15",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 10,
+          "shot": 21,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "两家工厂都拿到这张需求单后，把答复放在一起看。"
+        }
+      ]
+    },
+    {
+      "index": 196,
+      "source": "潮州市礼信机械设备有限公司_7540193177005837614",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\潮州市礼信机械设备有限公司_7540193177005837614\\shot_01_000.0-001.6.mp4",
+      "sha256": "8c18100a0b627adc714adf1b5a8e4e2a4dbb686272db5ea360ec765633a4bee2",
+      "exists": true,
+      "review": "设备商广告；当前已有裁切及同类设备试机标注",
+      "recommendation": "已抽样裁切可读，复核其余具体时段",
+      "uses": [
+        {
+          "film": 2,
+          "shot": 17,
+          "still_matches_current_sha": true,
+          "crop_area": [
+            0,
+            438,
+            720,
+            400
+          ],
+          "label": "同类食品设备试机",
+          "cue": "再继续下一步。"
+        },
+        {
+          "film": 5,
+          "shot": 14,
+          "still_matches_current_sha": true,
+          "crop_area": [
+            0,
+            438,
+            720,
+            400
+          ],
+          "label": "同类食品设备试机",
+          "cue": "再按项目和目标市场讨论需要核对哪些记录。"
+        }
+      ]
+    },
+    {
+      "index": 197,
+      "source": "潮州市礼信机械设备有限公司_7540193177005837614",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\潮州市礼信机械设备有限公司_7540193177005837614\\shot_04_004.0-017.9.mp4",
+      "sha256": "1be7c42e9244bbbfdce590c59d55316aa05620e4567f3a94c21838d7e6ad6f3d",
+      "exists": true,
+      "review": "设备商广告；当前已有裁切及同类设备试机标注",
+      "recommendation": "已抽样裁切可读，复核其余具体时段",
+      "uses": [
+        {
+          "film": 6,
+          "shot": 3,
+          "still_matches_current_sha": true,
+          "crop_area": [
+            0,
+            438,
+            720,
+            400
+          ],
+          "label": "同类食品设备试机",
+          "cue": "先把已经确定和仍需比较的项目分开。"
+        },
+        {
+          "film": 8,
+          "shot": 18,
+          "still_matches_current_sha": true,
+          "crop_area": [
+            0,
+            438,
+            720,
+            400
+          ],
+          "label": "同类食品设备试机",
+          "cue": "这样下次讨论配方时，双方说的是同一批原料。"
+        },
+        {
+          "film": 10,
+          "shot": 5,
+          "still_matches_current_sha": true,
+          "crop_area": [
+            0,
+            438,
+            720,
+            400
+          ],
+          "label": "同类食品设备试机",
+          "cue": "从你的项目出发，把要核对的事情列清楚。"
+        },
+        {
+          "film": 11,
+          "shot": 15,
+          "still_matches_current_sha": true,
+          "crop_area": [
+            0,
+            438,
+            720,
+            400
+          ],
+          "label": "同类食品设备试机",
+          "cue": "就请对方把列明产品的附件一起给你。"
+        },
+        {
+          "film": 12,
+          "shot": 7,
+          "still_matches_current_sha": true,
+          "crop_area": [
+            0,
+            438,
+            720,
+            400
+          ],
+          "label": "同类食品设备试机",
+          "cue": "想用成熟配方做自己的品牌，"
+        },
+        {
+          "film": 13,
+          "shot": 9,
+          "still_matches_current_sha": true,
+          "crop_area": [
+            0,
+            438,
+            720,
+            400
+          ],
+          "label": "同类食品设备试机",
+          "cue": "可以请我们拿样品对着规格讲，哪些能沿用，"
+        },
+        {
+          "film": 14,
+          "shot": 1,
+          "still_matches_current_sha": true,
+          "crop_area": [
+            0,
+            438,
+            720,
+            400
+          ],
+          "label": "同类食品设备试机",
+          "cue": "看过样品，选厂就定了吗？"
+        }
+      ]
+    },
+    {
+      "index": 198,
+      "source": "百合股份营养保健食品OEMODM_7331693174445935887",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\百合股份营养保健食品OEMODM_7331693174445935887\\shot_01_000.0-001.8.mp4",
+      "sha256": "ddec2bb75b21efd2fe69ca7cfe9627383d59e6fc5bbdf6feae6249b4765655a7",
+      "exists": true,
+      "review": "同行厂名、产能、数量或资质宣传硬字",
+      "recommendation": "逐镜裁字或替换",
+      "uses": [
+        {
+          "film": 5,
+          "shot": 21,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "双方就知道下一步要核对什么。"
+        }
+      ]
+    },
+    {
+      "index": 199,
+      "source": "百合股份营养保健食品OEMODM_7331693174445935887",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\百合股份营养保健食品OEMODM_7331693174445935887\\shot_05_005.3-007.1.mp4",
+      "sha256": "13dabd2966d038729c9e11e6e9fc5d5c3e7016587f4f4b37a15ce6ae760616cc",
+      "exists": true,
+      "review": "同行厂名、产能、数量或资质宣传硬字",
+      "recommendation": "逐镜裁字或替换",
+      "uses": [
+        {
+          "film": 9,
+          "shot": 4,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "对照这次项目，把需要核对的地方标出来。"
+        }
+      ]
+    },
+    {
+      "index": 200,
+      "source": "百合股份营养保健食品OEMODM_7331693174445935887",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\百合股份营养保健食品OEMODM_7331693174445935887\\shot_06_007.1-009.0.mp4",
+      "sha256": "899c9d24a2219e7742e06c30b64d30ebc96fee273d30fb468678696c746f512e",
+      "exists": true,
+      "review": "同行厂名、产能、数量或资质宣传硬字",
+      "recommendation": "逐镜裁字或替换",
+      "uses": [
+        {
+          "film": 13,
+          "shot": 14,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "两家工厂都拿到这张需求单后，把答复放在一起看。"
+        }
+      ]
+    },
+    {
+      "index": 201,
+      "source": "百合股份营养保健食品OEMODM_7331693174445935887",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\百合股份营养保健食品OEMODM_7331693174445935887\\shot_08_009.8-012.5.mp4",
+      "sha256": "b29a8aa116a3f6d5b89215e7404a81fa310a84353183f2d3c88246f3c55318e2",
+      "exists": true,
+      "review": "同行厂名、产能、数量或资质宣传硬字",
+      "recommendation": "逐镜裁字或替换",
+      "uses": [
+        {
+          "film": 1,
+          "shot": 7,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "粉料进了不锈钢混合机，"
+        }
+      ]
+    },
+    {
+      "index": 202,
+      "source": "百合股份营养保健食品OEMODM_7331693174445935887",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\百合股份营养保健食品OEMODM_7331693174445935887\\shot_09_012.5-013.5.mp4",
+      "sha256": "ea1f99b56e9d75c846bfa412f15911bdc400adef8aba711f12d5bf820f7acc06",
+      "exists": true,
+      "review": "同行厂名、产能、数量或资质宣传硬字",
+      "recommendation": "逐镜裁字或替换",
+      "uses": [
+        {
+          "film": 4,
+          "shot": 1,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "两家工厂怎么谈得更清楚？"
+        }
+      ]
+    },
+    {
+      "index": 203,
+      "source": "百合股份营养保健食品OEMODM_7331693174445935887",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\百合股份营养保健食品OEMODM_7331693174445935887\\shot_10_013.5-015.7.mp4",
+      "sha256": "675ccca13e106438ef183e2c4577d22c6a84acc499edcab848c8a03dcdb3dd20",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 14,
+          "shot": 22,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "把缺哪一页、找谁补写在交接单上，"
+        }
+      ]
+    },
+    {
+      "index": 204,
+      "source": "百合股份营养保健食品OEMODM_7331693174445935887",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\百合股份营养保健食品OEMODM_7331693174445935887\\shot_12_017.6-019.4.mp4",
+      "sha256": "3f50104a2b0f45c483fbe269bd578640809ef64577e7bda85247ca717d3ab15e",
+      "exists": true,
+      "review": "同行厂名、产能、数量或资质宣传硬字",
+      "recommendation": "逐镜裁字或替换",
+      "uses": [
+        {
+          "film": 8,
+          "shot": 7,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "同一种原料，换了供货批次，采购时还要对什么？"
+        }
+      ]
+    },
+    {
+      "index": 205,
+      "source": "百合股份营养保健食品OEMODM_7331693174445935887",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\百合股份营养保健食品OEMODM_7331693174445935887\\shot_13_019.4-021.8.mp4",
+      "sha256": "e75bbbe8315f34bbd076172619ca158024d3bb49ef7242f2f31a1e3541ae8853",
+      "exists": true,
+      "review": "同行厂名、产能、数量或资质宣传硬字",
+      "recommendation": "逐镜裁字或替换",
+      "uses": [
+        {
+          "film": 11,
+          "shot": 21,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "还得对着对应批次和附录看。"
+        }
+      ]
+    },
+    {
+      "index": 206,
+      "source": "百合股份营养保健食品OEMODM_7331693174445935887",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\百合股份营养保健食品OEMODM_7331693174445935887\\shot_14_021.8-023.4.mp4",
+      "sha256": "f23022812b77fafe6a4e31be52630f9af938cca98936818f9de6c29f7de18155",
+      "exists": true,
+      "review": "同行厂名、产能、数量或资质宣传硬字",
+      "recommendation": "逐镜裁字或替换",
+      "uses": [
+        {
+          "film": 10,
+          "shot": 25,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "能不能指出哪一项要你补资料，下一版样品准备验证什么？"
+        }
+      ]
+    },
+    {
+      "index": 207,
+      "source": "百合股份营养保健食品OEMODM_7331693174445935887",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\百合股份营养保健食品OEMODM_7331693174445935887\\shot_15_023.4-024.8.mp4",
+      "sha256": "fe3240613f5a5abdacc03fadf1cf05064965170cabcf79e9ea9f34ca3e062176",
+      "exists": true,
+      "review": "同行厂名、产能、数量或资质宣传硬字",
+      "recommendation": "逐镜裁字或替换",
+      "uses": [
+        {
+          "film": 15,
+          "shot": 13,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "还有一份大家口头叫产品检查证书，"
+        }
+      ]
+    },
+    {
+      "index": 208,
+      "source": "百合股份营养保健食品OEMODM_7331693174445935887",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\百合股份营养保健食品OEMODM_7331693174445935887\\shot_16_024.8-026.3.mp4",
+      "sha256": "a789138f7b3f136823fda1be7c7751fa623de9d8c84402d1be10d3de42bfd6d3",
+      "exists": true,
+      "review": "同行厂名、产能、数量或资质宣传硬字",
+      "recommendation": "逐镜裁字或替换",
+      "uses": [
+        {
+          "film": 12,
+          "shot": 19,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "两家工厂都拿到这张需求单后，把答复放在一起看。"
+        }
+      ]
+    },
+    {
+      "index": 209,
+      "source": "糖果饼干爆爆珠-芙达forest_7393232737055919375",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\糖果饼干爆爆珠-芙达forest_7393232737055919375\\shot_01_000.0-005.9.mp4",
+      "sha256": "f77ed3c13e5744f613c95900df8439cf8f26d1cc63bc62c2a196cfafa3179109",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 3,
+          "shot": 3,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "从你的项目出发，把要核对的事情列清楚。"
+        },
+        {
+          "film": 5,
+          "shot": 4,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "先准备同一份需求，再看答复里的具体细节。"
+        }
+      ]
+    },
+    {
+      "index": 210,
+      "source": "糖果饼干爆爆珠-芙达forest_7393232737055919375",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\糖果饼干爆爆珠-芙达forest_7393232737055919375\\shot_03_009.2-014.0.mp4",
+      "sha256": "c5a87ad45505864861a605134d9eace32f1da18353a285d9328b12c5eaf676cb",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 14,
+          "shot": 20,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "还得对着对应批次和附录看。"
+        },
+        {
+          "film": 15,
+          "shot": 20,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "把缺哪一页、找谁补写在交接单上，"
+        }
+      ]
+    },
+    {
+      "index": 211,
+      "source": "糖果饼干爆爆珠-芙达forest_7393232737055919375",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\糖果饼干爆爆珠-芙达forest_7393232737055919375\\shot_05_018.7-020.9.mp4",
+      "sha256": "e4ca9b223f0e9476b13bf7890a0194f0214fa034d15719694b40af4f90f05ce3",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 10,
+          "shot": 11,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "想用成熟配方做自己的品牌，"
+        },
+        {
+          "film": 12,
+          "shot": 6,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "想用成熟配方做自己的品牌，"
+        }
+      ]
+    },
+    {
+      "index": 212,
+      "source": "糖果饼干爆爆珠-芙达forest_7393232737055919375",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\糖果饼干爆爆珠-芙达forest_7393232737055919375\\shot_10_048.8-058.2.mp4",
+      "sha256": "46d5ac3bf77a5a1a16e2fd6273fca0e6794ee14d9d0e7c6aafd9d7c4481da125",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 11,
+          "shot": 5,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "从你的项目出发，把要核对的事情列清楚。"
+        },
+        {
+          "film": 13,
+          "shot": 23,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "你就知道该看哪几处，也方便和同事交接。"
+        }
+      ]
+    },
+    {
+      "index": 213,
+      "source": "糖果饼干爆爆珠-芙达forest_7393232737055919375",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\糖果饼干爆爆珠-芙达forest_7393232737055919375\\shot_11_058.2-070.1.mp4",
+      "sha256": "6a466a6214b6529a4f3ebb235e3da2c18565dcb0a2e6cca63a51c7047f17a534",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 6,
+          "shot": 15,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "差异在哪，再决定要不要补资料。"
+        },
+        {
+          "film": 8,
+          "shot": 15,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "如果两份记录写法不一样，先问清是不是同一种原料、"
+        },
+        {
+          "film": 13,
+          "shot": 4,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "给香港保健食品工厂发新品需求时，"
+        }
+      ]
+    },
+    {
+      "index": 214,
+      "source": "纯元健康大健康食品代加工_7566863003019119882",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\纯元健康大健康食品代加工_7566863003019119882\\shot_02_007.3-014.1.mp4",
+      "sha256": "8a4b7dd1071dd10e484e4f6ddc1b15a49a2d13139a874aaf13c521de6bf53e0a",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 3,
+          "shot": 6,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "接下来怎么知道大家讨论的是同一锅？"
+        },
+        {
+          "film": 4,
+          "shot": 17,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "差异在哪，再决定要不要补资料。"
+        },
+        {
+          "film": 7,
+          "shot": 13,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "再按项目和目标市场讨论需要核对哪些记录。"
+        }
+      ]
+    },
+    {
+      "index": 215,
+      "source": "绿堂（上海）生物大健康食品OEMODM_7460784066137181475",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\绿堂（上海）生物大健康食品OEMODM_7460784066137181475\\shot_01_000.0-001.4.mp4",
+      "sha256": "d714584a325fc6d7af4d81290e98e693552dbf09945cf797c593b6fd144c2f9d",
+      "exists": true,
+      "review": "同行原片画框，计划已裁切，215抽样有效",
+      "recommendation": "其余裁切后逐条复核",
+      "uses": [
+        {
+          "film": 11,
+          "shot": 1,
+          "still_matches_current_sha": true,
+          "crop_area": [
+            0,
+            438,
+            720,
+            404
+          ],
+          "label": "同类食品工厂实拍参考",
+          "cue": "去跨境保健食品工厂，先看哪儿？"
+        }
+      ]
+    },
+    {
+      "index": 216,
+      "source": "绿堂（上海）生物大健康食品OEMODM_7460784066137181475",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\绿堂（上海）生物大健康食品OEMODM_7460784066137181475\\shot_02_001.4-004.9.mp4",
+      "sha256": "02b4c47e3ab1b0053b5c9f527933741bb688edb0bca19790b9d002c8833a41b2",
+      "exists": true,
+      "review": "同行原片画框，计划已裁切，215抽样有效",
+      "recommendation": "其余裁切后逐条复核",
+      "uses": [
+        {
+          "film": 3,
+          "shot": 5,
+          "still_matches_current_sha": true,
+          "crop_area": [
+            0,
+            438,
+            720,
+            404
+          ],
+          "label": "同类食品工厂实拍参考",
+          "cue": "粉料进了不锈钢混合机，"
+        },
+        {
+          "film": 13,
+          "shot": 7,
+          "still_matches_current_sha": true,
+          "crop_area": [
+            0,
+            438,
+            720,
+            404
+          ],
+          "label": "同类食品工厂实拍参考",
+          "cue": "想用成熟配方做自己的品牌，"
+        },
+        {
+          "film": 15,
+          "shot": 8,
+          "still_matches_current_sha": true,
+          "crop_area": [
+            0,
+            438,
+            720,
+            404
+          ],
+          "label": "同类食品工厂实拍参考",
+          "cue": "再拿项目的品名去核。"
+        }
+      ]
+    },
+    {
+      "index": 217,
+      "source": "绿堂（上海）生物大健康食品OEMODM_7460784066137181475",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\绿堂（上海）生物大健康食品OEMODM_7460784066137181475\\shot_04_006.3-010.0.mp4",
+      "sha256": "888a2316ff0286bfeeedca1bffec1775e2269bdd763126d7cb31f3e647b51066",
+      "exists": true,
+      "review": "同行原片画框，计划已裁切，215抽样有效",
+      "recommendation": "其余裁切后逐条复核",
+      "uses": [
+        {
+          "film": 5,
+          "shot": 9,
+          "still_matches_current_sha": true,
+          "crop_area": [
+            0,
+            438,
+            720,
+            404
+          ],
+          "label": "同类食品工厂实拍参考",
+          "cue": "先问这粒样品对应哪次生产、准备留什么样本，"
+        }
+      ]
+    },
+    {
+      "index": 218,
+      "source": "绿堂（上海）生物大健康食品OEMODM_7460784066137181475",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\绿堂（上海）生物大健康食品OEMODM_7460784066137181475\\shot_05_010.0-012.3.mp4",
+      "sha256": "7b0b767c7632e9e502d7d1b6297b486b7b0e5e862d960e21e47a38758c94b8b5",
+      "exists": true,
+      "review": "同行原片画框，计划已裁切，215抽样有效",
+      "recommendation": "其余裁切后逐条复核",
+      "uses": [
+        {
+          "film": 14,
+          "shot": 3,
+          "still_matches_current_sha": true,
+          "crop_area": [
+            0,
+            438,
+            720,
+            404
+          ],
+          "label": "同类食品工厂实拍参考",
+          "cue": "接着把还没问清的细节逐项记下来。"
+        }
+      ]
+    },
+    {
+      "index": 219,
+      "source": "绿堂（上海）生物大健康食品OEMODM_7460784066137181475",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\绿堂（上海）生物大健康食品OEMODM_7460784066137181475\\shot_06_012.3-015.9.mp4",
+      "sha256": "7887e11172fa1deb0ca65987f2d4b878d45c89cf10affa86c3bd484046ed65fe",
+      "exists": true,
+      "review": "同行原片画框，计划已裁切，215抽样有效",
+      "recommendation": "其余裁切后逐条复核",
+      "uses": [
+        {
+          "film": 7,
+          "shot": 9,
+          "still_matches_current_sha": true,
+          "crop_area": [
+            0,
+            438,
+            720,
+            404
+          ],
+          "label": "同类食品工厂实拍参考",
+          "cue": "先问这粒样品对应哪次生产、准备留什么样本，"
+        }
+      ]
+    },
+    {
+      "index": 220,
+      "source": "绿堂（上海）生物大健康食品OEMODM_7460784066137181475",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\绿堂（上海）生物大健康食品OEMODM_7460784066137181475\\shot_07_015.9-018.1.mp4",
+      "sha256": "5802554727431e92e803ea9345e46d39f9c647a65c2ea382655f4a15c8cb2614",
+      "exists": true,
+      "review": "同行原片画框，计划已裁切，215抽样有效",
+      "recommendation": "其余裁切后逐条复核",
+      "uses": [
+        {
+          "film": 2,
+          "shot": 3,
+          "still_matches_current_sha": true,
+          "crop_area": [
+            0,
+            438,
+            720,
+            404
+          ],
+          "label": "同类食品工厂实拍参考",
+          "cue": "先把已经确定和仍需比较的项目分开。"
+        }
+      ]
+    },
+    {
+      "index": 221,
+      "source": "绿堂（上海）生物大健康食品OEMODM_7460784066137181475",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\绿堂（上海）生物大健康食品OEMODM_7460784066137181475\\shot_08_018.1-020.3.mp4",
+      "sha256": "9a9aacbffe2afa2042ff22012e4c39b602e1a0125b6219e706b1c3cca7e7eb73",
+      "exists": true,
+      "review": "同行原片画框，计划已裁切，215抽样有效",
+      "recommendation": "其余裁切后逐条复核",
+      "uses": [
+        {
+          "film": 10,
+          "shot": 12,
+          "still_matches_current_sha": true,
+          "crop_area": [
+            0,
+            438,
+            720,
+            404
+          ],
+          "label": "同类食品工厂实拍参考",
+          "cue": "可以请我们拿样品对着规格讲，哪些能沿用，"
+        }
+      ]
+    },
+    {
+      "index": 222,
+      "source": "绿堂（上海）生物大健康食品OEMODM_7460784066137181475",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\绿堂（上海）生物大健康食品OEMODM_7460784066137181475\\shot_09_020.3-022.4.mp4",
+      "sha256": "e309052c5d6dedd11055e02a9cfe1efda08046826c36926a4ba8f69dcf5d675a",
+      "exists": true,
+      "review": "同行原片画框，计划已裁切，215抽样有效",
+      "recommendation": "其余裁切后逐条复核",
+      "uses": [
+        {
+          "film": 12,
+          "shot": 8,
+          "still_matches_current_sha": true,
+          "crop_area": [
+            0,
+            438,
+            720,
+            404
+          ],
+          "label": "同类食品工厂实拍参考",
+          "cue": "可以请我们拿样品对着规格讲，哪些能沿用，"
+        }
+      ]
+    },
+    {
+      "index": 223,
+      "source": "苗氏集团（保健食品生产厂家）_7577329825329810715",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\苗氏集团（保健食品生产厂家）_7577329825329810715\\shot_02_002.2-003.6.mp4",
+      "sha256": "eca1a44f81417919c3a86e409ed809dd065ce046389cafa7466f8768a3cb4175",
+      "exists": true,
+      "review": "苗氏集团大型资质和服务宣传硬字",
+      "recommendation": "裁去下方广告或替换",
+      "uses": [
+        {
+          "film": 3,
+          "shot": 7,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "可以先和工厂确认这次混料对应哪个批次，"
+        }
+      ]
+    },
+    {
+      "index": 224,
+      "source": "苗氏集团（保健食品生产厂家）_7577329825329810715",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\苗氏集团（保健食品生产厂家）_7577329825329810715\\shot_03_003.6-004.8.mp4",
+      "sha256": "70d68a1363f5bf9fed5cdb8d66bb17622b2e83fd0e9498133c0133f3ee446dcc",
+      "exists": true,
+      "review": "苗氏集团大型资质和服务宣传硬字",
+      "recommendation": "裁去下方广告或替换",
+      "uses": [
+        {
+          "film": 1,
+          "shot": 11,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "可以先和工厂确认这次混料对应哪个批次，"
+        }
+      ]
+    },
+    {
+      "index": 225,
+      "source": "苗氏集团（保健食品生产厂家）_7577329825329810715",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\苗氏集团（保健食品生产厂家）_7577329825329810715\\shot_16_027.9-029.7.mp4",
+      "sha256": "48758b5fe4adaef6d4ec89d91d7399e0f351cccf5c88693993eb259c3ca0933f",
+      "exists": true,
+      "review": "苗氏集团大型资质和服务宣传硬字",
+      "recommendation": "裁去下方广告或替换",
+      "uses": [
+        {
+          "film": 11,
+          "shot": 14,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "就请对方把列明产品的附件一起给你。"
+        }
+      ]
+    },
+    {
+      "index": 226,
+      "source": "苗氏集团（保健食品生产厂家）_7577329825329810715",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\苗氏集团（保健食品生产厂家）_7577329825329810715\\shot_17_029.7-031.8.mp4",
+      "sha256": "03b11f9fab9f47e16532d967fb31a858392004dce78690815052ff10be0e9839",
+      "exists": true,
+      "review": "苗氏集团大型资质和服务宣传硬字",
+      "recommendation": "裁去下方广告或替换",
+      "uses": [
+        {
+          "film": 8,
+          "shot": 12,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "再把来料信息与项目要求放在一起核对。"
+        }
+      ]
+    },
+    {
+      "index": 227,
+      "source": "苗氏集团（保健食品生产厂家）_7577329825329810715",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\苗氏集团（保健食品生产厂家）_7577329825329810715\\shot_18_031.8-032.9.mp4",
+      "sha256": "60f6d0cde833d18d654af18b69f4d93da90173694c3cac375435264d64dd0a4f",
+      "exists": true,
+      "review": "苗氏集团大型资质和服务宣传硬字",
+      "recommendation": "裁去下方广告或替换",
+      "uses": [
+        {
+          "film": 6,
+          "shot": 9,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "再把来料信息与项目要求放在一起核对。"
+        }
+      ]
+    },
+    {
+      "index": 228,
+      "source": "苗氏集团（保健食品生产厂家）_7577329825329810715",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\苗氏集团（保健食品生产厂家）_7577329825329810715\\shot_24_044.0-046.3.mp4",
+      "sha256": "7375f7f6012e07116e7f5af0b2b08369ca6e5b8b7d2f0ac57a1c507017152381",
+      "exists": true,
+      "review": "苗氏集团大型资质和服务宣传硬字",
+      "recommendation": "裁去下方广告或替换",
+      "uses": [
+        {
+          "film": 10,
+          "shot": 10,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "想用成熟配方做自己的品牌，"
+        }
+      ]
+    },
+    {
+      "index": 229,
+      "source": "谭氏大健康OEMODM_7713839189317405995",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\谭氏大健康OEMODM_7713839189317405995\\shot_01_000.0-001.9.mp4",
+      "sha256": "85098d5f4f2db4665729375988612a956e6078f2177f8490aea9b37dcf1c1187",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 4,
+          "shot": 2,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "两家工厂怎么谈得更清楚？"
+        },
+        {
+          "film": 8,
+          "shot": 17,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "差异在哪，再决定要不要补资料。"
+        },
+        {
+          "film": 10,
+          "shot": 7,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "给香港保健食品工厂发新品需求时，"
+        },
+        {
+          "film": 11,
+          "shot": 22,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "还得对着对应批次和附录看。"
+        },
+        {
+          "film": 14,
+          "shot": 9,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "手里拿到香港产地来源证样张，先问这份文件对应哪票货，"
+        }
+      ]
+    },
+    {
+      "index": 230,
+      "source": "谭氏大健康OEMODM_7713839189317405995",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\谭氏大健康OEMODM_7713839189317405995\\shot_10_016.6-017.9.mp4",
+      "sha256": "ebd4ad3b6930b08b639ad03835d55b101ac57518dc75ffd1b627ed7dcf3fc529",
+      "exists": true,
+      "review": "缩略图未发现上述明确问题；不代表逐帧或适用性已通过",
+      "recommendation": "保留待成片逐镜核验",
+      "uses": [
+        {
+          "film": 2,
+          "shot": 7,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "接下来怎么知道大家讨论的是同一锅？"
+        }
+      ]
+    },
+    {
+      "index": 231,
+      "source": "郑州林诺药业官方号_7662177670335089961",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\郑州林诺药业官方号_7662177670335089961\\shot_02_002.0-005.4.mp4",
+      "sha256": "7030e26c1692a182feedb9b439a793b2235788d8925f2fd03c6c896e0c7c53b2",
+      "exists": true,
+      "review": "中央硬字林诺药业的压片糖果",
+      "recommendation": "替换",
+      "uses": [
+        {
+          "film": 12,
+          "shot": 5,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "先把你已经定下来的东西写清楚。"
+        }
+      ]
+    },
+    {
+      "index": 232,
+      "source": "郑州林诺药业官方号_7662177670335089961",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\郑州林诺药业官方号_7662177670335089961\\shot_05_014.4-016.4.mp4",
+      "sha256": "fa2c50e7cb48ce3aa18a6b9d2d32d7a0cdca7bd89a4207caa6c961f96bba1634",
+      "exists": true,
+      "review": "同行原片说明与品质话术",
+      "recommendation": "裁去硬字或替换",
+      "uses": [
+        {
+          "film": 4,
+          "shot": 9,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "先请对方说清原料名称、供货批号和这次计划用量，"
+        }
+      ]
+    },
+    {
+      "index": 233,
+      "source": "郑州林诺药业官方号_7662177670335089961",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\郑州林诺药业官方号_7662177670335089961\\shot_07_018.0-020.3.mp4",
+      "sha256": "0dfdf2dbf727f92dda6490993c36d529b481fff6a42e056afa405bdaf1d8c82c",
+      "exists": true,
+      "review": "同行原片说明与品质话术",
+      "recommendation": "裁去硬字或替换",
+      "uses": [
+        {
+          "film": 14,
+          "shot": 21,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "把缺哪一页、找谁补写在交接单上，"
+        }
+      ]
+    },
+    {
+      "index": 234,
+      "source": "郑州林诺药业官方号_7662177670335089961",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\郑州林诺药业官方号_7662177670335089961\\shot_09_022.8-025.1.mp4",
+      "sha256": "f76d4940d916c6be9adf2f467630e25f0816a05abf47677bab1bb6042c5d4d04",
+      "exists": true,
+      "review": "同行原片说明与品质话术",
+      "recommendation": "裁去硬字或替换",
+      "uses": [
+        {
+          "film": 2,
+          "shot": 13,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "拿到结果后，把样本信息与前面的来料记录对一遍；"
+        }
+      ]
+    },
+    {
+      "index": 235,
+      "source": "郑州林诺药业官方号_7662177670335089961",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\郑州林诺药业官方号_7662177670335089961\\shot_11_027.3-029.1.mp4",
+      "sha256": "0d8d75eab9673bde59d2eec59a72d45f64c0ee50b2e2a9abfc567ab7ae491e68",
+      "exists": true,
+      "review": "同行原片说明与品质话术",
+      "recommendation": "裁去硬字或替换",
+      "uses": [
+        {
+          "film": 9,
+          "shot": 3,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "对照这次项目，把需要核对的地方标出来。"
+        }
+      ]
+    },
+    {
+      "index": 236,
+      "source": "郑州林诺药业官方号_7662177670335089961",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\郑州林诺药业官方号_7662177670335089961\\shot_12_029.1-031.1.mp4",
+      "sha256": "7f2983cf326e09e81e9cacbc2f07ed9987520cd9464e93941c147f1f82cfe081",
+      "exists": true,
+      "review": "同行原片说明与品质话术",
+      "recommendation": "裁去硬字或替换",
+      "uses": [
+        {
+          "film": 10,
+          "shot": 24,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "能不能指出哪一项要你补资料，下一版样品准备验证什么？"
+        }
+      ]
+    },
+    {
+      "index": 237,
+      "source": "郑州林诺药业官方号_7662177670335089961",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\郑州林诺药业官方号_7662177670335089961\\shot_15_036.3-039.1.mp4",
+      "sha256": "00551482484f4d19e997c6b8818c53f0658585433c11993492f1e455b00964eb",
+      "exists": true,
+      "review": "同行原片说明与品质话术",
+      "recommendation": "裁去硬字或替换",
+      "uses": [
+        {
+          "film": 1,
+          "shot": 12,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "可以先和工厂确认这次混料对应哪个批次，"
+        }
+      ]
+    },
+    {
+      "index": 238,
+      "source": "郑州林诺药业官方号_7662177670335089961",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\郑州林诺药业官方号_7662177670335089961\\shot_17_041.0-043.9.mp4",
+      "sha256": "079852f4a79a148cd9a533083b119dd97ba58a42c9277cdee4db23cef5aced55",
+      "exists": true,
+      "review": "同行原片说明与品质话术",
+      "recommendation": "裁去硬字或替换",
+      "uses": [
+        {
+          "film": 7,
+          "shot": 19,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "双方就知道下一步要核对什么。"
+        }
+      ]
+    },
+    {
+      "index": 239,
+      "source": "郑州林诺药业官方号_7662177670335089961",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\郑州林诺药业官方号_7662177670335089961\\shot_18_043.9-046.5.mp4",
+      "sha256": "6c3714cfc08b35d66c32cc38967264e646079f3734b434fb58e991befa2b7562",
+      "exists": true,
+      "review": "同行原片说明与品质话术",
+      "recommendation": "裁去硬字或替换",
+      "uses": [
+        {
+          "film": 15,
+          "shot": 19,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "还得对着对应批次和附录看。"
+        }
+      ]
+    },
+    {
+      "index": 240,
+      "source": "郑州林诺药业官方号_7662177670335089961",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\郑州林诺药业官方号_7662177670335089961\\shot_21_054.9-057.4.mp4",
+      "sha256": "32f9d8947df97500523e2902bcf9dc8c8b680b9e2f7a145f5dc47af8543c8356",
+      "exists": true,
+      "review": "同行原片说明与品质话术",
+      "recommendation": "裁去硬字或替换",
+      "uses": [
+        {
+          "film": 13,
+          "shot": 3,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "给香港保健食品工厂发新品需求时，"
+        }
+      ]
+    },
+    {
+      "index": 241,
+      "source": "郑州林诺药业官方号_7662177670335089961",
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\郑州林诺药业官方号_7662177670335089961\\shot_22_057.4-064.5.mp4",
+      "sha256": "1a5721d70101e80902221a64f6293ab094d873594f76443cde752a6e7ee52071",
+      "exists": true,
+      "review": "同行原片说明与品质话术",
+      "recommendation": "裁去硬字或替换",
+      "uses": [
+        {
+          "film": 13,
+          "shot": 22,
+          "still_matches_current_sha": true,
+          "crop_area": null,
+          "label": "同类食品工厂实拍参考",
+          "cue": "把这些问题记进打样单，等样品到手，"
+        }
+      ]
+    }
+  ]
+}

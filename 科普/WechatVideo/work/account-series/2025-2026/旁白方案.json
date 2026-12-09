@@ -1,0 +1,77 @@
+{
+  "provider": "cosyvoice-cli",
+  "state": "ready",
+  "previouslyPublished": [
+    "https://mp.weixin.qq.com/s?__biz=MzI5MTQ1NjMxNw==&mid=2247485492&idx=1&sn=945d5249a9915f3c6f1c531f9e976cbc",
+    "https://mp.weixin.qq.com/s?__biz=MzI5MTQ1NjMxNw==&mid=2247485513&idx=1&sn=3c5ac5bf52a65f49a4f13d5f495c5fe4",
+    "https://mp.weixin.qq.com/s?__biz=MzI5MTQ1NjMxNw==&mid=2247485519&idx=3&sn=4d19613dec7512469e727eded91684a2",
+    "https://mp.weixin.qq.com/s?__biz=MzI5MTQ1NjMxNw==&mid=2247485532&idx=1&sn=a6210a849ef687977e995e3ad5ef22a5",
+    "https://mp.weixin.qq.com/s?__biz=MzI5MTQ1NjMxNw==&mid=2247485559&idx=1&sn=e4104f7c184e5e3b2f962b40ba3ba7c6",
+    "https://mp.weixin.qq.com/s?__biz=MzI5MTQ1NjMxNw==&mid=2247485564&idx=1&sn=8babea56e55027858ae240cc26b94944",
+    "https://mp.weixin.qq.com/s?__biz=MzI5MTQ1NjMxNw==&mid=2247485575&idx=1&sn=0f586223287f3242cbcb460ff27e388f",
+    "https://mp.weixin.qq.com/s?__biz=MzI5MTQ1NjMxNw==&mid=2247485578&idx=1&sn=2ff63182b987a5945e4f0e11e1749e1d",
+    "https://mp.weixin.qq.com/s?__biz=MzI5MTQ1NjMxNw==&mid=2247485598&idx=1&sn=60676f1ac633806e91908fedae9fd562",
+    "https://mp.weixin.qq.com/s?__biz=MzI5MTQ1NjMxNw==&mid=2247485604&idx=1&sn=fe3a6904e2d07d648332ec9f86c09762",
+    "https://mp.weixin.qq.com/s?__biz=MzI5MTQ1NjMxNw==&mid=2247485606&idx=1&sn=bcb2f10a287e6b1f6142df3ab59837e3",
+    "https://mp.weixin.qq.com/s?__biz=MzA3NTM5NjI0OA==&mid=2663977627&idx=1&sn=75375f0c7b8507b55cfc64227c004217",
+    "https://mp.weixin.qq.com/s?__biz=MzA3NTM5NjI0OA==&mid=2663977633&idx=1&sn=aaaa33b72b0e47ca7e834a27ab924342",
+    "https://mp.weixin.qq.com/s?__biz=MzA3NTM5NjI0OA==&mid=2663977638&idx=1&sn=caa645dd002398362b67bd82b1218e75",
+    "https://mp.weixin.qq.com/s?__biz=MzA3NTM5NjI0OA==&mid=2663977646&idx=1&sn=4dc603a4bf65b56a1d80eadbee3aadec"
+  ],
+  "project": "debpalash/VoiceStudio",
+  "language": "zh",
+  "speed": 1.0,
+  "narrationTempo": 1.0,
+  "approvedDeliveries": {
+    "https://mp.weixin.qq.com/s?__biz=MzI5MTQ1NjMxNw==&mid=2247485665&idx=1&sn=4744c56b763c291c73c705b2c3300600": {
+      "voiceProvider": "VoiceStudio",
+      "voiceSignature": "ab7bfd9231419f3c5bb609560c5da387b135d65de2b86d30682b6ae6cfd3a51f",
+      "voiceProfileID": "5aa317e6",
+      "narrationTempo": 1.1,
+      "video": "022-2025-03-04-鱼油打样先选吃法-停顿修订版.mp4",
+      "size": 7328169
+    },
+    "https://mp.weixin.qq.com/s?__biz=MzI5MTQ1NjMxNw==&mid=2247485681&idx=1&sn=06e7b71b06235f8c1eff7b79a1ccad23": {
+      "voiceProvider": "VoiceStudio",
+      "voiceSignature": "ab7bfd9231419f3c5bb609560c5da387b135d65de2b86d30682b6ae6cfd3a51f",
+      "voiceProfileID": "5aa317e6",
+      "narrationTempo": 1.1,
+      "video": "023-2025-03-12-粉剂配赠勺，订大货前先试装.mp4",
+      "size": 4570405
+    },
+    "https://mp.weixin.qq.com/s?__biz=MzI5MTQ1NjMxNw==&mid=2247485685&idx=1&sn=6f262312b8cc1893d94aae96568fa58b": {
+      "voiceProvider": "VoiceStudio",
+      "voiceSignature": "ab7bfd9231419f3c5bb609560c5da387b135d65de2b86d30682b6ae6cfd3a51f",
+      "voiceProfileID": "5aa317e6",
+      "narrationTempo": 1.1,
+      "video": "024-2025-03-13-节日礼盒赶档期，从哪天往回排.mp4",
+      "size": 12934291
+    },
+    "https://mp.weixin.qq.com/s?__biz=MzA3NTM5NjI0OA==&mid=2663977677&idx=1&sn=3b2d8fec2b8351ec25221b73b120f3f0": {
+      "voiceProvider": "VoiceStudio",
+      "voiceSignature": "ab7bfd9231419f3c5bb609560c5da387b135d65de2b86d30682b6ae6cfd3a51f",
+      "voiceProfileID": "5aa317e6",
+      "narrationTempo": 1.1,
+      "video": "009-2025-03-10-祛湿产品不到百元，真便宜吗.mp4",
+      "size": 9491532
+    },
+    "https://mp.weixin.qq.com/s?__biz=MzA3NTM5NjI0OA==&mid=2663977682&idx=1&sn=5578b73c039980cceb5804c3a657f667": {
+      "voiceProvider": "VoiceStudio",
+      "voiceSignature": "ab7bfd9231419f3c5bb609560c5da387b135d65de2b86d30682b6ae6cfd3a51f",
+      "voiceProfileID": "5aa317e6",
+      "narrationTempo": 1.1,
+      "video": "010-2025-03-11-订单能下，新货就能进仓吗.mp4",
+      "size": 5881400
+    },
+    "https://mp.weixin.qq.com/s?__biz=MzA3NTM5NjI0OA==&mid=2663977687&idx=1&sn=6cfea1d9a271e9198b0802c5f4832e56": {
+      "voiceProvider": "VoiceStudio",
+      "voiceSignature": "ab7bfd9231419f3c5bb609560c5da387b135d65de2b86d30682b6ae6cfd3a51f",
+      "voiceProfileID": "5aa317e6",
+      "narrationTempo": 1.1,
+      "video": "011-2025-03-12-这款含接骨木粉的维生素为何下架.mp4",
+      "size": 14833193
+    }
+  },
+  "voiceSetting": "MixCut.settings.voices",
+  "voiceRegistry": "万物荟/WWHP/voices/音色登记.json"
+}

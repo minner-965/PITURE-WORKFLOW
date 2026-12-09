@@ -1,0 +1,77 @@
+<UserControl x:Class="MixCut.Views.Components.InlineVideoPlayer"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:components="clr-namespace:MixCut.Views.Components"
+             Background="Black">
+    <Grid x:Name="RootGrid">
+        <!-- 缩略图态 -->
+        <Grid x:Name="ThumbnailState">
+            <Image x:Name="ThumbImage" Stretch="Uniform" />
+            <Border Background="#40000000" />
+            <Button x:Name="PlayButton" Click="OnPlayClick"
+                    Background="Transparent" BorderThickness="0" Cursor="Hand"
+                    HorizontalAlignment="Center" VerticalAlignment="Center">
+                <Border Background="#90000000" CornerRadius="999" Width="38" Height="38">
+                    <TextBlock Text="▶" Foreground="White" FontSize="14"
+                               HorizontalAlignment="Center" VerticalAlignment="Center" />
+                </Border>
+            </Button>
+            <!-- 缩略图右下角时长角标 -->
+            <Border x:Name="DurationBadge" Background="#A0000000" CornerRadius="4"
+                    Padding="6,1" Margin="0,0,6,6" Visibility="Collapsed"
+                    HorizontalAlignment="Right" VerticalAlignment="Bottom">
+                <TextBlock x:Name="DurationBadgeText" Foreground="White"
+                           FontSize="10" FontWeight="SemiBold" />
+            </Border>
+        </Grid>
+
+        <!-- 播放态 -->
+        <Grid x:Name="PlayingState" Visibility="Collapsed">
+            <components:FfmpegFramePlayer x:Name="Player" Stretch="Uniform"
+                          Opened="OnMediaOpened" Ended="OnMediaEnded" Failed="OnMediaFailed" />
+            <!-- 控制栏：自下而上的黑色渐变叠层（剪映/YouTube 风格），比纯黑条更通透好看 -->
+            <Border VerticalAlignment="Bottom" Padding="8,10,8,5">
+                <Border.Background>
+                    <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+                        <GradientStop Color="#00000000" Offset="0" />
+                        <GradientStop Color="#B3000000" Offset="0.55" />
+                        <GradientStop Color="#D9000000" Offset="1" />
+                    </LinearGradientBrush>
+                </Border.Background>
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+                    <!-- Padding=0 必须显式写：全局隐式 Button 样式给了 Padding="12,6"，
+                         20×20 的图标按钮内容区会被挤成负数，图标直接不可见。 -->
+                    <Button Grid.Column="0" x:Name="PauseButton" Click="OnPauseClick"
+                            Background="Transparent" BorderThickness="0" Foreground="White"
+                            Padding="0"
+                            Width="20" Height="20" FontSize="11" Content="⏸" Cursor="Hand" />
+                    <TextBlock Grid.Column="1" x:Name="CurrentTimeText" Text="0:00"
+                               Foreground="White" FontSize="{StaticResource FontSizeCaption}"
+                               FontFamily="{StaticResource FontFamilyMono}" VerticalAlignment="Center"
+                               Margin="4,0,8,0" />
+                    <Slider Grid.Column="2" x:Name="ProgressSlider" Minimum="0" Maximum="1"
+                            VerticalAlignment="Center"
+                            Style="{StaticResource MediaSliderStyle}"
+                            Thumb.DragStarted="OnSliderDragStart"
+                            Thumb.DragCompleted="OnSliderDragEnd"
+                            ValueChanged="OnSliderValueChanged" />
+                    <TextBlock Grid.Column="3" x:Name="DurationText" Text="0:00"
+                               Foreground="White" FontSize="{StaticResource FontSizeCaption}"
+                               FontFamily="{StaticResource FontFamilyMono}" VerticalAlignment="Center"
+                               Margin="8,0,4,0" />
+                    <Button Grid.Column="4" x:Name="StopButton" Click="OnStopClick"
+                            Background="Transparent" BorderThickness="0" Foreground="White"
+                            Padding="0"
+                            Width="20" Height="20" FontSize="10" Content="✕" Cursor="Hand" />
+                </Grid>
+            </Border>
+        </Grid>
+    </Grid>
+</UserControl>

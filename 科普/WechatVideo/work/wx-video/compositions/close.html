@@ -1,0 +1,26 @@
+<template>
+  <div id="root" data-composition-id="close" data-width="1080" data-height="1920">
+    <section id="close-scene" class="scene">
+    <h2>原产地<br><em>要靠证据说话</em></h2>
+    <div class="evidence">
+      <div class="card reveal"><span class="checkmark">✓</span>加工工序记录</div>
+      <div class="card reveal"><span class="checkmark">✓</span>成本构成资料</div>
+      <div class="card reveal"><span class="checkmark">✓</span>物流与申报单证</div>
+    </div>
+    <p class="sources">选题来源：跨境白皮书<br>规则依据：《进出口货物原产地条例》</p>
+  
+    </section>
+  </div>
+  <script>
+  (() => {
+    const tl = gsap.timeline({paused:true});
+    tl.fromTo("#close-scene h2",{opacity:0,y:18},{opacity:1,y:0,duration:.36,ease:"power2.out"},0);
+tl.fromTo(document.querySelectorAll("#close-scene .reveal")[0],{opacity:0,y:23},{opacity:1,y:0,duration:.38,ease:"power2.out"},0.75);
+tl.fromTo(document.querySelectorAll("#close-scene .reveal")[1],{opacity:0,y:23},{opacity:1,y:0,duration:.38,ease:"power2.out"},1.7);
+tl.fromTo(document.querySelectorAll("#close-scene .reveal")[2],{opacity:0,y:23},{opacity:1,y:0,duration:.38,ease:"power2.out"},2.7);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines.close = tl;
+  })();
+  </script>
+</template>

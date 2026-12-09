@@ -1,0 +1,2195 @@
+{
+  "as_of_local": "2026-11-30T21:41:36",
+  "entry": "F:\\codex\\矩阵制片\\content\\studio.py creative-library; 正常 ContentBridge 工作区模式",
+  "database": "F:\\codex\\矩阵制片\\内容生产数据\\content.sqlite3",
+  "active_sources": 41,
+  "statuses": {
+    "待核转写": 27,
+    "画面固定文字": 3,
+    "纯画面": 2,
+    "疑似幻觉": 5,
+    "已提供": 4
+  },
+  "sources_with_variants": 41,
+  "variants": 47,
+  "curated": 3,
+  "video_missing": 0,
+  "identical_video_hash_groups": [],
+  "sources": [
+    {
+      "id": "7010617e56afed2d86193ff2d12767061f418868342e425e12f47fd350b22479",
+      "rev": 0,
+      "title": "压片糖果的标准到底是怎么样的？#OEM贴牌代加工  #郑州林诺药业有限公司  #大健康食品代加工  #压片糖果 #找厂",
+      "source_url": "https://www.douyin.com/video/7662177670335089961",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\7010617e56afed2d86193ff2d12767061f418868342e425e12f47fd350b22479\\reference.mp4",
+      "video_sha256": "7010617e56afed2d86193ff2d12767061f418868342e425e12f47fd350b22479",
+      "status": "缺原文",
+      "source_text_sha256": null,
+      "has_audio": true,
+      "transcript_source": "",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 0,
+      "variant_ids": [],
+      "variant_review_levels": [],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": false,
+      "reference_purpose": "补镜"
+    },
+    {
+      "id": "12caff372d11b2f1407918e7f62b8ea26ec8bcbd333abf94317820849441ba06",
+      "rev": 0,
+      "title": "工厂每天工作日常，开启压片模式！#生产加工 #专业的事情交给专业人去做 #压片糖果代加工 #真材实料 #厂家实拍",
+      "source_url": "https://www.douyin.com/video/7486400249150328099",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\12caff372d11b2f1407918e7f62b8ea26ec8bcbd333abf94317820849441ba06\\reference.mp4",
+      "video_sha256": "12caff372d11b2f1407918e7f62b8ea26ec8bcbd333abf94317820849441ba06",
+      "status": "缺原文",
+      "source_text_sha256": null,
+      "has_audio": true,
+      "transcript_source": "",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 0,
+      "variant_ids": [],
+      "variant_review_levels": [],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": false,
+      "reference_purpose": "补镜"
+    },
+    {
+      "id": "7caf178a71e0c7c49b7024bccbfa9a174149898efa503a42cf0caf450d9ba17a",
+      "rev": 0,
+      "title": "压片糖果🍬生产线#oem贴牌代加工 #压片糖果代加工 #工厂实拍视频 #生产车间现场 #源头厂家直供",
+      "source_url": "https://www.douyin.com/video/7385821725109390628",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\7caf178a71e0c7c49b7024bccbfa9a174149898efa503a42cf0caf450d9ba17a\\reference.mp4",
+      "video_sha256": "7caf178a71e0c7c49b7024bccbfa9a174149898efa503a42cf0caf450d9ba17a",
+      "status": "缺原文",
+      "source_text_sha256": null,
+      "has_audio": true,
+      "transcript_source": "",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 0,
+      "variant_ids": [],
+      "variant_review_levels": [],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": false,
+      "reference_purpose": "补镜"
+    },
+    {
+      "id": "cfa3fd287a6a5ea097de5ce7a6482387c1132ce61607e23f3d89c0ae9b7d7b4e",
+      "rev": 0,
+      "title": "实验室小巧型软糖浇注机25kg/h#工厂实拍视频 #设备生产厂家 #软糖机器 #糖果制作",
+      "source_url": "https://www.douyin.com/video/7393232737055919375",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\cfa3fd287a6a5ea097de5ce7a6482387c1132ce61607e23f3d89c0ae9b7d7b4e\\reference.mp4",
+      "video_sha256": "cfa3fd287a6a5ea097de5ce7a6482387c1132ce61607e23f3d89c0ae9b7d7b4e",
+      "status": "缺原文",
+      "source_text_sha256": null,
+      "has_audio": true,
+      "transcript_source": "",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 0,
+      "variant_ids": [],
+      "variant_review_levels": [],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": false,
+      "reference_purpose": "补镜"
+    },
+    {
+      "id": "42e875e82b2b250c1530da592740c36b5162d1fb0709500c8bfcd908a4e772ba",
+      "rev": 0,
+      "title": "【礼信 软糖浇注机】今天带大家看一下爆浆软糖生产线的试机过程！一咬就爆浆的爆款软糖原来是这样生产的！自动化生产线！一次成型！干净卫生！一次省下三个人工！真正为您节能增效！ #浇注机 #糖果机械 #软糖 #自动化设备 #工厂实拍视频",
+      "source_url": "https://www.douyin.com/video/7540193177005837614",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\42e875e82b2b250c1530da592740c36b5162d1fb0709500c8bfcd908a4e772ba\\reference.mp4",
+      "video_sha256": "42e875e82b2b250c1530da592740c36b5162d1fb0709500c8bfcd908a4e772ba",
+      "status": "缺原文",
+      "source_text_sha256": null,
+      "has_audio": true,
+      "transcript_source": "",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 0,
+      "variant_ids": [],
+      "variant_review_levels": [],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": false,
+      "reference_purpose": "补镜"
+    },
+    {
+      "id": "9dc89bf3946086ae6f0f71a1bb3d9c38e15fb1c7c576aeab330590ed109b38d4",
+      "rev": 0,
+      "title": "普通人难挑好鱼油？认准自有工厂，跟着行家看这些标准！#汤臣倍健透明工厂  #好营养敢透明  #汤臣倍健  \n（视频来源：极目新闻）",
+      "source_url": "https://www.douyin.com/video/7624352606135110939",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\9dc89bf3946086ae6f0f71a1bb3d9c38e15fb1c7c576aeab330590ed109b38d4\\reference.mp4",
+      "video_sha256": "9dc89bf3946086ae6f0f71a1bb3d9c38e15fb1c7c576aeab330590ed109b38d4",
+      "status": "缺原文",
+      "source_text_sha256": null,
+      "has_audio": true,
+      "transcript_source": "",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 0,
+      "variant_ids": [],
+      "variant_review_levels": [],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": false,
+      "reference_purpose": "补镜"
+    },
+    {
+      "id": "61c341e72853079e38aea65c2ea81c03ea0ac5d66e6e68d729501929751fe3b0",
+      "rev": 0,
+      "title": "胶原蛋白三肽粉固体饮料海外膳食营养补充剂源头厂家贴牌定制加工#香港工厂#美国产地#英国产地 #海外保健品 #跨境营养补充剂",
+      "source_url": "https://www.douyin.com/video/7615413293629030378",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\61c341e72853079e38aea65c2ea81c03ea0ac5d66e6e68d729501929751fe3b0\\reference.mp4",
+      "video_sha256": "61c341e72853079e38aea65c2ea81c03ea0ac5d66e6e68d729501929751fe3b0",
+      "status": "缺原文",
+      "source_text_sha256": null,
+      "has_audio": true,
+      "transcript_source": "",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 0,
+      "variant_ids": [],
+      "variant_review_levels": [],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": false,
+      "reference_purpose": "补镜"
+    },
+    {
+      "id": "42e29db28b3bd2048417f1137dc17fa1a512a2d7ddcd371a74f225e65f228365",
+      "rev": 0,
+      "title": "德国DEKOFO®德卡芙，德国百年全剂型工厂，液体、胶囊、片剂、粉剂等全品类生产线覆盖，GMP标准工厂+资深技术团队全程护航，您一定不要错过！#德国DEKOFO®德卡芙  #膳食补充剂代工  #胶囊OEM  #片剂代加工  #火爆婴童网",
+      "source_url": "https://www.douyin.com/video/7506698804784106752",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\42e29db28b3bd2048417f1137dc17fa1a512a2d7ddcd371a74f225e65f228365\\reference.mp4",
+      "video_sha256": "42e29db28b3bd2048417f1137dc17fa1a512a2d7ddcd371a74f225e65f228365",
+      "status": "缺原文",
+      "source_text_sha256": null,
+      "has_audio": true,
+      "transcript_source": "",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 0,
+      "variant_ids": [],
+      "variant_review_levels": [],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": false,
+      "reference_purpose": "补镜"
+    },
+    {
+      "id": "e62bb985be33692a4189316044613b4509d244c00d8dcf3a258eac78721fda6a",
+      "rev": 0,
+      "title": "十万级GMP净化车间｜软胶囊、固体饮料 山东源头健康食品工厂，十万级GMP净化车间，SC资质齐全。主营软胶囊、压片糖果、固体饮料、凝胶糖果、膏滋、特殊膳食OEM/ODM贴牌代工。支持来样定制、配方研发、一站式包装落地，欢迎同行、品牌方验厂试样。#OEM贴牌 #ODM定制 #软胶囊代工  #大健康创业 #药食同源",
+      "source_url": "https://www.douyin.com/video/7713856859547728377",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\e62bb985be33692a4189316044613b4509d244c00d8dcf3a258eac78721fda6a\\reference.mp4",
+      "video_sha256": "e62bb985be33692a4189316044613b4509d244c00d8dcf3a258eac78721fda6a",
+      "status": "缺原文",
+      "source_text_sha256": null,
+      "has_audio": true,
+      "transcript_source": "",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 0,
+      "variant_ids": [],
+      "variant_review_levels": [],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": false,
+      "reference_purpose": "补镜"
+    },
+    {
+      "id": "d2c625666a87fcda89ec6b963e15a06937c878737588d61e0d66ff17611688f6",
+      "rev": 0,
+      "title": "100%香港膳食补充剂源头工厂 7 大剂型一站式服务 真正香港源头膳食工厂，不是贸易中间商。\n十万级 GMP 洁净车间，全套国际认证。\n硬胶囊、软胶囊、片剂、粉剂、颗粒剂、软糖、口服液，多剂型一站式打样代工。\n香港本地生产，全套产地资质，支持保税仓 1210 跨境模式。\n支持 ODM 配方研发、OEM 贴牌，灵活起订，从打样到成品交付一站式服务。\n#香港保健品代工 #源头工厂 #膳食补充剂代加工 #跨境电商贴牌",
+      "source_url": "https://www.douyin.com/video/7696038662605114643",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\d2c625666a87fcda89ec6b963e15a06937c878737588d61e0d66ff17611688f6\\reference.mp4",
+      "video_sha256": "d2c625666a87fcda89ec6b963e15a06937c878737588d61e0d66ff17611688f6",
+      "status": "缺原文",
+      "source_text_sha256": null,
+      "has_audio": true,
+      "transcript_source": "",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 0,
+      "variant_ids": [],
+      "variant_review_levels": [],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": false,
+      "reference_purpose": "补镜"
+    },
+    {
+      "id": "af3d1ac39303a924bd2ccfd640e5fcc2406cd7171e3e1bb7f235c9772d75db96",
+      "rev": 0,
+      "title": "加蓓健康深耕膳食补充剂代16年，全球化产能布局 国内 4 座标准化工厂，美国、加拿大、泰国均设生产研发中心\n拥有 FDA、NSF、BRCGS、HALAL 等国内外全套资质\n片剂、软糖、粉剂、胶囊等全剂型可定制\n成熟配方 + 专属定制双重选择，全流程托管服务\n靠谱代工伙伴，期待与您携手共赢大健康赛道！\n#加蓓健康科技有限公司  #外贸  #膳食补充剂  #代工厂  #OEMODM",
+      "source_url": "https://www.douyin.com/video/7649322483773934894",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\af3d1ac39303a924bd2ccfd640e5fcc2406cd7171e3e1bb7f235c9772d75db96\\reference.mp4",
+      "video_sha256": "af3d1ac39303a924bd2ccfd640e5fcc2406cd7171e3e1bb7f235c9772d75db96",
+      "status": "缺原文",
+      "source_text_sha256": null,
+      "has_audio": true,
+      "transcript_source": "",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 0,
+      "variant_ids": [],
+      "variant_review_levels": [],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": false,
+      "reference_purpose": "补镜"
+    },
+    {
+      "id": "6c8928b40361652f154b934e7d7bc0c509f438c94a0d2b9a5b6c7678f8e3a5a1",
+      "rev": 0,
+      "title": "仙乐溯源|一颗好软糖的诞生 ——走进仙乐健康透明工厂，揭秘一粒fiboo软糖的「硬核出生证明」\n \n#fiboo富铁软糖 #fiboo元气铁 #健康食品 #工厂溯源 #仙乐健康",
+      "source_url": "https://www.douyin.com/video/7496070486628011290",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\6c8928b40361652f154b934e7d7bc0c509f438c94a0d2b9a5b6c7678f8e3a5a1\\reference.mp4",
+      "video_sha256": "6c8928b40361652f154b934e7d7bc0c509f438c94a0d2b9a5b6c7678f8e3a5a1",
+      "status": "缺原文",
+      "source_text_sha256": null,
+      "has_audio": true,
+      "transcript_source": "",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 0,
+      "variant_ids": [],
+      "variant_review_levels": [],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": false,
+      "reference_purpose": "补镜"
+    },
+    {
+      "id": "1d1cd880333c744854317f7ce62dfc24d1ec74993f9ff45f021485b69d12d648",
+      "rev": 0,
+      "title": "甘草枇杷软糖#生产线实拍 #oem贴牌代加工 #出口 #甘草枇杷软糖 #功能性软糖",
+      "source_url": "https://www.douyin.com/video/7705628058959388106",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\1d1cd880333c744854317f7ce62dfc24d1ec74993f9ff45f021485b69d12d648\\reference.mp4",
+      "video_sha256": "1d1cd880333c744854317f7ce62dfc24d1ec74993f9ff45f021485b69d12d648",
+      "status": "缺原文",
+      "source_text_sha256": null,
+      "has_audio": true,
+      "transcript_source": "",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 0,
+      "variant_ids": [],
+      "variant_review_levels": [],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": false,
+      "reference_purpose": "补镜"
+    },
+    {
+      "id": "3100291c9f055376b58b9f860c746eec4b7218f3e5a4c1377ee6217da1a4bd23",
+      "rev": 0,
+      "title": "胶囊、粉剂、压片、凝胶果冻，一个厂里跑四条线。 \n十万级洁净车间，按 GMP 管理，配方和包装按需定制。 \n想做哪个剂型#大健康食品代工 #源头工厂",
+      "source_url": "https://www.douyin.com/video/7713839189317405995",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\3100291c9f055376b58b9f860c746eec4b7218f3e5a4c1377ee6217da1a4bd23\\reference.mp4",
+      "video_sha256": "3100291c9f055376b58b9f860c746eec4b7218f3e5a4c1377ee6217da1a4bd23",
+      "status": "缺原文",
+      "source_text_sha256": null,
+      "has_audio": true,
+      "transcript_source": "",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 0,
+      "variant_ids": [],
+      "variant_review_levels": [],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": false,
+      "reference_purpose": "补镜"
+    },
+    {
+      "id": "ceefef261ba21fdde0e3d6cb8f84873d394d16f2b3c970d811950e467e586739",
+      "rev": 0,
+      "title": "运动蛋白粉混匀度检测实录 展示近红外检测仪在线监测过程，混合变异系数。支持乳清蛋白/植物蛋白复合配方开发。#蛋白粉加工#粉剂产品加工  #运动营养代工  #保健食品加工厂  #保健食品加工",
+      "source_url": "https://www.douyin.com/video/7515689400106372393",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\ceefef261ba21fdde0e3d6cb8f84873d394d16f2b3c970d811950e467e586739\\reference.mp4",
+      "video_sha256": "ceefef261ba21fdde0e3d6cb8f84873d394d16f2b3c970d811950e467e586739",
+      "status": "缺原文",
+      "source_text_sha256": null,
+      "has_audio": true,
+      "transcript_source": "",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 0,
+      "variant_ids": [],
+      "variant_review_levels": [],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": false,
+      "reference_purpose": "补镜"
+    },
+    {
+      "id": "63da5b366ac3f68ee3eb31cfdc7193bf75a50b18c5ac063a3c9aafd6bbb5ef9b",
+      "rev": 0,
+      "title": "别再看不懂行情！跨境保健品依旧是实打实的蓝海赛道！！#进口保健品代工 #跨境保健品工厂 #跨境保健品oem #跨境保健品厂家 #大健康代工",
+      "source_url": "https://www.douyin.com/video/7641913331163386804",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\63da5b366ac3f68ee3eb31cfdc7193bf75a50b18c5ac063a3c9aafd6bbb5ef9b\\reference.mp4",
+      "video_sha256": "63da5b366ac3f68ee3eb31cfdc7193bf75a50b18c5ac063a3c9aafd6bbb5ef9b",
+      "status": "缺原文",
+      "source_text_sha256": null,
+      "has_audio": true,
+      "transcript_source": "",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 0,
+      "variant_ids": [],
+      "variant_review_levels": [],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": false,
+      "reference_purpose": "补镜"
+    },
+    {
+      "id": "49532636c56a0ff4358b9bdf4a3670cf862e0f0f3d9b51e15ce60fc48ef7866e",
+      "rev": 2,
+      "title": "为什么跨境保健食品都在做软糖？ 为什么跨境保健食品都在做软糖？#厂二代 #跨境 #品牌出海  #灵芝种植 #代加工",
+      "source_url": "https://www.douyin.com/video/7603700082059332890",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\49532636c56a0ff4358b9bdf4a3670cf862e0f0f3d9b51e15ce60fc48ef7866e\\reference.mp4",
+      "video_sha256": "49532636c56a0ff4358b9bdf4a3670cf862e0f0f3d9b51e15ce60fc48ef7866e",
+      "status": "待核转写",
+      "source_text_sha256": "f2e2e7e77a8a36c883c3fe1e9dd4509b3c80d4b4391e09d0668e37e9ead86917",
+      "has_audio": true,
+      "transcript_source": "Whisper",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 1,
+      "variant_ids": [
+        "431157e7dd834726a5e09e9881a3fd01"
+      ],
+      "variant_review_levels": [
+        "warn"
+      ],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "对标及补镜"
+    },
+    {
+      "id": "7a7aa4f944221fcf0a6c9fb48ed60e6aed5629c6c075b3d817f4c8c6ad519889",
+      "rev": 1,
+      "title": "今天带大家沉浸式体验员工的一天#oem贴牌代加工 #贴牌代加工 #源头工厂 #贵州正道生物科技有限公司 #工厂实拍视频",
+      "source_url": "https://www.douyin.com/video/7511330419301027098",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\7a7aa4f944221fcf0a6c9fb48ed60e6aed5629c6c075b3d817f4c8c6ad519889\\reference.mp4",
+      "video_sha256": "7a7aa4f944221fcf0a6c9fb48ed60e6aed5629c6c075b3d817f4c8c6ad519889",
+      "status": "疑似幻觉",
+      "source_text_sha256": "eb2c13bcc196dd4e53dfeff0456bde7fa63704f19cb56a45a327ea82e2f405f5",
+      "has_audio": true,
+      "transcript_source": "Whisper",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 0,
+      "variant_ids": [],
+      "variant_review_levels": [],
+      "curated_count": 0,
+      "scope_status": "食品用途待核",
+      "scope_reason": "原片见洁净入场、膏状物调制装罐及包装，食品用途未确认；原有17镜已移出。",
+      "active_benchmark": false,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "3d140819857814fc9177db08e6b6092e0a1432f4ca23352b96e3f4744811657c",
+      "rev": 2,
+      "title": "全产业链源头代加工厂#企业实拍 #源头实力厂家 #oem贴牌代加工 #代加工#大健康",
+      "source_url": "https://www.douyin.com/video/7662255325803229937",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\3d140819857814fc9177db08e6b6092e0a1432f4ca23352b96e3f4744811657c\\reference.mp4",
+      "video_sha256": "3d140819857814fc9177db08e6b6092e0a1432f4ca23352b96e3f4744811657c",
+      "status": "待核转写",
+      "source_text_sha256": "847db5ae1ac501512061e6b70fbedda7e21c47b4091744196005d9d54d4bfa90",
+      "has_audio": true,
+      "transcript_source": "Whisper GPU 自动转写，待逐字核对",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 1,
+      "variant_ids": [
+        "44e10096a7d64d2fb55ab8f089391d88"
+      ],
+      "variant_review_levels": [
+        "warn"
+      ],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "2b2b8a8a042aad7d42d529d8ad46b62cd1247e9b9a7d7aa6147d45c2ee239186",
+      "rev": 4,
+      "title": "走进一家保健品代工厂：从车间走廊到仓库出货 #保健品代工 #OEM工厂 #源头工厂 #工厂实拍",
+      "source_url": "https://www.douyin.com/video/7709322862225607971",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\2b2b8a8a042aad7d42d529d8ad46b62cd1247e9b9a7d7aa6147d45c2ee239186\\reference.mp4",
+      "video_sha256": "2b2b8a8a042aad7d42d529d8ad46b62cd1247e9b9a7d7aa6147d45c2ee239186",
+      "status": "待核转写",
+      "source_text_sha256": "ae0101b2f2fc1e269797f9815a17d276f8ba77b6cf75bef00f107e382d33df03",
+      "has_audio": true,
+      "transcript_source": "Whisper",
+      "screen_evidence": {},
+      "verified_screen_facts": {
+        "method": "独立画面核对参考方字幕片段，非完整口播",
+        "facts": [
+          {
+            "text": "走进一家保健品代工厂",
+            "seconds": 0
+          },
+          {
+            "text": "从原料到出货，都在这里",
+            "seconds": 17
+          }
+        ],
+        "scope": "仅属对应参考方"
+      },
+      "variant_count": 1,
+      "variant_ids": [
+        "b87884cefa01422e952b5f1fa81d1c5a"
+      ],
+      "variant_review_levels": [
+        "warn"
+      ],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "5ddd53dfca5b4e5b751ed33c5a4f1948b0a1283f528f6de317f35b17f23a5b96",
+      "rev": 3,
+      "title": "做好的保健品，最后都到这儿 走出洁净车间，进成品仓库。一箱箱码在托盘上，等着发货。 \n希尔福｜中美两地自有保健品工厂，OEM/ODM 贴牌代工。品牌方合作看主页。\n#保健品 #oem贴牌代加工 #保健品代工 #源头工厂 #工厂实拍视频 #仓库 #希尔福",
+      "source_url": "https://www.douyin.com/video/7711768392377634058",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\5ddd53dfca5b4e5b751ed33c5a4f1948b0a1283f528f6de317f35b17f23a5b96\\reference.mp4",
+      "video_sha256": "5ddd53dfca5b4e5b751ed33c5a4f1948b0a1283f528f6de317f35b17f23a5b96",
+      "status": "画面固定文字",
+      "source_text_sha256": "de33c5ae22fdce25ca322dc60d12363bd0c91cfb4b41f5b1df410f30d2125d2f",
+      "has_audio": true,
+      "transcript_source": "Whisper",
+      "screen_evidence": {
+        "method": "独立画面核对参考方固定标题，非口播",
+        "seconds": [
+          0.8,
+          3.5,
+          5.9
+        ],
+        "observation": "仓库纸箱；参考方字幕不等于我方交付能力"
+      },
+      "verified_screen_facts": {},
+      "variant_count": 1,
+      "variant_ids": [
+        "f082d98ef92d4ddd94d7354677d0d2ae"
+      ],
+      "variant_review_levels": [
+        "warn"
+      ],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "56d7bb65b0af9ee4a63648944851ae427ab02580efbd4e2033e41fb5102bd1ca",
+      "rev": 6,
+      "title": "全产业链保健品源头工厂\n带您揭秘百万级物流云仓的魅力，订单再多，也能当天发完，爆单不爆仓👍\n#源头实力厂家 #仓库实拍 #云仓一件代发 #佐宁物流",
+      "source_url": "https://www.douyin.com/video/7527481310769646905",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\56d7bb65b0af9ee4a63648944851ae427ab02580efbd4e2033e41fb5102bd1ca\\reference.mp4",
+      "video_sha256": "56d7bb65b0af9ee4a63648944851ae427ab02580efbd4e2033e41fb5102bd1ca",
+      "status": "纯画面",
+      "source_text_sha256": null,
+      "has_audio": true,
+      "transcript_source": "疑似识别幻觉：背景音乐歌词非口播，待核实",
+      "screen_evidence": {
+        "method": "独立画面和音轨核对",
+        "seconds": [
+          2.8,
+          12,
+          20.6
+        ],
+        "observation": "背景歌曲与仓库纸箱、分拣线、输送线；抽样未见叙述字幕，歌词不是原口播"
+      },
+      "verified_screen_facts": {
+        "method": "独立画面核对，非屏幕字幕或口播",
+        "facts": [
+          {
+            "text": "仓库纸箱、分拣线和输送线",
+            "seconds": 2.8,
+            "kind": "visual"
+          }
+        ],
+        "scope": "仅为参考方画面，不代表我方仓储能力"
+      },
+      "variant_count": 1,
+      "variant_ids": [
+        "444aaf4898b04c8da54a4c724ea0dfe0"
+      ],
+      "variant_review_levels": [
+        "warn"
+      ],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "283606f9e7d33f85513147a4eca82eb13a243dfd9257216853ee8388d59177fa",
+      "rev": 2,
+      "title": "香港保健品质检检测实验室案例#香港实验室 #质检实验室 #保健品 #实验室 #实验室建设一站式服务",
+      "source_url": "https://www.douyin.com/video/7637113780124246521",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\283606f9e7d33f85513147a4eca82eb13a243dfd9257216853ee8388d59177fa\\reference.mp4",
+      "video_sha256": "283606f9e7d33f85513147a4eca82eb13a243dfd9257216853ee8388d59177fa",
+      "status": "待核转写",
+      "source_text_sha256": "1b22753ab9606e13aa2ae6561d5bffe6b23bdd25ff16e183474c40de16c738a2",
+      "has_audio": true,
+      "transcript_source": "Whisper",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 1,
+      "variant_ids": [
+        "9c7d20a0eddf4ff6b02c87792f503e90"
+      ],
+      "variant_review_levels": [
+        "warn"
+      ],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "551879de8fde167bf2a3647e66b3e4164e3b5ddf35dbcfc84b1023f7a4be97a6",
+      "rev": 2,
+      "title": "【💊研发员的内心独白】\n🔬实验室里的每一次较真\n让苦涩变甜蜜～\n每一款产品 都是对健康的❤️承诺！\n#加蓓健康 #保健品 #代工厂  #研发 #实验室",
+      "source_url": "https://www.douyin.com/video/7516850874976537907",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\551879de8fde167bf2a3647e66b3e4164e3b5ddf35dbcfc84b1023f7a4be97a6\\reference.mp4",
+      "video_sha256": "551879de8fde167bf2a3647e66b3e4164e3b5ddf35dbcfc84b1023f7a4be97a6",
+      "status": "待核转写",
+      "source_text_sha256": "42d536dd1d6f09b2e8b86094aa45e4e2f4e44771d13f7749f28d50a008536189",
+      "has_audio": true,
+      "transcript_source": "Whisper",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 1,
+      "variant_ids": [
+        "fb53afe841654327b49302f48a14eb44"
+      ],
+      "variant_review_levels": [
+        "warn"
+      ],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "3967cf14a6da1fd19877d7b2de8dec574d102d510721f91c8a72718ae1a9ac36",
+      "rev": 2,
+      "title": "一起来参观胶原蛋白实验室#胶原蛋白#胶原蛋白肽 #源头实力厂家 #胶原满满 #只做高品质  #抖音好物年货节",
+      "source_url": "https://www.douyin.com/video/7182753470829579578",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\3967cf14a6da1fd19877d7b2de8dec574d102d510721f91c8a72718ae1a9ac36\\reference.mp4",
+      "video_sha256": "3967cf14a6da1fd19877d7b2de8dec574d102d510721f91c8a72718ae1a9ac36",
+      "status": "待核转写",
+      "source_text_sha256": "475ebdb4e5ab56faa77ae078e9a90cc7fc8bce91f74099a9125db07db9548c1f",
+      "has_audio": true,
+      "transcript_source": "Whisper",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 1,
+      "variant_ids": [
+        "b9067e61bedf4af0a380a85146b13c75"
+      ],
+      "variant_review_levels": [
+        "warn"
+      ],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "7f71e9ad1efd3a30d74af192c460bd6f43eb9adc72aaae6b6e4ed6c64e2fe748",
+      "rev": 2,
+      "title": "跨境系列-肌酸运动固体饮料，可一站式承接海外代工，适配欧美营养赛道需求#海外膳食补充剂 #大健康食品 #OEM #ODM",
+      "source_url": "https://www.douyin.com/video/7675573097407286554",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\7f71e9ad1efd3a30d74af192c460bd6f43eb9adc72aaae6b6e4ed6c64e2fe748\\reference.mp4",
+      "video_sha256": "7f71e9ad1efd3a30d74af192c460bd6f43eb9adc72aaae6b6e4ed6c64e2fe748",
+      "status": "待核转写",
+      "source_text_sha256": "0d6d64d8f7338cd36753b1dc77ce9605037b2b32d7036d5341fef9179a233bc1",
+      "has_audio": true,
+      "transcript_source": "Whisper",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 1,
+      "variant_ids": [
+        "914236bd42a54204bece5e0fbfdd815c"
+      ],
+      "variant_review_levels": [
+        "warn"
+      ],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "7f8813a173755f105fbcbefdaa4bf86034b02ac34652bd5982ee6bf03b692683",
+      "rev": 2,
+      "title": "做大健康食品一定要知道这家代工厂🏭 #保健品代工 #保健品oem代加工 #大健康食品代加工 #跨境保健品供应链 #保健品代工厂家",
+      "source_url": "https://www.douyin.com/video/7482587196331937081",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\7f8813a173755f105fbcbefdaa4bf86034b02ac34652bd5982ee6bf03b692683\\reference.mp4",
+      "video_sha256": "7f8813a173755f105fbcbefdaa4bf86034b02ac34652bd5982ee6bf03b692683",
+      "status": "待核转写",
+      "source_text_sha256": "335f44dd4032ca11edaa3b982dcfb9b2abf90f0dc6c2ef44925ec9b3ceabcd9f",
+      "has_audio": true,
+      "transcript_source": "Whisper",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 1,
+      "variant_ids": [
+        "03a22037e3c64220b2908f64a954de6f"
+      ],
+      "variant_review_levels": [
+        "warn"
+      ],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "81faf896602629887d3f200252d98f8ae2112478b22a9081d7eafddf0c1325fb",
+      "rev": 2,
+      "title": "大健康时代，想找大健康食品代工厂的老板看过来！中山美太支持 OEM 贴牌、ODM 定制，可小批量打样试产，大单排产稳定，欢迎洽谈新品合作。#保健食品OEM贴牌 #保健食品ODM定制 #保健食品代加工  #功能性食品代工  #特膳食品代工厂  #广东保健食品代工 #固体饮料代工 #口服液代加工 #大健康食品贴牌 #中山美太保健食品",
+      "source_url": "https://www.douyin.com/video/7703887083651222835",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\81faf896602629887d3f200252d98f8ae2112478b22a9081d7eafddf0c1325fb\\reference.mp4",
+      "video_sha256": "81faf896602629887d3f200252d98f8ae2112478b22a9081d7eafddf0c1325fb",
+      "status": "待核转写",
+      "source_text_sha256": "9e0e626d23c9c38679b20f56ee5bac2161c758159fbf5cfbedd01b7bf46381bd",
+      "has_audio": true,
+      "transcript_source": "Whisper",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 1,
+      "variant_ids": [
+        "bd7e950017cf4edc8bf33ab8970e36d3"
+      ],
+      "variant_review_levels": [
+        "warn"
+      ],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "9cdd0e10dcfe6aa9896ed9b8e90202008cbde4dd59511902ef2e13a49e961ba5",
+      "rev": 2,
+      "title": "DHA藻油软胶囊代加工 源头工厂 一站式服务 #oem贴牌代加工 #源头工厂 #保健食品 #代工厂 #软胶囊代加工",
+      "source_url": "https://www.douyin.com/video/7460784066137181475",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\9cdd0e10dcfe6aa9896ed9b8e90202008cbde4dd59511902ef2e13a49e961ba5\\reference.mp4",
+      "video_sha256": "9cdd0e10dcfe6aa9896ed9b8e90202008cbde4dd59511902ef2e13a49e961ba5",
+      "status": "待核转写",
+      "source_text_sha256": "cf04b463c458778f1688216cc137d00496ad58db2533c10369f2b085417a06cb",
+      "has_audio": true,
+      "transcript_source": "Whisper",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 1,
+      "variant_ids": [
+        "ed3974f9354b4541bc8d2c3dc45f639f"
+      ],
+      "variant_review_levels": [
+        "warn"
+      ],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "0f48e3f7c3b8678cf1831bb8c7567a4d38d2cf922e88e7eeac2532471532165b",
+      "rev": 2,
+      "title": "认准科瑞德，解决你的代工难题。 #大健康 #代加工 #ODM #OEM #保健品",
+      "source_url": "https://www.douyin.com/video/7677880139690020111",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\0f48e3f7c3b8678cf1831bb8c7567a4d38d2cf922e88e7eeac2532471532165b\\reference.mp4",
+      "video_sha256": "0f48e3f7c3b8678cf1831bb8c7567a4d38d2cf922e88e7eeac2532471532165b",
+      "status": "待核转写",
+      "source_text_sha256": "e4ef0fa4288765ebfbc7a400a84a6b864febf3427b6f04d1805f14870aa9d6e4",
+      "has_audio": true,
+      "transcript_source": "Whisper",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 1,
+      "variant_ids": [
+        "c7c00c1b62624aefa4469400699a9da4"
+      ],
+      "variant_review_levels": [
+        "warn"
+      ],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "cf4fadc139f60c813f2d078f794bf3a5cbedad606a5cb2b889c170dc3249e86c",
+      "rev": 3,
+      "title": "牛至油软胶囊膳食营养补充剂源头厂家海外保健品贴牌定制加工跨境出口专供#软胶囊代加工 #牛至油胶囊 #跨境保健品供应链 #海外工厂贴牌 #软胶囊出口",
+      "source_url": "https://www.douyin.com/video/7623216993583862710",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\cf4fadc139f60c813f2d078f794bf3a5cbedad606a5cb2b889c170dc3249e86c\\reference.mp4",
+      "video_sha256": "cf4fadc139f60c813f2d078f794bf3a5cbedad606a5cb2b889c170dc3249e86c",
+      "status": "画面固定文字",
+      "source_text_sha256": "9b1f8537a773760dddb437182e255bf84c07b5abe4ca888619611978409b636e",
+      "has_audio": true,
+      "transcript_source": "",
+      "screen_evidence": {
+        "method": "独立画面核对参考方固定标题，非口播",
+        "seconds": [
+          1.3,
+          7.5,
+          12.4
+        ],
+        "observation": "手持金色软胶囊及包装；标题属于参考方"
+      },
+      "verified_screen_facts": {},
+      "variant_count": 1,
+      "variant_ids": [
+        "dabe756006df447d8bc359a76d731d6f"
+      ],
+      "variant_review_levels": [
+        "warn"
+      ],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "72bdc8d2afc14930e578e832017e3dccde7c59075e10b55b5852010d46356ca9",
+      "rev": 3,
+      "title": "#源头实力厂家 #专业生产厂家 #保健食品 #跨境",
+      "source_url": "https://www.douyin.com/video/7569525590551679483",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\72bdc8d2afc14930e578e832017e3dccde7c59075e10b55b5852010d46356ca9\\reference.mp4",
+      "video_sha256": "72bdc8d2afc14930e578e832017e3dccde7c59075e10b55b5852010d46356ca9",
+      "status": "疑似幻觉",
+      "source_text_sha256": "616629047d9b672fce0ad3fcc74a30aaa35433636ea89af984d8cd4d7b3c3c34",
+      "has_audio": true,
+      "transcript_source": "Whisper",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 1,
+      "variant_ids": [
+        "7994d1945f574851aa01272ee5d7c85b"
+      ],
+      "variant_review_levels": [
+        "warn"
+      ],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "8b4cb6c740ea400381e375ab17d9b20ef1a6b5fd12b4e578ea8248de7b3b69bf",
+      "rev": 2,
+      "title": "惠泽制药宣传片 #大健康产品代工 #日本保健品代工 #跨境保健品",
+      "source_url": "https://www.douyin.com/video/7709179182382697769",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\8b4cb6c740ea400381e375ab17d9b20ef1a6b5fd12b4e578ea8248de7b3b69bf\\reference.mp4",
+      "video_sha256": "8b4cb6c740ea400381e375ab17d9b20ef1a6b5fd12b4e578ea8248de7b3b69bf",
+      "status": "待核转写",
+      "source_text_sha256": "9afb067ac1764443df847a7ffb74ebbd61f933f949b254ba2cc42a8a39cb8ea9",
+      "has_audio": true,
+      "transcript_source": "Whisper",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 1,
+      "variant_ids": [
+        "ec6c79256006402982506ae3c0b77f67"
+      ],
+      "variant_review_levels": [
+        "warn"
+      ],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "fa9e9a262e7688d9da7bd958854cb649005c7f576c5abcd7f41f9bf7df57f8e5",
+      "rev": 4,
+      "title": "百合生物技术股份有限公司 软胶囊生产工厂#软胶囊#高新技术企业 #工厂实拍视频",
+      "source_url": "https://www.douyin.com/video/7331693174445935887",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\fa9e9a262e7688d9da7bd958854cb649005c7f576c5abcd7f41f9bf7df57f8e5\\reference.mp4",
+      "video_sha256": "fa9e9a262e7688d9da7bd958854cb649005c7f576c5abcd7f41f9bf7df57f8e5",
+      "status": "待核转写",
+      "source_text_sha256": "b83e083151bdbb5b2ececf21f6afa6b3cdb1a07f746d90da66ff26564de7fc71",
+      "has_audio": true,
+      "transcript_source": "Whisper",
+      "screen_evidence": {},
+      "verified_screen_facts": {
+        "method": "独立画面核对参考方字幕片段，非完整口播",
+        "facts": [
+          {
+            "text": "软胶囊生产线",
+            "seconds": 4.5
+          }
+        ],
+        "scope": "仅属对应参考方，未核实产能"
+      },
+      "variant_count": 1,
+      "variant_ids": [
+        "d3fd1210ff814e5e9c3dd8646a5a493d"
+      ],
+      "variant_review_levels": [
+        "warn"
+      ],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "06368c9d88880347450cf328d2c0d69d6860ff6eeab1e91fef374de5a66720dd",
+      "rev": 2,
+      "title": "揭秘软胶囊生产车间，选择对的更省心 #保健食品代加工 #保健食品贴牌代加工 #软胶囊代加工 #凝胶糖果代加工 #凝胶糖果oem",
+      "source_url": "https://www.douyin.com/video/7526834988160322873",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\06368c9d88880347450cf328d2c0d69d6860ff6eeab1e91fef374de5a66720dd\\reference.mp4",
+      "video_sha256": "06368c9d88880347450cf328d2c0d69d6860ff6eeab1e91fef374de5a66720dd",
+      "status": "待核转写",
+      "source_text_sha256": "62054c4a9b46b55bba11de01c91337fb05f20d035f8decbfae565408cf19d982",
+      "has_audio": true,
+      "transcript_source": "Whisper",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 1,
+      "variant_ids": [
+        "b03aefa1b51549e7889badca2978c96a"
+      ],
+      "variant_review_levels": [
+        "warn"
+      ],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "e2bfdb7373a2a3db528c8f603227a0c9bbc58d48331118aec1773963c63db94b",
+      "rev": 3,
+      "title": "软胶囊代加工生产中#工厂实拍视频 山东美之健大健康食品贴牌代加工源头工厂，，2000➕成熟爆品配方，一站式OEM/ODM贴牌代加工，品牌现货批发（现有50多种现货批发代发）、包装设计、品牌策划、一件代发、出口代工，贴牌，备案，软胶囊，硬胶囊，特殊膳食，凝胶糖果，压片糖果，固体饮料，植物饮料、蓝帽落户、蓝帽备案#oem贴牌代加工 #源头工厂 #保健食品#软胶囊",
+      "source_url": "https://www.douyin.com/video/7444419568115731738",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\e2bfdb7373a2a3db528c8f603227a0c9bbc58d48331118aec1773963c63db94b\\reference.mp4",
+      "video_sha256": "e2bfdb7373a2a3db528c8f603227a0c9bbc58d48331118aec1773963c63db94b",
+      "status": "疑似幻觉",
+      "source_text_sha256": "fa0cddc558c28142cad1772d725b9ec4605941c47e3692667b3477838470d436",
+      "has_audio": true,
+      "transcript_source": "Whisper",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 1,
+      "variant_ids": [
+        "c00a6ee9b04f425982395995a370b9a8"
+      ],
+      "variant_review_levels": [
+        "warn"
+      ],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "1da5957e606a9d3b3a32754cbb8fe0e9eb485b4ce494d8f1e09c67690696b7df",
+      "rev": 4,
+      "title": "想挣钱就干保健品 #跨境保健品 #新西兰保健品#源头工厂#海外保健品#保健品",
+      "source_url": "https://www.douyin.com/video/7653740980592482425",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\1da5957e606a9d3b3a32754cbb8fe0e9eb485b4ce494d8f1e09c67690696b7df\\reference.mp4",
+      "video_sha256": "1da5957e606a9d3b3a32754cbb8fe0e9eb485b4ce494d8f1e09c67690696b7df",
+      "status": "待核转写",
+      "source_text_sha256": "0530c2cd9a22cef2e4a4d7b43a838ecc0229688f9ab90dfc482c2cd6ec9bca6b",
+      "has_audio": true,
+      "transcript_source": "Whisper",
+      "screen_evidence": {},
+      "verified_screen_facts": {
+        "method": "独立画面核对参考方字幕片段，非完整口播",
+        "facts": [
+          {
+            "text": "销售对店铺有一定的要求",
+            "seconds": 17.9
+          }
+        ],
+        "scope": "仅属参考方，具体要求或政策须另核实"
+      },
+      "variant_count": 1,
+      "variant_ids": [
+        "6b8456ec7a8141f3b5ca9dc1dddbfc43"
+      ],
+      "variant_review_levels": [
+        "warn"
+      ],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "77ff57a317b819a701b3ebcf006b0a10561280d796d3c478352e13fc4c75e31d",
+      "rev": 2,
+      "title": "注意！近期平台新规来了！跨境保健品政策突变！品牌方所需合规指南💡#跨境电商 #进口保健品 #电商#跨境供应链",
+      "source_url": "https://www.douyin.com/video/7628913236112424869",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\77ff57a317b819a701b3ebcf006b0a10561280d796d3c478352e13fc4c75e31d\\reference.mp4",
+      "video_sha256": "77ff57a317b819a701b3ebcf006b0a10561280d796d3c478352e13fc4c75e31d",
+      "status": "待核转写",
+      "source_text_sha256": "3222329dcd7c2c0de91fd15de6679e1a6452dcb541e462b05c9874f878d1411c",
+      "has_audio": true,
+      "transcript_source": "Whisper",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 1,
+      "variant_ids": [
+        "1745afe89bf4486b8f92f713c8bd091f"
+      ],
+      "variant_review_levels": [
+        "warn"
+      ],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "0c0e19315c01710646caa75780c97b6bce1e4f70d8edcda54a826febd28c309d",
+      "rev": 6,
+      "title": "跨境保健品oem全链路流程？#跨境 #跨境电商 #进口 #海外工厂 #海关",
+      "source_url": "https://www.douyin.com/video/7603247924583997883",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\0c0e19315c01710646caa75780c97b6bce1e4f70d8edcda54a826febd28c309d\\reference.mp4",
+      "video_sha256": "0c0e19315c01710646caa75780c97b6bce1e4f70d8edcda54a826febd28c309d",
+      "status": "待核转写",
+      "source_text_sha256": "c2c4ce62dcd6f3790b9091a6ccf3526146a45200feb8ad66d2697053b0703a29",
+      "has_audio": true,
+      "transcript_source": "Whisper",
+      "screen_evidence": {},
+      "verified_screen_facts": {
+        "method": "独立画面核对参考方字幕片段，非完整口播",
+        "facts": [
+          {
+            "text": "产品生产链路",
+            "seconds": 28
+          },
+          {
+            "text": "卖什么平台",
+            "seconds": 32
+          },
+          {
+            "text": "然后再确定配方",
+            "seconds": 36
+          },
+          {
+            "text": "量产加质检放行",
+            "seconds": 57
+          },
+          {
+            "text": "物流交付链路",
+            "seconds": 85
+          },
+          {
+            "text": "空运海运保税仓",
+            "seconds": 89
+          }
+        ],
+        "scope": "仅属对应参考方"
+      },
+      "variant_count": 2,
+      "variant_ids": [
+        "20bfb3dda0c4408b94c1a6917eac4706",
+        "1bc93423f6ff4b0bb6b886023f205e8b"
+      ],
+      "variant_review_levels": [
+        "block",
+        "warn"
+      ],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "63af130ae5bfb9ef7e82a4e7f1314c137870770c1211aab784b824809854a930",
+      "rev": 7,
+      "title": "大健康源头工厂#跨境电商 #源头工厂 #加蓓康 #加蓓康保健食品工厂",
+      "source_url": "https://www.douyin.com/video/7488964256063425832",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\63af130ae5bfb9ef7e82a4e7f1314c137870770c1211aab784b824809854a930\\reference.mp4",
+      "video_sha256": "63af130ae5bfb9ef7e82a4e7f1314c137870770c1211aab784b824809854a930",
+      "status": "待核转写",
+      "source_text_sha256": "553ecec48fd5ea1504941b0c67fe4251440feb32d8bb37769386527e7949d04e",
+      "has_audio": true,
+      "transcript_source": "Whisper",
+      "screen_evidence": {},
+      "verified_screen_facts": {
+        "method": "独立画面核对参考方字幕片段，非完整口播",
+        "facts": [
+          {
+            "text": "不管你是大单小单",
+            "seconds": 10
+          },
+          {
+            "text": "资质详情图主图我们都有",
+            "seconds": 12
+          },
+          {
+            "text": "我们在国外也有海外仓",
+            "seconds": 16
+          },
+          {
+            "text": "我们会第一时间响应和发货",
+            "seconds": 19
+          },
+          {
+            "text": "这是我们在1688的店铺",
+            "seconds": 20
+          }
+        ],
+        "scope": "仅属对应参考方"
+      },
+      "variant_count": 1,
+      "variant_ids": [
+        "cc8188c71a0142d4a3a6a1a166210402"
+      ],
+      "variant_review_levels": [
+        "warn"
+      ],
+      "curated_count": 1,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "2ee82e64ebc461438d95509f0766176c26c3efd7f57713566d111035ac3b200a",
+      "rev": 2,
+      "title": "车间视频 #车间视频 #保健食品代加工 #保健食品OEM #源头厂家 #实力厂家",
+      "source_url": "https://www.douyin.com/video/7577329825329810715",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\2ee82e64ebc461438d95509f0766176c26c3efd7f57713566d111035ac3b200a\\reference.mp4",
+      "video_sha256": "2ee82e64ebc461438d95509f0766176c26c3efd7f57713566d111035ac3b200a",
+      "status": "待核转写",
+      "source_text_sha256": "0c38c9b668da76dcbf9e223ee2577a313ecad962a0f21e4228fa42efd8694653",
+      "has_audio": true,
+      "transcript_source": "Whisper",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 1,
+      "variant_ids": [
+        "df0981ac59d64e8580d3ce7a92224b1b"
+      ],
+      "variant_review_levels": [
+        "warn"
+      ],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "453f0947be5ef8b8c48e2ba01ec8c17389f756f76250e134745483eba875b75f",
+      "rev": 7,
+      "title": "今天我们来纯元健康肇庆生产基地啦~ 这里占地8w+平方米，拥有多条自动生产线，八大剂型全矩阵生产体系落地！#纯元健康 #工厂溯源 #oem贴牌代加工 #大健康产业 #实拍工厂视频",
+      "source_url": "https://www.douyin.com/video/7566863003019119882",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\453f0947be5ef8b8c48e2ba01ec8c17389f756f76250e134745483eba875b75f\\reference.mp4",
+      "video_sha256": "453f0947be5ef8b8c48e2ba01ec8c17389f756f76250e134745483eba875b75f",
+      "status": "疑似幻觉",
+      "source_text_sha256": "2b8dec83d10dd495563557f9a52d4774c17a98e8209e5f6ba4051580f179312a",
+      "has_audio": true,
+      "transcript_source": "Whisper",
+      "screen_evidence": {},
+      "verified_screen_facts": {
+        "method": "逐帧独立画面核对参考方屏幕字幕，不是完整口播",
+        "facts": [
+          {
+            "text": "纯元健康肇庆生产基地",
+            "seconds": 4.8
+          },
+          {
+            "text": "这里占地8万平方米",
+            "seconds": 7.4
+          },
+          {
+            "text": "拥有多条自动生产线",
+            "seconds": 10.7
+          },
+          {
+            "text": "软糖 硬糖 软胶囊",
+            "seconds": 21
+          },
+          {
+            "text": "液体饮品 果冻",
+            "seconds": 23
+          }
+        ],
+        "scope": "仅属该参考方"
+      },
+      "variant_count": 2,
+      "variant_ids": [
+        "8ee76c784bb742a6890a3a41eb5beb15",
+        "52d30b7bbd624601936a40e55dadfccc"
+      ],
+      "variant_review_levels": [
+        "warn",
+        "warn"
+      ],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "90f4e6c00e8816a3ddf9ff7c956bb8c0658a9b985c9ccbea36078d029f1ab682",
+      "rev": 2,
+      "title": "蓝帽保健品超级工厂🔥🔥🔥 蓝帽保健品超级工厂!!!\n专业蓝帽保健品超级工厂!拥有十几年生产经验，10万级GMP净化车间。拥有近百个蓝帽批文，质量保证。欢迎各位到厂参观 #保健品 #专业生产厂家 #大健康 #源头工厂 #厂家直发品质保证",
+      "source_url": "https://www.douyin.com/video/7418151816195558694",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\90f4e6c00e8816a3ddf9ff7c956bb8c0658a9b985c9ccbea36078d029f1ab682\\reference.mp4",
+      "video_sha256": "90f4e6c00e8816a3ddf9ff7c956bb8c0658a9b985c9ccbea36078d029f1ab682",
+      "status": "待核转写",
+      "source_text_sha256": "b850d12f477b2b0d7178d090d21505284629ccef9cd4d2a653ca0d7d02e144f3",
+      "has_audio": true,
+      "transcript_source": "Whisper",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 1,
+      "variant_ids": [
+        "1df5571ea0d6448a96d7a6ae7d6fac8c"
+      ],
+      "variant_review_levels": [
+        "warn"
+      ],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "0ae4a65aa8fe4e5b84109ead916ae669e26dfad6966cf9d337e1736ce4299cb4",
+      "rev": 3,
+      "title": "三分钟了解十万级保健品生产无尘车间#无尘车间 #保健品生产 #十万级净化车间",
+      "source_url": "https://www.douyin.com/video/7346048674952236328",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\0ae4a65aa8fe4e5b84109ead916ae669e26dfad6966cf9d337e1736ce4299cb4\\reference.mp4",
+      "video_sha256": "0ae4a65aa8fe4e5b84109ead916ae669e26dfad6966cf9d337e1736ce4299cb4",
+      "status": "疑似幻觉",
+      "source_text_sha256": "2c1f67021f6f88e6ae8d7b55c652b28e4205cff6bb8c69d5928ba6755c1cbe29",
+      "has_audio": true,
+      "transcript_source": "Whisper",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 1,
+      "variant_ids": [
+        "844376123d3d4d65b6df7408880c1cb4"
+      ],
+      "variant_review_levels": [
+        "warn"
+      ],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "cf05c28b7edbb5f978bb9cbf83e31d77d8279a1310a1b32c1dd88d18781ee7e4",
+      "rev": 3,
+      "title": "大健康产业看清远#大健康食品源头工厂#药食同源代工#口服液代工#固体饮料代工#全剂型代工",
+      "source_url": "https://www.douyin.com/video/7640024901575376997",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\cf05c28b7edbb5f978bb9cbf83e31d77d8279a1310a1b32c1dd88d18781ee7e4\\reference.mp4",
+      "video_sha256": "cf05c28b7edbb5f978bb9cbf83e31d77d8279a1310a1b32c1dd88d18781ee7e4",
+      "status": "待核转写",
+      "source_text_sha256": "5be076bd7723db9c313fa53ce05fb457c4a2e65d91d803d7d0f15a968c269b1e",
+      "has_audio": true,
+      "transcript_source": "Whisper",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 1,
+      "variant_ids": [
+        "48076e392f254917ac5cbfb216972f6f"
+      ],
+      "variant_review_levels": [
+        "warn"
+      ],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "9a53cdb4593bf8a4e15fb98793d9bba6cdd8a2477231421e20fb4e46f56e1c3a",
+      "rev": 5,
+      "title": "保健食品车间探秘之“进个车间不容易”富硒玉米粉混粉、灌装、贴标#源头实力厂家 #工厂实拍视频 #记录真实生活 #制造业 ",
+      "source_url": "https://www.douyin.com/video/7101164383224499497",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\9a53cdb4593bf8a4e15fb98793d9bba6cdd8a2477231421e20fb4e46f56e1c3a\\reference.mp4",
+      "video_sha256": "9a53cdb4593bf8a4e15fb98793d9bba6cdd8a2477231421e20fb4e46f56e1c3a",
+      "status": "疑似幻觉",
+      "source_text_sha256": "d46d1a1a9be1d89860a4641549dfd91b46591bd0de14664325ab446690def799",
+      "has_audio": true,
+      "transcript_source": "Whisper",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 1,
+      "variant_ids": [
+        "6ebf3a1d00504509b8c7d8fc88cf6ae4"
+      ],
+      "variant_review_levels": [
+        "warn"
+      ],
+      "curated_count": 1,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "8007bf637f4e263a588990b442e7c8b2e9398105c04d24f9fb990dcfdb42c287",
+      "rev": 3,
+      "title": "18年大健康食品保健品源头工厂配方研发定制代加工 专业大健康功能性食品保健品源头工厂，承接配方研发定制oem贴牌一条龙服务。涵盖片剂，粉剂，胶囊，口服液，滋补花胶等全剂型生产线。欢迎咨询洽谈。#大健康源头工厂 #oem代加工 #大健康工厂哪家好",
+      "source_url": "https://www.douyin.com/video/7517564219596803368",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\8007bf637f4e263a588990b442e7c8b2e9398105c04d24f9fb990dcfdb42c287\\reference.mp4",
+      "video_sha256": "8007bf637f4e263a588990b442e7c8b2e9398105c04d24f9fb990dcfdb42c287",
+      "status": "待核转写",
+      "source_text_sha256": "3ac461d7d14b5c026466fba9b4b6034af2536e5d67c1681a4cdafee8e14a2082",
+      "has_audio": true,
+      "transcript_source": "Whisper",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 1,
+      "variant_ids": [
+        "b480a44f5a6c4ad1b15bdcd9b58e33f7"
+      ],
+      "variant_review_levels": [
+        "warn"
+      ],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "1a293fb0bd5908641f6f6011a104adbedb4b25d16bc2d3919f5dff9d27701457",
+      "rev": 3,
+      "title": "2025美国保健品市场复盘：3大热门赛道#美国保健品#跨境保健品#美国保健品代工#跨境保健品代工#保健品出海",
+      "source_url": "https://v.douyin.com/EfJZUUl9ZJQ/",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\1a293fb0bd5908641f6f6011a104adbedb4b25d16bc2d3919f5dff9d27701457\\reference.mp4",
+      "video_sha256": "1a293fb0bd5908641f6f6011a104adbedb4b25d16bc2d3919f5dff9d27701457",
+      "status": "待核转写",
+      "source_text_sha256": "e9639a7a7c0f33f5f7e5a34fa860af0713b25d266cf39bbb0a104ba0a6f70fb8",
+      "has_audio": true,
+      "transcript_source": "Whisper",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 1,
+      "variant_ids": [
+        "51a6aae6eeeb45f9b5306e92569a3060"
+      ],
+      "variant_review_levels": [
+        "block"
+      ],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "261e718bd6bc8c407b299fa59bb116237b8e808f81c737bc01c03b95112703c3",
+      "rev": 3,
+      "title": "敢把生产线展示给你看的，才是真·大健康！ #生产车间现场 #自动化生产线#西安佑生制药 #揭秘 #大健康",
+      "source_url": "https://v.douyin.com/UF2Rbj2UI3o/",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\261e718bd6bc8c407b299fa59bb116237b8e808f81c737bc01c03b95112703c3\\reference.mp4",
+      "video_sha256": "261e718bd6bc8c407b299fa59bb116237b8e808f81c737bc01c03b95112703c3",
+      "status": "疑似幻觉",
+      "source_text_sha256": "5c6436f646184e7bd66ce19aab04d785d776bf9b726ef339bc62e082923bd067",
+      "has_audio": true,
+      "transcript_source": "Whisper",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 1,
+      "variant_ids": [
+        "840b73854dbd42399a8eb4d761d55a53"
+      ],
+      "variant_review_levels": [
+        "warn"
+      ],
+      "curated_count": 0,
+      "scope_status": "包装类",
+      "scope_reason": "逐镜核查全片瓶装、旋盖及广告卡",
+      "active_benchmark": false,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "4ad563845338e9b089006f7c177a495ec71e2a3d7b5c185e9f01a16623c086e9",
+      "rev": 9,
+      "title": "想找靠谱药食同源源头工厂的伙伴们看过来！ #源头工厂 #药食同源 #工厂实拍视频",
+      "source_url": "https://v.douyin.com/becftUCqA40/",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\4ad563845338e9b089006f7c177a495ec71e2a3d7b5c185e9f01a16623c086e9\\reference.mp4",
+      "video_sha256": "4ad563845338e9b089006f7c177a495ec71e2a3d7b5c185e9f01a16623c086e9",
+      "status": "待核转写",
+      "source_text_sha256": "ce210ded2ae54a0cfa0729103cdd035dc790d69e065b4b563d200258506091c4",
+      "has_audio": true,
+      "transcript_source": "Whisper",
+      "screen_evidence": {},
+      "verified_screen_facts": {
+        "method": "独立画面核对参考方字幕片段，非完整口播",
+        "facts": [
+          {
+            "text": "什么是药食同源",
+            "seconds": 0
+          },
+          {
+            "text": "这是初级农产品",
+            "seconds": 1.5
+          },
+          {
+            "text": "这是代用茶",
+            "seconds": 2.5
+          },
+          {
+            "text": "这是固体饮料这是植物饮料",
+            "seconds": 5.5
+          },
+          {
+            "text": "我们是药食同源代加工厂",
+            "seconds": 7.5
+          }
+        ],
+        "scope": "仅属对应参考方"
+      },
+      "variant_count": 2,
+      "variant_ids": [
+        "cc09eb34fe2f4cfa8f557ceb4945e252",
+        "9a047c07959e4f09b132e92288815fe1"
+      ],
+      "variant_review_levels": [
+        "warn",
+        "warn"
+      ],
+      "curated_count": 1,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "2dd0dc837e4b9f2fc6b145d5392fb0605f5a98b70a83778293a16ca509050da3",
+      "rev": 8,
+      "title": "广州专做代加工的功能性食品源头工厂！ #源头工厂 #供应链 #代加工 #oem贴牌代加工 #工厂实拍视频",
+      "source_url": "https://v.douyin.com/t9fGYI3LhxU/",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\2dd0dc837e4b9f2fc6b145d5392fb0605f5a98b70a83778293a16ca509050da3\\reference.mp4",
+      "video_sha256": "2dd0dc837e4b9f2fc6b145d5392fb0605f5a98b70a83778293a16ca509050da3",
+      "status": "待核转写",
+      "source_text_sha256": "70e837eae91f407c56912558a385bd844925e3d2d1dae4e886bf550285b17bf2",
+      "has_audio": true,
+      "transcript_source": "Whisper",
+      "screen_evidence": {},
+      "verified_screen_facts": {
+        "method": "逐帧独立画面核对参考方屏幕字幕，不是完整口播",
+        "facts": [
+          {
+            "text": "保健品 滋补品 片剂",
+            "seconds": 3
+          },
+          {
+            "text": "粉剂 口服液 胶囊",
+            "seconds": 3
+          },
+          {
+            "text": "压片糖果、胶囊",
+            "seconds": 16.5
+          }
+        ],
+        "scope": "仅属该参考方"
+      },
+      "variant_count": 2,
+      "variant_ids": [
+        "2c49cda793854d4b8f3bd43b8d33cdb7",
+        "03b10bf4f61f4562818213c263e17c3d"
+      ],
+      "variant_review_levels": [
+        "warn",
+        "warn"
+      ],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "a0d20a59c7c8e1d2db664800e974ffc5d9263040c8b25e03adbe6290c7487762",
+      "rev": 4,
+      "title": "OEM贴牌代加工工厂即食燕窝花胶粥海参粥自热汤小罐茶代用茶#选专业服务 #花胶粥",
+      "source_url": "https://v.douyin.com/gVjn5MEgd4c/",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\a0d20a59c7c8e1d2db664800e974ffc5d9263040c8b25e03adbe6290c7487762\\reference.mp4",
+      "video_sha256": "a0d20a59c7c8e1d2db664800e974ffc5d9263040c8b25e03adbe6290c7487762",
+      "status": "待核转写",
+      "source_text_sha256": "5f41c3b3509843b6a56af004d87d6e695487be0c5326cf937e4ffd7bba4ce2ba",
+      "has_audio": true,
+      "transcript_source": "Whisper",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 2,
+      "variant_ids": [
+        "4ad1536a08394d95b8a9d409b32ce474",
+        "b5d87260f36b40f9a1476dfff6de8d01"
+      ],
+      "variant_review_levels": [
+        "warn",
+        "warn"
+      ],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "f2b0feb2ddf4d20b6772fe0ec6ff17c036f443de64cd22b63ae4b8494e894cdb",
+      "rev": 18,
+      "title": "1万元就可以做自己的品牌代加工，OEM贴牌代加工就找金源药业，专注保健食品、特膳、蓝帽等产品的研发生产，我们提供设计、生产、包装一站式服务，支持来样定制，多种合作方式，强大的研发团队和多种仓储体系，多种产品类型，成熟配方，快至7天出货#oem贴牌代加工 #源头工厂 #保健食品 #保健品#大健康",
+      "source_url": "https://v.douyin.com/Rl7oF7LxX4g/",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\f2b0feb2ddf4d20b6772fe0ec6ff17c036f443de64cd22b63ae4b8494e894cdb\\reference.mp4",
+      "video_sha256": "f2b0feb2ddf4d20b6772fe0ec6ff17c036f443de64cd22b63ae4b8494e894cdb",
+      "status": "待核转写",
+      "source_text_sha256": "493b5b17bf78131058e0cfaebdf4c4f0a05386598780f209f8dc5b6e8703e728",
+      "has_audio": true,
+      "transcript_source": "Whisper",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 2,
+      "variant_ids": [
+        "b1b9c0d1464e4cf583d8093f8d82057e",
+        "e2adf623a5b94477be4e26db210956d3"
+      ],
+      "variant_review_levels": [
+        "warn",
+        "warn"
+      ],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "a09c178b52fbfe71eda6521068b0e870f84be05a1f0d13982fd46e86393b4cd9",
+      "rev": 9,
+      "title": "工厂沉浸式生产，跨境保健品OEM/ODM",
+      "source_url": "https://xhslink.cn/o/70oFpxr9xtH",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\a09c178b52fbfe71eda6521068b0e870f84be05a1f0d13982fd46e86393b4cd9\\reference.mp4",
+      "video_sha256": "a09c178b52fbfe71eda6521068b0e870f84be05a1f0d13982fd46e86393b4cd9",
+      "status": "纯画面",
+      "source_text_sha256": null,
+      "has_audio": true,
+      "transcript_source": "疑似识别幻觉，待核实",
+      "screen_evidence": {
+        "method": "人工查看0.5、8.1、14.8、20.1秒及17帧OCR",
+        "seconds": [
+          0.5,
+          8.1,
+          14.8,
+          20.1
+        ],
+        "observation": "灌装车间，抽帧未见叙述字幕；无可用原文，不依据文件名补写"
+      },
+      "verified_screen_facts": {
+        "method": "独立内容核查原片画面，非口播、非用户审批",
+        "facts": [
+          {
+            "kind": "visual",
+            "text": "红色物料在输送带上移动，容器排列在设备旁",
+            "seconds": [
+              1.5,
+              4.5,
+              7.5
+            ]
+          }
+        ]
+      },
+      "variant_count": 1,
+      "variant_ids": [
+        "6d1aa0e014534a68a9be8ee9665385d1"
+      ],
+      "variant_review_levels": [
+        "warn"
+      ],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "8b2843f25314f7089ad928e3c0c2a90a0002dba89a083affc2c64876da7c7e0b",
+      "rev": 220,
+      "title": "小成本做大健康品牌！源头代工厂，低门槛贴牌定制",
+      "source_url": "https://v.douyin.com/ws-nNBXzgjk/",
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\8b2843f25314f7089ad928e3c0c2a90a0002dba89a083affc2c64876da7c7e0b\\reference.mp4",
+      "video_sha256": "8b2843f25314f7089ad928e3c0c2a90a0002dba89a083affc2c64876da7c7e0b",
+      "status": "画面固定文字",
+      "source_text_sha256": "34026c5fbf5d0babc2e2f0f97bc4c6ab210f8646dc962ed8879574a81bac7d9a",
+      "has_audio": true,
+      "transcript_source": "疑似识别幻觉，待核实",
+      "screen_evidence": {
+        "method": "独立画面核对参考片固定画面文字；非口播转写",
+        "seconds": [
+          1.1,
+          4.8
+        ],
+        "scope": "第三方参考方自述，不归于万物荟"
+      },
+      "verified_screen_facts": {},
+      "variant_count": 1,
+      "variant_ids": [
+        "fc8c93aacec04eab8d3691f9ea223085"
+      ],
+      "variant_review_levels": [
+        "pass"
+      ],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "df5be748f5d876380ec3ebbcec8a274f1e390a5097d56fe4e9cf6edacb0a54bc",
+      "rev": 6,
+      "title": "营养品行业观察｜品牌案例",
+      "source_url": null,
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\df5be748f5d876380ec3ebbcec8a274f1e390a5097d56fe4e9cf6edacb0a54bc\\reference.mp4",
+      "video_sha256": "df5be748f5d876380ec3ebbcec8a274f1e390a5097d56fe4e9cf6edacb0a54bc",
+      "status": "已提供",
+      "source_text_sha256": "0ebd1a203b1c5e3795705b710a8c6c3ee273c66057689a136747b90c8025777e",
+      "has_audio": true,
+      "transcript_source": "",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 1,
+      "variant_ids": [
+        "fe8def88f74a4d7b94ca09d8f8b1ac38"
+      ],
+      "variant_review_levels": [
+        "warn"
+      ],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "901fbd416f76b6f5fd1c721e009ccb73735923831dc0fcbed9892551ea1f65b2",
+      "rev": 8,
+      "title": "功能性食品代工｜验厂三问",
+      "source_url": null,
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\901fbd416f76b6f5fd1c721e009ccb73735923831dc0fcbed9892551ea1f65b2\\reference.mp4",
+      "video_sha256": "901fbd416f76b6f5fd1c721e009ccb73735923831dc0fcbed9892551ea1f65b2",
+      "status": "已提供",
+      "source_text_sha256": "fc3e9f14e4e6b26d5395880c68dce1f566b21ba8219f79f8e5affdd7fa31dedc",
+      "has_audio": true,
+      "transcript_source": "已有字幕",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 1,
+      "variant_ids": [
+        "36aa4a1af8284d9b8e72173fb0a66154"
+      ],
+      "variant_review_levels": [
+        "warn"
+      ],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "c35c820cf677839d9bd8b26fa50797ad1ec3c18e026df73072f8ecd2f17f186d",
+      "rev": 6,
+      "title": "小规模合作｜首单门槛与询盘",
+      "source_url": null,
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\c35c820cf677839d9bd8b26fa50797ad1ec3c18e026df73072f8ecd2f17f186d\\reference.mp4",
+      "video_sha256": "c35c820cf677839d9bd8b26fa50797ad1ec3c18e026df73072f8ecd2f17f186d",
+      "status": "已提供",
+      "source_text_sha256": "eb8f80998ce367d434a5686f3132f3a7d5a4685cbed8365d7509cb3ce32bdcbb",
+      "has_audio": true,
+      "transcript_source": "",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 1,
+      "variant_ids": [
+        "50dbb4f8f8c7472e93918050801f6db2"
+      ],
+      "variant_review_levels": [
+        "block"
+      ],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    },
+    {
+      "id": "6108b0b6905c41c54f166c83aa8282b186a26996f18dfef34d00ff9c6ec2780b",
+      "rev": 7,
+      "title": "进口保健品供应链｜从业者自述",
+      "source_url": null,
+      "path": "F:\\codex\\矩阵制片\\内容生产数据\\references\\6108b0b6905c41c54f166c83aa8282b186a26996f18dfef34d00ff9c6ec2780b\\reference.mp4",
+      "video_sha256": "6108b0b6905c41c54f166c83aa8282b186a26996f18dfef34d00ff9c6ec2780b",
+      "status": "已提供",
+      "source_text_sha256": "ac8ed34351c46dd634540108d1f0a63551134481c4db6ea96e476a626a60c85f",
+      "has_audio": true,
+      "transcript_source": "",
+      "screen_evidence": {},
+      "verified_screen_facts": {},
+      "variant_count": 1,
+      "variant_ids": [
+        "183136cfe5694a1995b28baf55ddede0"
+      ],
+      "variant_review_levels": [
+        "warn"
+      ],
+      "curated_count": 0,
+      "scope_status": "",
+      "scope_reason": "",
+      "active_benchmark": true,
+      "reference_purpose": "真实对标（既有来源）"
+    }
+  ],
+  "approved_segments": [
+    {
+      "ref_id": "8b2843f25314f7089ad928e3c0c2a90a0002dba89a083affc2c64876da7c7e0b",
+      "rev": 220,
+      "segments": [
+        {
+          "id": "M2",
+          "status": "已通过",
+          "text_sha256": "2395a273c01eb859e659c2598f020005238acbcbc7b22abcf481707c12d5fe58",
+          "review": {
+            "level": "pass",
+            "local": [],
+            "ai": {
+              "risk_level": "pass",
+              "issues": []
+            },
+            "policy": "0608185d6ae6e82f03603fd51a7e3b30e4e9df09e8bcbbbda4b9d95e36324343",
+            "text_hash": "2395a273c01eb859e659c2598f020005238acbcbc7b22abcf481707c12d5fe58"
+          },
+          "ending_variants": {}
+        },
+        {
+          "id": "M3",
+          "status": "已通过",
+          "text_sha256": "de6e62f07b58d3aab0bfdf38b418a2d585ba36631f54aabf2232d9fa6729e83c",
+          "review": {
+            "level": "pass",
+            "local": [],
+            "ai": {
+              "risk_level": "pass",
+              "issues": []
+            },
+            "policy": "0608185d6ae6e82f03603fd51a7e3b30e4e9df09e8bcbbbda4b9d95e36324343",
+            "text_hash": "de6e62f07b58d3aab0bfdf38b418a2d585ba36631f54aabf2232d9fa6729e83c"
+          },
+          "ending_variants": {}
+        },
+        {
+          "id": "M5",
+          "status": "已通过",
+          "text_sha256": "3894df3c0fe09e2da7ea6266e1ec19191013e87e74387f23dfe3933aeee5ebb7",
+          "review": {
+            "level": "pass",
+            "local": [],
+            "ai": {
+              "risk_level": "pass",
+              "issues": []
+            },
+            "policy": "0608185d6ae6e82f03603fd51a7e3b30e4e9df09e8bcbbbda4b9d95e36324343",
+            "text_hash": "3894df3c0fe09e2da7ea6266e1ec19191013e87e74387f23dfe3933aeee5ebb7"
+          },
+          "ending_variants": {}
+        },
+        {
+          "id": "E1",
+          "status": "已通过",
+          "text_sha256": "f81c51472214ccc8fd6104bcdc1391f737bc4224c990975e0df91f1757d2246a",
+          "review": {
+            "level": "pass",
+            "local": [],
+            "ai": {
+              "risk_level": "pass",
+              "issues": []
+            },
+            "policy": "0608185d6ae6e82f03603fd51a7e3b30e4e9df09e8bcbbbda4b9d95e36324343",
+            "text_hash": "f81c51472214ccc8fd6104bcdc1391f737bc4224c990975e0df91f1757d2246a"
+          },
+          "ending_variants": {
+            "hygiene": {
+              "status": "已通过",
+              "text_sha256": "89cfae8959cf9576a20a42586aeef98607b8708cf438f0d0f4b15e9692b42cbe",
+              "review": {
+                "level": "pass",
+                "local": [],
+                "ai": {
+                  "risk_level": "pass",
+                  "issues": []
+                },
+                "policy": "0608185d6ae6e82f03603fd51a7e3b30e4e9df09e8bcbbbda4b9d95e36324343",
+                "text_hash": "89cfae8959cf9576a20a42586aeef98607b8708cf438f0d0f4b15e9692b42cbe"
+              }
+            },
+            "risk": {
+              "status": "待审批",
+              "text_sha256": "96c37d3dbaaa45bbc5c57490f2ff5ef945ef72e43f4dc807401d1fd2644439ec",
+              "review": {
+                "level": "pass",
+                "local": [],
+                "ai": {
+                  "risk_level": "pass",
+                  "issues": []
+                },
+                "policy": "0608185d6ae6e82f03603fd51a7e3b30e4e9df09e8bcbbbda4b9d95e36324343",
+                "text_hash": "96c37d3dbaaa45bbc5c57490f2ff5ef945ef72e43f4dc807401d1fd2644439ec"
+              }
+            }
+          }
+        },
+        {
+          "id": "E2",
+          "status": "已通过",
+          "text_sha256": "ad0ed8d643153b032c8e3a7c8122ac803dca68b1edfc70ab9dfcc5757180cbff",
+          "review": {
+            "level": "pass",
+            "local": [],
+            "ai": {
+              "risk_level": "pass",
+              "issues": []
+            },
+            "policy": "0608185d6ae6e82f03603fd51a7e3b30e4e9df09e8bcbbbda4b9d95e36324343",
+            "text_hash": "ad0ed8d643153b032c8e3a7c8122ac803dca68b1edfc70ab9dfcc5757180cbff"
+          },
+          "ending_variants": {
+            "hygiene": {
+              "status": "已通过",
+              "text_sha256": "79f0819f4ef5cd156b205280d0b02d695645257e1bd81101649a5c4b06c541ed",
+              "review": {
+                "level": "pass",
+                "local": [],
+                "ai": {
+                  "risk_level": "pass",
+                  "issues": []
+                },
+                "policy": "0608185d6ae6e82f03603fd51a7e3b30e4e9df09e8bcbbbda4b9d95e36324343",
+                "text_hash": "79f0819f4ef5cd156b205280d0b02d695645257e1bd81101649a5c4b06c541ed"
+              }
+            },
+            "risk": {
+              "status": "待审批",
+              "text_sha256": "96c37d3dbaaa45bbc5c57490f2ff5ef945ef72e43f4dc807401d1fd2644439ec",
+              "review": {
+                "level": "pass",
+                "local": [],
+                "ai": {
+                  "risk_level": "pass",
+                  "issues": []
+                },
+                "policy": "0608185d6ae6e82f03603fd51a7e3b30e4e9df09e8bcbbbda4b9d95e36324343",
+                "text_hash": "96c37d3dbaaa45bbc5c57490f2ff5ef945ef72e43f4dc807401d1fd2644439ec"
+              }
+            }
+          }
+        },
+        {
+          "id": "E3",
+          "status": "已通过",
+          "text_sha256": "017dcd930c489793398d5af8bfed8e5b3c60b2ee051d1b070e130f37a62bf6cc",
+          "review": {
+            "level": "pass",
+            "local": [],
+            "ai": {
+              "risk_level": "pass",
+              "issues": []
+            },
+            "policy": "0608185d6ae6e82f03603fd51a7e3b30e4e9df09e8bcbbbda4b9d95e36324343",
+            "text_hash": "017dcd930c489793398d5af8bfed8e5b3c60b2ee051d1b070e130f37a62bf6cc"
+          },
+          "ending_variants": {
+            "hygiene": {
+              "status": "已通过",
+              "text_sha256": "0075afaee932bb9f6cac7082bc399fa42c998ccdf5a1aadce13ab00b30780966",
+              "review": {
+                "level": "pass",
+                "local": [],
+                "ai": {
+                  "risk_level": "pass",
+                  "issues": []
+                },
+                "policy": "0608185d6ae6e82f03603fd51a7e3b30e4e9df09e8bcbbbda4b9d95e36324343",
+                "text_hash": "0075afaee932bb9f6cac7082bc399fa42c998ccdf5a1aadce13ab00b30780966"
+              }
+            },
+            "risk": {
+              "status": "待审批",
+              "text_sha256": "96c37d3dbaaa45bbc5c57490f2ff5ef945ef72e43f4dc807401d1fd2644439ec",
+              "review": {
+                "level": "pass",
+                "local": [],
+                "ai": {
+                  "risk_level": "pass",
+                  "issues": []
+                },
+                "policy": "0608185d6ae6e82f03603fd51a7e3b30e4e9df09e8bcbbbda4b9d95e36324343",
+                "text_hash": "96c37d3dbaaa45bbc5c57490f2ff5ef945ef72e43f4dc807401d1fd2644439ec"
+              }
+            }
+          }
+        },
+        {
+          "id": "E4",
+          "status": "已通过",
+          "text_sha256": "b544db0e448abfd83be1beb7aad50c5f260735591b3c8718dc1f100b476854e8",
+          "review": {
+            "level": "pass",
+            "local": [],
+            "ai": {
+              "risk_level": "pass",
+              "issues": []
+            },
+            "policy": "0608185d6ae6e82f03603fd51a7e3b30e4e9df09e8bcbbbda4b9d95e36324343",
+            "text_hash": "b544db0e448abfd83be1beb7aad50c5f260735591b3c8718dc1f100b476854e8"
+          },
+          "ending_variants": {
+            "hygiene": {
+              "status": "已通过",
+              "text_sha256": "91a6af53c8e75a2208d260859b885d6aedc91d0c3b67cf75f0a901a22562e2f9",
+              "review": {
+                "level": "pass",
+                "local": [],
+                "ai": {
+                  "risk_level": "pass",
+                  "issues": []
+                },
+                "policy": "0608185d6ae6e82f03603fd51a7e3b30e4e9df09e8bcbbbda4b9d95e36324343",
+                "text_hash": "91a6af53c8e75a2208d260859b885d6aedc91d0c3b67cf75f0a901a22562e2f9"
+              }
+            },
+            "risk": {
+              "status": "待审批",
+              "text_sha256": "96c37d3dbaaa45bbc5c57490f2ff5ef945ef72e43f4dc807401d1fd2644439ec",
+              "review": {
+                "level": "pass",
+                "local": [],
+                "ai": {
+                  "risk_level": "pass",
+                  "issues": []
+                },
+                "policy": "0608185d6ae6e82f03603fd51a7e3b30e4e9df09e8bcbbbda4b9d95e36324343",
+                "text_hash": "96c37d3dbaaa45bbc5c57490f2ff5ef945ef72e43f4dc807401d1fd2644439ec"
+              }
+            }
+          }
+        },
+        {
+          "id": "E5",
+          "status": "已通过",
+          "text_sha256": "9eabe5799736374f9daf7c5d3f8089b0a1f841f9e5a72351a34a4bfaea913813",
+          "review": {
+            "level": "pass",
+            "local": [],
+            "ai": {
+              "risk_level": "pass",
+              "issues": []
+            },
+            "policy": "0608185d6ae6e82f03603fd51a7e3b30e4e9df09e8bcbbbda4b9d95e36324343",
+            "text_hash": "9eabe5799736374f9daf7c5d3f8089b0a1f841f9e5a72351a34a4bfaea913813"
+          },
+          "ending_variants": {
+            "hygiene": {
+              "status": "已通过",
+              "text_sha256": "5d18a6913b480c059fefc8954864d86ed0afdfa5ad66166710529f32259f7f7e",
+              "review": {
+                "level": "pass",
+                "local": [],
+                "ai": {
+                  "risk_level": "pass",
+                  "issues": []
+                },
+                "policy": "0608185d6ae6e82f03603fd51a7e3b30e4e9df09e8bcbbbda4b9d95e36324343",
+                "text_hash": "5d18a6913b480c059fefc8954864d86ed0afdfa5ad66166710529f32259f7f7e"
+              }
+            },
+            "risk": {
+              "status": "待审批",
+              "text_sha256": "96c37d3dbaaa45bbc5c57490f2ff5ef945ef72e43f4dc807401d1fd2644439ec",
+              "review": {
+                "level": "pass",
+                "local": [],
+                "ai": {
+                  "risk_level": "pass",
+                  "issues": []
+                },
+                "policy": "0608185d6ae6e82f03603fd51a7e3b30e4e9df09e8bcbbbda4b9d95e36324343",
+                "text_hash": "96c37d3dbaaa45bbc5c57490f2ff5ef945ef72e43f4dc807401d1fd2644439ec"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "ui_assessment": {
+    "method": "CLI-Anything 调用独立 STA WPF 窗口，使用正式回读数据，触发同一来源 ComboBox 的 SelectionChanged；未使用 Computer Use/UIA",
+    "controls_result": {
+      "defaultFilter": "全部来源",
+      "allSources": 41,
+      "allDrafts": 50,
+      "singleSources": 1,
+      "singleSourceId": "4ad563845338e9b089006f7c177a495ec71e2a3d7b5c185e9f01a16623c086e9",
+      "singleDrafts": 3,
+      "restoredSources": 41,
+      "sampleSourceId": "4ad563845338e9b089006f7c177a495ec71e2a3d7b5c185e9f01a16623c086e9",
+      "sampleDraftId": "cc09eb34fe2f4cfa8f557ceb4945e252",
+      "sampleDraftSourceId": "4ad563845338e9b089006f7c177a495ec71e2a3d7b5c185e9f01a16623c086e9",
+      "selectedDraftIds": [
+        "cc09eb34fe2f4cfa8f557ceb4945e252",
+        "9a047c07959e4f09b132e92288815fe1",
+        "curated-five-4ad563845338"
+      ]
+    },
+    "limitation": "验证原生列表数据绑定与切换；未触发正式编辑或发布"
+  },
+  "notes": [
+    "原先43条中，贵州正道因食品用途待核、佑生制药因包装类退出活动视图；当前41个在范围对标均有变体。",
+    "17条仅补镜仍留素材，双用途有实际转写/变体的原片继续显示。",
+    "待核转写及疑似幻觉不能冒充逐字核实。"
+  ],
+  "initial_pre_classification": {
+    "sources": 59,
+    "statuses": {
+      "缺原文": 16,
+      "待核转写": 27,
+      "疑似幻觉": 7,
+      "画面固定文字": 3,
+      "纯画面": 2,
+      "已提供": 4
+    },
+    "variants": 48
+  },
+  "purpose_classification": [
+    {
+      "id": "49532636c56a0ff4358b9bdf4a3670cf862e0f0f3d9b51e15ce60fc48ef7866e",
+      "purpose": "对标及补镜",
+      "receipt": "跨境保健品首轮补料下载回读.json",
+      "url": "https://www.douyin.com/video/7603700082059332890",
+      "sha256": "49532636c56a0ff4358b9bdf4a3670cf862e0f0f3d9b51e15ce60fc48ef7866e",
+      "output": "{\"result\":{\"id\":\"49532636c56a0ff4358b9bdf4a3670cf862e0f0f3d9b51e15ce60fc48ef7866e\",\"rev\":3,\"reference_purpose\":\"对标及补镜\"}}\n"
+    },
+    {
+      "id": "63da5b366ac3f68ee3eb31cfdc7193bf75a50b18c5ac063a3c9aafd6bbb5ef9b",
+      "purpose": "补镜",
+      "receipt": "跨境保健品首轮补料下载回读.json",
+      "url": "https://www.douyin.com/video/7641913331163386804",
+      "sha256": "63da5b366ac3f68ee3eb31cfdc7193bf75a50b18c5ac063a3c9aafd6bbb5ef9b",
+      "output": "{\"result\":{\"id\":\"63da5b366ac3f68ee3eb31cfdc7193bf75a50b18c5ac063a3c9aafd6bbb5ef9b\",\"rev\":1,\"reference_purpose\":\"补镜\"}}\n"
+    },
+    {
+      "id": "ceefef261ba21fdde0e3d6cb8f84873d394d16f2b3c970d811950e467e586739",
+      "purpose": "补镜",
+      "receipt": "实拍第二轮批量下载回读.json",
+      "url": "https://www.douyin.com/video/7515689400106372393",
+      "sha256": "ceefef261ba21fdde0e3d6cb8f84873d394d16f2b3c970d811950e467e586739",
+      "output": "{\"result\":{\"id\":\"ceefef261ba21fdde0e3d6cb8f84873d394d16f2b3c970d811950e467e586739\",\"rev\":1,\"reference_purpose\":\"补镜\"}}\n"
+    },
+    {
+      "id": "3100291c9f055376b58b9f860c746eec4b7218f3e5a4c1377ee6217da1a4bd23",
+      "purpose": "补镜",
+      "receipt": "实拍第二轮批量下载回读.json",
+      "url": "https://www.douyin.com/video/7713839189317405995",
+      "sha256": "3100291c9f055376b58b9f860c746eec4b7218f3e5a4c1377ee6217da1a4bd23",
+      "output": "{\"result\":{\"id\":\"3100291c9f055376b58b9f860c746eec4b7218f3e5a4c1377ee6217da1a4bd23\",\"rev\":1,\"reference_purpose\":\"补镜\"}}\n"
+    },
+    {
+      "id": "1d1cd880333c744854317f7ce62dfc24d1ec74993f9ff45f021485b69d12d648",
+      "purpose": "补镜",
+      "receipt": "实拍第二轮批量下载回读.json",
+      "url": "https://www.douyin.com/video/7705628058959388106",
+      "sha256": "1d1cd880333c744854317f7ce62dfc24d1ec74993f9ff45f021485b69d12d648",
+      "output": "{\"result\":{\"id\":\"1d1cd880333c744854317f7ce62dfc24d1ec74993f9ff45f021485b69d12d648\",\"rev\":1,\"reference_purpose\":\"补镜\"}}\n"
+    },
+    {
+      "id": "6c8928b40361652f154b934e7d7bc0c509f438c94a0d2b9a5b6c7678f8e3a5a1",
+      "purpose": "补镜",
+      "receipt": "实拍第二轮批量下载回读.json",
+      "url": "https://www.douyin.com/video/7496070486628011290",
+      "sha256": "6c8928b40361652f154b934e7d7bc0c509f438c94a0d2b9a5b6c7678f8e3a5a1",
+      "output": "{\"result\":{\"id\":\"6c8928b40361652f154b934e7d7bc0c509f438c94a0d2b9a5b6c7678f8e3a5a1\",\"rev\":1,\"reference_purpose\":\"补镜\"}}\n"
+    },
+    {
+      "id": "af3d1ac39303a924bd2ccfd640e5fcc2406cd7171e3e1bb7f235c9772d75db96",
+      "purpose": "补镜",
+      "receipt": "跨境营养品第三轮批量下载回读.json",
+      "url": "https://www.douyin.com/video/7649322483773934894",
+      "sha256": "af3d1ac39303a924bd2ccfd640e5fcc2406cd7171e3e1bb7f235c9772d75db96",
+      "output": "{\"result\":{\"id\":\"af3d1ac39303a924bd2ccfd640e5fcc2406cd7171e3e1bb7f235c9772d75db96\",\"rev\":1,\"reference_purpose\":\"补镜\"}}\n"
+    },
+    {
+      "id": "d2c625666a87fcda89ec6b963e15a06937c878737588d61e0d66ff17611688f6",
+      "purpose": "补镜",
+      "receipt": "跨境营养品第三轮批量下载回读.json",
+      "url": "https://www.douyin.com/video/7696038662605114643",
+      "sha256": "d2c625666a87fcda89ec6b963e15a06937c878737588d61e0d66ff17611688f6",
+      "output": "{\"result\":{\"id\":\"d2c625666a87fcda89ec6b963e15a06937c878737588d61e0d66ff17611688f6\",\"rev\":1,\"reference_purpose\":\"补镜\"}}\n"
+    },
+    {
+      "id": "e62bb985be33692a4189316044613b4509d244c00d8dcf3a258eac78721fda6a",
+      "purpose": "补镜",
+      "receipt": "跨境营养品第三轮批量下载回读.json",
+      "url": "https://www.douyin.com/video/7713856859547728377",
+      "sha256": "e62bb985be33692a4189316044613b4509d244c00d8dcf3a258eac78721fda6a",
+      "output": "{\"result\":{\"id\":\"e62bb985be33692a4189316044613b4509d244c00d8dcf3a258eac78721fda6a\",\"rev\":1,\"reference_purpose\":\"补镜\"}}\n"
+    },
+    {
+      "id": "42e29db28b3bd2048417f1137dc17fa1a512a2d7ddcd371a74f225e65f228365",
+      "purpose": "补镜",
+      "receipt": "跨境营养品第三轮批量下载回读.json",
+      "url": "https://www.douyin.com/video/7506698804784106752",
+      "sha256": "42e29db28b3bd2048417f1137dc17fa1a512a2d7ddcd371a74f225e65f228365",
+      "output": "{\"result\":{\"id\":\"42e29db28b3bd2048417f1137dc17fa1a512a2d7ddcd371a74f225e65f228365\",\"rev\":1,\"reference_purpose\":\"补镜\"}}\n"
+    },
+    {
+      "id": "61c341e72853079e38aea65c2ea81c03ea0ac5d66e6e68d729501929751fe3b0",
+      "purpose": "补镜",
+      "receipt": "跨境营养品第三轮批量下载回读.json",
+      "url": "https://www.douyin.com/video/7615413293629030378",
+      "sha256": "61c341e72853079e38aea65c2ea81c03ea0ac5d66e6e68d729501929751fe3b0",
+      "output": "{\"result\":{\"id\":\"61c341e72853079e38aea65c2ea81c03ea0ac5d66e6e68d729501929751fe3b0\",\"rev\":1,\"reference_purpose\":\"补镜\"}}\n"
+    },
+    {
+      "id": "9dc89bf3946086ae6f0f71a1bb3d9c38e15fb1c7c576aeab330590ed109b38d4",
+      "purpose": "补镜",
+      "receipt": "实拍第四轮批量下载回读.json",
+      "url": "https://www.douyin.com/video/7624352606135110939",
+      "sha256": "9dc89bf3946086ae6f0f71a1bb3d9c38e15fb1c7c576aeab330590ed109b38d4",
+      "output": "{\"result\":{\"id\":\"9dc89bf3946086ae6f0f71a1bb3d9c38e15fb1c7c576aeab330590ed109b38d4\",\"rev\":1,\"reference_purpose\":\"补镜\"}}\n"
+    },
+    {
+      "id": "42e875e82b2b250c1530da592740c36b5162d1fb0709500c8bfcd908a4e772ba",
+      "purpose": "补镜",
+      "receipt": "实拍第四轮批量下载回读.json",
+      "url": "https://www.douyin.com/video/7540193177005837614",
+      "sha256": "42e875e82b2b250c1530da592740c36b5162d1fb0709500c8bfcd908a4e772ba",
+      "output": "{\"result\":{\"id\":\"42e875e82b2b250c1530da592740c36b5162d1fb0709500c8bfcd908a4e772ba\",\"rev\":1,\"reference_purpose\":\"补镜\"}}\n"
+    },
+    {
+      "id": "cfa3fd287a6a5ea097de5ce7a6482387c1132ce61607e23f3d89c0ae9b7d7b4e",
+      "purpose": "补镜",
+      "receipt": "实拍第四轮批量下载回读.json",
+      "url": "https://www.douyin.com/video/7393232737055919375",
+      "sha256": "cfa3fd287a6a5ea097de5ce7a6482387c1132ce61607e23f3d89c0ae9b7d7b4e",
+      "output": "{\"result\":{\"id\":\"cfa3fd287a6a5ea097de5ce7a6482387c1132ce61607e23f3d89c0ae9b7d7b4e\",\"rev\":1,\"reference_purpose\":\"补镜\"}}\n"
+    },
+    {
+      "id": "7caf178a71e0c7c49b7024bccbfa9a174149898efa503a42cf0caf450d9ba17a",
+      "purpose": "补镜",
+      "receipt": "实拍第四轮批量下载回读.json",
+      "url": "https://www.douyin.com/video/7385821725109390628",
+      "sha256": "7caf178a71e0c7c49b7024bccbfa9a174149898efa503a42cf0caf450d9ba17a",
+      "output": "{\"result\":{\"id\":\"7caf178a71e0c7c49b7024bccbfa9a174149898efa503a42cf0caf450d9ba17a\",\"rev\":1,\"reference_purpose\":\"补镜\"}}\n"
+    },
+    {
+      "id": "12caff372d11b2f1407918e7f62b8ea26ec8bcbd333abf94317820849441ba06",
+      "purpose": "补镜",
+      "receipt": "实拍第四轮批量下载回读.json",
+      "url": "https://www.douyin.com/video/7486400249150328099",
+      "sha256": "12caff372d11b2f1407918e7f62b8ea26ec8bcbd333abf94317820849441ba06",
+      "output": "{\"result\":{\"id\":\"12caff372d11b2f1407918e7f62b8ea26ec8bcbd333abf94317820849441ba06\",\"rev\":1,\"reference_purpose\":\"补镜\"}}\n"
+    },
+    {
+      "id": "7010617e56afed2d86193ff2d12767061f418868342e425e12f47fd350b22479",
+      "purpose": "补镜",
+      "receipt": "实拍第四轮批量下载回读.json",
+      "url": "https://www.douyin.com/video/7662177670335089961",
+      "sha256": "7010617e56afed2d86193ff2d12767061f418868342e425e12f47fd350b22479",
+      "output": "{\"result\":{\"id\":\"7010617e56afed2d86193ff2d12767061f418868342e425e12f47fd350b22479\",\"rev\":1,\"reference_purpose\":\"补镜\"}}\n"
+    }
+  ],
+  "updated_local": "2026-11-30T22:03:51",
+  "automatic_replenishment_excluded": {
+    "id": "71422380910ba3ea0447e3c982b0f5a20ea000dc599149b0629a708d5238aeff",
+    "work_id": "7421762878681779496",
+    "scope_status": "待逐镜核验",
+    "reference_purpose": "补镜",
+    "receipt": "F:\\codex\\矩阵制片\\内容生产数据\\跨境食品工厂补镜-20261130\\定向真实补镜-端到端记录.json",
+    "was_in_active_list": false
+  },
+  "daily_deployment": {
+    "mixcut_dll_sha256": "DF1E0548EAFCF1E46C0B57E515DB182BBC19157090E6B9CD2D9DAAFBDED1C8C2",
+    "studio_sha256": "D6C7D8EF99D1B5988DC05B0D1BF13F03E3A72F1EB14C41122AA563AC97AF41EF",
+    "dotnet_tests": "239 passed",
+    "python_targeted_tests": "22 passed"
+  },
+  "guizhou_review": {
+    "id": "7a7aa4f944221fcf0a6c9fb48ed60e6aed5629c6c075b3d817f4c8c6ad519889",
+    "work_id": "7511330419301027098",
+    "status": "食品用途待核",
+    "visual": "开会、洗手消毒、更衣、膏状物调制装罐及纸盒，无法确认食品；此前17镜移入未核实食品用途备份",
+    "contact_sheet": "F:\\codex\\WHFactory\\project\\work\\mixcut-windows-main\\docs\\验收\\05-贵州正道原片抽帧.jpg",
+    "audio_extraction": "F:\\codex\\WHFactory\\project\\work\\mixcut-windows-main\\docs\\验收\\05-贵州正道原片音轨.wav",
+    "asr_intro": "本机 Whisper large-v3-turbo 只复转前12秒：沉浸是体验员工的一天；未人工逐字核对，不能证明食品用途。旧后段优优独播剧场为疑似幻觉并保留",
+    "action": "SHA与版本保护的原生 reference-scope 归类，未生成、未改H/M/E和发布"
+  }
+}

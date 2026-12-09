@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "title": "化妆品贴牌代加工全流程揭秘",
+  "title_lines": [
+    "化妆品贴牌代加工",
+    "全流程揭秘"
+  ],
+  "focus": "全流程",
+  "output_file": "F:\\codex\\AnimateSwap工作流\\素材\\化妆品流程_手势\\成片_杨平_化妆品流程_手势.mp4",
+  "narration": "F:\\codex\\AnimateSwap工作流\\素材\\化妆品流程_手势\\配音_对齐画面.wav",
+  "bgm": "E:\\共享文件夹\\素材库\\配乐\\bgm\\b23b1b4cfe2fdea20dbf9e19bf9d7142.mp3",
+  "source_text": "如果你想做一个属于自己的化妆品品牌，但不知道流程，工厂老板手把手教你。第一步，搞定商标。如果没有商标，就等于没办法贴牌。",
+  "subtitles": [
+    {
+      "text": "如果你想做一个属于自己的化妆品品牌，",
+      "first": 0,
+      "last": 90
+    },
+    {
+      "text": "但不知道流程，工厂老板手把手教你。",
+      "first": 90,
+      "last": 166
+    },
+    {
+      "text": "第一步，搞定商标。",
+      "first": 166,
+      "last": 221
+    },
+    {
+      "text": "如果没有商标，就等于没办法贴牌。",
+      "first": 221,
+      "last": 292
+    }
+  ],
+  "shots": [
+    {
+      "file": "F:\\codex\\AnimateSwap工作流\\素材\\化妆品流程_手势\\对口型_排版用.mp4",
+      "sha256": "243ff6c5a54ff0ce8ea471176902465e87fb36970f11a01cf4d1519f86c12ff2",
+      "start": 0.0,
+      "end": 12.0,
+      "first": 0,
+      "last": 300
+    }
+  ]
+}

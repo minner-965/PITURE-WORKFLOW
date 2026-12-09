@@ -1,0 +1,32 @@
+<template>
+  <div id="root" data-composition-id="outbound" data-width="1080" data-height="1920">
+    <div id="outbound-page" class="page pine-page">
+<header class="rail light"><span class="section">半成品出口</span><span>复进口</span></header>
+<h2 class="center-title out-title"><span>境外灌装，</span><span class="lime">再运回国内</span></h2>
+<figure class="photo-box out-visual"><img class="photo" src="assets/images/filling.jpg" alt="无品牌瓶装产品在自动灌装线上的示意图"><figcaption class="photo-tag">境外灌装场景示意</figcaption></figure>
+<div class="roundtrip">
+  <div class="axis"><i class="axis-fill"></i></div>
+  <div class="milestones">
+    <div class="station"><i class="pin"></i><b>国内生产</b></div>
+    <div class="station"><i class="pin"></i><b>海外灌装</b></div>
+    <div class="station"><i class="pin"></i><b>复进口</b></div>
+  </div>
+</div>
+<p class="route-finding">原产地还需按适用规则认定</p>
+<footer class="credits light"><span>跨境保健品半成品的出口及复进口路线</span><span class="folio">03 / 05</span></footer>
+    </div>
+  </div>
+  <script>
+  (() => {
+    const tl=gsap.timeline({paused:true});
+    
+tl.fromTo("#outbound-page .photo",{scale:1.035,x:0},{scale:1.105,x:14,duration:9.783,ease:"sine.inOut"},0);
+tl.fromTo("#outbound-page .axis-fill",{scaleX:.02},{scaleX:1,duration:4.2,ease:"power1.inOut"},.3);
+tl.fromTo("#outbound-page .station:nth-child(2) .pin",{scale:.68},{scale:1,duration:.40,ease:"back.out(1.5)"},2.1);
+tl.fromTo("#outbound-page .route-finding",{opacity:0,y:15},{opacity:1,y:0,duration:.5,ease:"power2.out"},5.57);
+
+    window.__timelines=window.__timelines||{};
+    window.__timelines.outbound=tl;
+  })();
+  </script>
+</template>

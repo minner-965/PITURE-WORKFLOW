@@ -1,0 +1,12 @@
+Default local visual model: Qwen3-VL-2B-Instruct, GGUF
+Source: https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct-GGUF
+Revision: 52d6c8ffea26cc873ac5ad116f8631268d7eb503
+License: Apache-2.0
+Qwen3VL-2B-Instruct-Q4_K_M.gguf SHA256: 089d75c52f4b7ffc56ba998ffc50aae89fcafc755f9e7208aacca281dca6c2ae
+mmproj-Qwen3VL-2B-Instruct-Q8_0.gguf SHA256: f9a68fabba69c3b81e153367b2c7521030b0fa8bb0de400c9599c8e6725f9c82
+
+SmolVLM is for testing only; it is not selected by default:
+https://huggingface.co/ggml-org/SmolVLM-256M-Instruct-GGUF
+Revision: b9e4379657e1450d04d02eec8e345667265b0a00; Apache-2.0
+SmolVLM-256M-Instruct-Q8_0.gguf SHA256: 2a31195d3769c0b0fd0a4906201666108834848db768af11de1d2cef7cd35e65
+mmproj-SmolVLM-256M-Instruct-f16.gguf SHA256: 0802360aca1748f112ea510b8ff277c65b1361c8ef30ed89b83c9c7a60d08e96

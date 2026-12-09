@@ -1,0 +1,26 @@
+{
+  "provider": "VoiceStudio",
+  "model": "VoiceStudio · CosyVoice 3 Q8_0",
+  "signature": "094941f5478bdd1827d058a3daf55b1481550a3a946ff9e8d47c9f3a52b81024",
+  "engine": "cosyvoice-gguf",
+  "engineIdentity": "Lourdle/Fun-CosyVoice3-0.5B-2512-GGUF@ab01740bbbfcc059fd748163787554f7c8977e64",
+  "voice": "杨平",
+  "profileID": "4e06f14f",
+  "serviceVerified": true,
+  "serviceVersion": "0.5.8",
+  "engineSource": "F:\\codex\\WechatVideo\\_kit\\apps\\VoiceStudio\\resources\\backend\\engines\\cosyvoice_gguf\\__init__.py",
+  "reference": "F:\\codex\\WechatVideo\\_kit\\voice\\profile\\voices\\4e06f14f-b545f7b5.wav",
+  "referenceSHA256": "da62b21e047195c87325fb64b302b538f263fa2b612917c68fd9b266600688c9",
+  "referenceText": "一个是先有需求，再找产品；一个是先看产品，再被激发需求。这两种消费路径决定了品牌必须掌握两套不同的沟通方式。但说到底，它们考验的是同一件事儿：消费者凭什么相信你？",
+  "takes": [
+    {
+      "text": "先确认收货日，再排打样时间。",
+      "retake": 0,
+      "seed": 42,
+      "fingerprint": "45a4614903ddbe74fa0db48e887b29dfeb8493434cfd25676d71b55529c62b64",
+      "seconds": 3.48,
+      "medianPitchHz": 137.6,
+      "audioSHA256": "18d81a48840c3bcf7af7f0ad8199b9277e85da76fec7e1d658293489754b9fff"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+ "hours": 4.0,
+ "runs": 115,
+ "ok": 115,
+ "restarts": 0,
+ "max_temp_c": 72.46,
+ "max_power_w": 162.54,
+ "throttle_codes": [
+  "0x0000000000000004",
+  "0x0000000000000400",
+  "0x0000000000000404"
+ ],
+ "min_commit_free_gb": 49.06,
+ "workflows": {
+  "c0_wan21_i2v_q8": {
+   "runs": 17,
+   "ok": 17,
+   "median_s": 99.2,
+   "min_s": 96.5,
+   "max_s": 102.6,
+   "first_s": 96.5,
+   "last_s": 99.2,
+   "errors": []
+  },
+  "c1_infinitetalk_q8": {
+   "runs": 17,
+   "ok": 17,
+   "median_s": 204.4,
+   "min_s": 204.2,
+   "max_s": 210.4,
+   "first_s": 210.4,
+   "last_s": 204.5,
+   "errors": []
+  },
+  "c2_wan22_s2v_q8": {
+   "runs": 17,
+   "ok": 17,
+   "median_s": 333.7,
+   "min_s": 330.7,
+   "max_s": 336.8,
+   "first_s": 330.7,
+   "last_s": 333.6,
+   "errors": []
+  },
+  "c3_wan22_animate_int8": {
+   "runs": 16,
+   "ok": 16,
+   "median_s": 69.30000000000001,
+   "min_s": 69.1,
+   "max_s": 72.2,
+   "first_s": 72.2,
+   "last_s": 72.1,
+   "errors": []
+  },
+  "d1_qwen_edit_int8_background": {
+   "runs": 16,
+   "ok": 16,
+   "median_s": 39.1,
+   "min_s": 39.0,
+   "max_s": 39.1,
+   "first_s": 39.1,
+   "last_s": 39.1,
+   "errors": []
+  },
+  "d3_birefnet_video_bg_swap": {
+   "runs": 16,
+   "ok": 16,
+   "median_s": 18.0,
+   "min_s": 18.0,
+   "max_s": 18.1,
+   "first_s": 18.0,
+   "last_s": 18.1,
+   "errors": []
+  },
+  "b1s_latentsync_3s": {
+   "runs": 16,
+   "ok": 16,
+   "median_s": 89.1,
+   "min_s": 88.6,
+   "max_s": 119.7,
+   "first_s": 119.7,
+   "last_s": 89.2,
+   "errors": []
+  }
+ }
+}

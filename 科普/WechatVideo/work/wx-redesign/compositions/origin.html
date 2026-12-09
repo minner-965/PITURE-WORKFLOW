@@ -1,0 +1,38 @@
+<template>
+  <div id="root" data-composition-id="origin" data-width="1080" data-height="1920">
+    <div id="origin-page" class="page">
+<header class="rail"><span class="section">原产地认定</span><span>非优惠原产地规则</span></header>
+<h2 class="center-title rule-title"><span>如何判断</span><span class="clay">实质性改变？</span></h2>
+<section class="rule-card">
+  <p class="card-kicker">基本标准</p>
+  <h3>税则归类</h3>
+  <p class="card-note">比较加工前后的税目</p>
+  <i class="code-graphic" aria-hidden="true"></i>
+</section>
+<div class="bridge"><span>未能反映实质性改变时</span></div>
+<section class="fork">
+  <p class="fork-head">补充标准</p>
+  <div class="criteria">
+    <div class="criterion">加工工序<small>做了哪些关键加工</small><i class="accent" aria-hidden="true"></i></div>
+    <div class="criterion">增值比例<small>加工带来多少增值</small><i class="accent" aria-hidden="true"></i></div>
+  </div>
+</section>
+<footer class="credits"><span>依据《进出口货物原产地条例》第三条、第六条</span><span class="folio">04 / 05</span></footer>
+    </div>
+  </div>
+  <script>
+  (() => {
+    const tl=gsap.timeline({paused:true});
+    
+tl.fromTo("#origin-page .rule-card h3",{y:14},{y:0,duration:.60,ease:"power2.out"},0);
+tl.fromTo("#origin-page .code-graphic",{scaleX:.28,transformOrigin:"right center"},{scaleX:1,duration:2.9,ease:"sine.inOut"},.1);
+tl.fromTo("#origin-page .bridge span",{opacity:.65},{opacity:1,duration:.5,ease:"power1.out"},5.8);
+tl.fromTo("#origin-page .criteria",{y:16,opacity:.75},{y:0,opacity:1,duration:.75,ease:"power2.out"},6.1);
+
+tl.fromTo("#origin-page .criterion:first-child .accent",{scaleX:0},{scaleX:1,duration:.8,ease:"power2.inOut"},8.0);
+tl.fromTo("#origin-page .criterion:last-child .accent",{scaleX:0},{scaleX:1,duration:.8,ease:"power2.inOut"},9.85);
+    window.__timelines=window.__timelines||{};
+    window.__timelines.origin=tl;
+  })();
+  </script>
+</template>

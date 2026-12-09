@@ -1,0 +1,106 @@
+{
+  "captured": "2026-11-27T10:38:52.568073+08:00",
+  "sourceRoot": "C:\\Users\\Administrator\\Documents\\Codex\\2026-11-24\\h",
+  "sourceMaterial": "E:\\素材共享",
+  "sourceVoice": "C:\\Users\\Administrator\\AppData\\Roaming\\OmniVoice\\voices\\4e06f14f-b545f7b5.wav",
+  "sourceWeights": "C:\\Users\\Administrator\\AppData\\Roaming\\OmniVoice\\engines\\cosyvoice-gguf\\models\\q8_0\\CosyVoice3-2512_Q8_0.gguf",
+  "sourceOriginal": "C:\\Users\\Administrator\\xwechat_files\\wxid_9bsemgr1zrzc12_12ed\\msg\\file\\2026-11\\双11保健品双渠道冠军分化.mp3",
+  "sourceLegacy": "C:\\Users\\Administrator\\Documents\\Codex\\2026-11-24\\开场配音修订\\work",
+  "sourceRuntime": "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies",
+  "sourceVoiceRuntime": "C:\\Users\\Administrator\\AppData\\Roaming\\VoiceStudio\\runtime",
+  "currentProfile": "4e06f14f",
+  "referenceSHA256": "da62b21e047195c87325fb64b302b538f263fa2b612917c68fd9b266600688c9",
+  "kept": [
+    {
+      "episode": "inspection-022",
+      "path": "outputs/公众号系列/2025-2026/检验检疫与跨境电商/022-2025-03-04-鱼油打样先选吃法-停顿修订版.mp4",
+      "bytes": 7328169,
+      "sha256": "93b34e6c7db6dc981aebb3bbec4a089ae6e7df78fd41e4f8ae0bf1682dc7ea81"
+    },
+    {
+      "episode": "inspection-023",
+      "path": "outputs/公众号系列/2025-2026/检验检疫与跨境电商/023-2025-03-12-粉剂配赠勺，订大货前先试装.mp4",
+      "bytes": 4570405,
+      "sha256": "251d1ff43b25bb1a84dc92f5c8d83edd26e88902eb1748f9295dca29b6787848"
+    },
+    {
+      "episode": "inspection-024",
+      "path": "outputs/公众号系列/2025-2026/检验检疫与跨境电商/024-2025-03-13-节日礼盒赶档期，从哪天往回排.mp4",
+      "bytes": 12934291,
+      "sha256": "830eff1ee59f0e891fdf3b5d41c44cb73bbb792cb97d32b135892601fb6f69cd"
+    },
+    {
+      "episode": "white-009",
+      "path": "outputs/公众号系列/2025-2026/跨境白皮书/009-2025-03-10-祛湿产品不到百元，真便宜吗.mp4",
+      "bytes": 9491532,
+      "sha256": "a63b6a924f03ccf505263ad5fef5411d334898be03b4e9c9cb7b9a2a211718dd"
+    },
+    {
+      "episode": "white-010",
+      "path": "outputs/公众号系列/2025-2026/跨境白皮书/010-2025-03-11-订单能下，新货就能进仓吗.mp4",
+      "bytes": 5881400,
+      "sha256": "89b0b61a144e568cfd4b54b7b05ba77439ec83fb13e2f22420c1cbf814f6684b"
+    },
+    {
+      "episode": "white-011",
+      "path": "outputs/公众号系列/2025-2026/跨境白皮书/011-2025-03-12-这款含接骨木粉的维生素为何下架.mp4",
+      "bytes": 14833193,
+      "sha256": "4c86349b044bfb80067688558b532f094a3b64be05b38828ca4542ff3dc94457"
+    }
+  ],
+  "next": [
+    "2025-03-13",
+    "21:04",
+    "跨境白皮书",
+    12,
+    "这个跨境减肥热门成分 法国安全机构ANSES发出紧急警告"
+  ],
+  "articleCount": 489,
+  "chats": [
+    {
+      "thread": "01a20b28-23e0-7493-8c3a-b76740d9bc27",
+      "name": "介绍科普视频—Hyperframes skill",
+      "file": "chats/01a20b28-23e0-7493-8c3a-b76740d9bc27.md",
+      "messages": 234,
+      "user": 60,
+      "attachments": 3,
+      "scope": "本项目"
+    },
+    {
+      "thread": "01a20ce8-dc98-7e21-b1b5-644009fe5a10",
+      "name": "修复视频开头配音音质",
+      "file": "chats/01a20ce8-dc98-7e21-b1b5-644009fe5a10.md",
+      "messages": 7,
+      "user": 2,
+      "attachments": 0,
+      "scope": "本项目"
+    },
+    {
+      "thread": "01a2118d-b44c-7293-b233-0bfd82ff3b22",
+      "name": "查找视频文件",
+      "file": "chats/01a2118d-b44c-7293-b233-0bfd82ff3b22.md",
+      "messages": 3,
+      "user": 2,
+      "attachments": 0,
+      "scope": "本项目"
+    },
+    {
+      "thread": "01a211fd-e4d2-79f2-82ae-9542bcac7fc1",
+      "name": "制作科普视频技能包",
+      "file": "chats/01a211fd-e4d2-79f2-82ae-9542bcac7fc1.md",
+      "messages": 7,
+      "user": 2,
+      "attachments": 0,
+      "scope": "本项目"
+    },
+    {
+      "thread": "01a21737-9a4b-7303-a910-ea68d5c8d98d",
+      "name": "克隆并对比杨平配音",
+      "file": "chats/01a21737-9a4b-7303-a910-ea68d5c8d98d.md",
+      "messages": 24,
+      "user": 9,
+      "attachments": 0,
+      "scope": "本系列新版杨平配音"
+    }
+  ]
+}

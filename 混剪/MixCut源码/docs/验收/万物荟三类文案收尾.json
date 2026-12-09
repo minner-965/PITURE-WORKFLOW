@@ -1,0 +1,50 @@
+{
+  "fixedReferenceRevision": 108,
+  "approvedHooksAndMiddles": 10,
+  "endingVersionsPending": 10,
+  "fullTextDocument": "F:/codex/矩阵制片/内容生产数据/05-代工招商-15段待审稿.md",
+  "matchedCombinations": {
+    "oem": 12,
+    "hygiene": 3
+  },
+  "durationRangeSeconds": [
+    52.47,
+    59.29
+  ],
+  "endings": {
+    "risk": "香港万物荟保健食品工厂熟悉各类风险成分，可以帮老板在打样前核对配方，规避用料风险。",
+    "hygiene": "香港万物荟保健食品工厂有合法生产资质，可协助办理产品检查证书和香港产地来源证。",
+    "oem": "香港万物荟保健食品工厂提供香港全流程代工，可对接配方、打样、生产及包装。"
+  },
+  "rendered": [
+    {
+      "file": "F:\\codex\\矩阵制片\\内容生产数据\\样片\\v2_香港万物荟保健食品工厂－生产到装车 · 香港全流程代工_a3365972.mp4",
+      "seconds": 7.6,
+      "frames": 228,
+      "shots": 4,
+      "review": "pass",
+      "sha256": "38e30a352a7e95f83d6151209c02837bb38c2729a650db69d1b9d1f30ebaf511"
+    },
+    {
+      "file": "F:\\codex\\矩阵制片\\内容生产数据\\样片\\v2_想做自己的保健食品－先把产品方案聊清楚_6f28d76e.mp4",
+      "seconds": 28.267,
+      "frames": 848,
+      "shots": 6,
+      "review": "warn",
+      "sha256": "56dabd508e646a5ac3989cb172e7625d730a0c8cd054a9a49c41d2b75b19b9fd"
+    },
+    {
+      "file": "F:\\codex\\矩阵制片\\内容生产数据\\样片\\v2_已有产品想扩充剂型－先确认样品和规格_901e0877.mp4",
+      "seconds": 25.667,
+      "frames": 770,
+      "shots": 6,
+      "review": "warn",
+      "sha256": "00427df58c04629d818d595975c28841d9fdfe9a19672ec7e345b08361429870"
+    }
+  ],
+  "pythonTests": 80,
+  "desktopTests": 222,
+  "installedDllSHA256": "1778d7f01c1ee9fb37015680487d9c8b247576420a17174b8056f3a465bb5715",
+  "sharedRuleSHA256": "64e53af76146ae846f61d8a16bdd62e0b7d85abaabe4c5d90cdd9e130e34dc2d",
+  "ui": "隔离的正式稿副本实际切换 E1 两版，批准卫生版后代工主版仍待审批，再切 E2 返回 E1 核对实际正文"
+}

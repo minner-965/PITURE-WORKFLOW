@@ -1,0 +1,98 @@
+{
+  "version": "0.15.1",
+  "passed": true,
+  "verifiedAt": "2026-11-28T02:09:50.726196-05:00",
+  "desktopDllSha256": "a9d63bcd201c605d4dfaacec1d45d55e0e9b21dcdc7665cebd060dd049396d05",
+  "activeFolderPlatforms": [
+    "douyin",
+    "channels"
+  ],
+  "folderIntakeEnabled": true,
+  "dailyWindows": "09:00-11:30,12:00-13:30,17:30-21:30",
+  "freshAccountRecheck": {
+    "douyin": true,
+    "channels": true
+  },
+  "productionReceipt": "02-三平台真实发布与安装.json",
+  "cleanInstaller": {
+    "offline": true,
+    "settings": "发布环境正常",
+    "compiler": "6.4.3",
+    "media": [
+      {
+        "name": "MixCut-Setup-v0.15.1-win-x64.exe",
+        "size": 1913545,
+        "sha256": "b072a023b2b52f6c7989108eba527d4572576bb803ed432aae9f7569e7c47c1c"
+      },
+      {
+        "name": "MixCut-Setup-v0.15.1-win-x64-1.bin",
+        "size": 1498086144,
+        "sha256": "47670d458f3c625f21d6ec09f3ccb6ec073584a57b7a0b046581ce8cf050ba5e"
+      },
+      {
+        "name": "MixCut-Setup-v0.15.1-win-x64-2.bin",
+        "size": 769762380,
+        "sha256": "40397678d4b887732e71fb57cfcfc14722f3f0ebc4f39520bf32bfc171f6102e"
+      }
+    ]
+  },
+  "queueUi": {
+    "videos": 15,
+    "tasksByPlatform": {
+      "channels": 15,
+      "douyin": 15
+    },
+    "blockedWholeBatch": true,
+    "confirmedAfterCorrection": 30,
+    "newFileDrafts": 4,
+    "publicSubmissionsInSandbox": 0
+  },
+  "brandUi": {
+    "brandRestart": true,
+    "offlineTest": true,
+    "unsavedPreview": true,
+    "displayed": "合规结果　禁止\n词库 · QA · 第 4 字「QaPreviewWord」",
+    "sampleSourceOffset": 3,
+    "submissions": 0,
+    "at": "2026-11-28T07:09:38.7552196Z"
+  },
+  "realLocalAi": {
+    "defaultBrandDisabled": true,
+    "settingsPersisted": true,
+    "customLocalHit": {
+      "category": "验收分类",
+      "quote": "验收禁用词",
+      "position": 2,
+      "level": "block"
+    },
+    "model": "工作区本机 Qwen",
+    "neutral": {
+      "text": "请核对样品规格与交付日期。",
+      "combined": "pass",
+      "ai": "pass",
+      "local": []
+    },
+    "blocked": {
+      "text": "保证有效",
+      "combined": "block",
+      "ai": "block",
+      "local": [
+        "保证有效"
+      ]
+    },
+    "passed": true,
+    "at": "2026-11-28T01:49:10.524697-05:00"
+  },
+  "unitTests": {
+    "desktop": 207,
+    "contentProduction": 14,
+    "complianceSamples": {
+      "pass": 5,
+      "warn": 4,
+      "block": 12
+    },
+    "customWords": true,
+    "titleAndDescription": true
+  },
+  "workflow": "品牌资料在人员核实后启用。词库和文案复审复用已有内容工作台。发布前对标题和描述执行本地禁止词检查，警示词仍可确认。"
+}

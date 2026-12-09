@@ -1,0 +1,242 @@
+{
+  "schema": 1,
+  "features": [
+    {
+      "id": "voice_registry",
+      "status": "active",
+      "checks": [
+        "old_voice",
+        "shared_functions",
+        "installed_resources"
+      ]
+    },
+    {
+      "id": "script_rules",
+      "status": "active",
+      "checks": [
+        "generated_rules",
+        "installed_resources"
+      ]
+    },
+    {
+      "id": "shared_writing_model",
+      "status": "active",
+      "checks": [
+        "retired_text_model",
+        "installed_resources"
+      ]
+    },
+    {
+      "id": "feishu_review",
+      "status": "active",
+      "checks": [
+        "packaging",
+        "installed_resources",
+        "shared_functions"
+      ]
+    },
+    {
+      "id": "production_packaging",
+      "status": "active",
+      "checks": [
+        "packaging",
+        "installed_resources"
+      ]
+    },
+    {
+      "id": "single_batch",
+      "status": "active",
+      "checks": [
+        "shared_functions"
+      ]
+    },
+    {
+      "id": "music_rotation",
+      "status": "active",
+      "checks": [
+        "hardcoded_music"
+      ]
+    },
+    {
+      "id": "factory_sound_effects",
+      "status": "active",
+      "checks": [
+        "shared_functions",
+        "installed_resources"
+      ]
+    },
+    {
+      "id": "subtitle_layout",
+      "status": "active",
+      "checks": [
+        "hardcoded_layout"
+      ]
+    },
+    {
+      "id": "publishing_limits",
+      "status": "active",
+      "checks": [
+        "publishing_limits"
+      ]
+    },
+    {
+      "id": "material_search",
+      "status": "active",
+      "checks": [
+        "installed_resources"
+      ]
+    },
+    {
+      "id": "film_quality",
+      "status": "active",
+      "checks": [
+        "installed_resources",
+        "shared_functions"
+      ]
+    },
+    {
+      "id": "script_pipeline",
+      "status": "active",
+      "checks": [
+        "installed_resources",
+        "shared_functions"
+      ]
+    },
+    {
+      "id": "publish_copy",
+      "status": "active",
+      "checks": [
+        "installed_resources"
+      ]
+    },
+    {
+      "id": "publishing_policy",
+      "status": "active",
+      "checks": [
+        "publishing_limits",
+        "installed_resources"
+      ]
+    },
+    {
+      "id": "publishing_sidecar",
+      "status": "active",
+      "checks": [
+        "installed_resources"
+      ]
+    },
+    {
+      "id": "reference_scripts",
+      "status": "active",
+      "checks": [
+        "shared_functions",
+        "installed_resources"
+      ]
+    }
+  ],
+  "scope_note": "检查登记的活动入口、产物和指定规则；历史归档和旧音色备份不作为当前代码扫描。静态检查不能保证发现所有语义漂移。",
+  "registered_modules": [
+    "approved_narration.py",
+    "benchmark_template.py",
+    "benchmark_vision.py",
+    "benchmarks.py",
+    "brand_studio.py",
+    "caption_display.py",
+    "check_sync.py",
+    "compliance.py",
+    "crossborder.py",
+    "downloads.py",
+    "extract_link.py",
+    "factory_owned_replenish.py",
+    "factory_product_scope.py",
+    "factory_replenish.py",
+    "factory_shot_smoothing.py",
+    "factory_title.py",
+    "feishu_adapter.py",
+    "feishu_review.py",
+    "feishu_studio.py",
+    "feishu_submission_checks.py",
+    "feishu_submissions.py",
+    "film_qc.py",
+    "film_qc_worker.py",
+    "fixed_douyin.py",
+    "gpu_slot.py",
+    "graphic_overlay.py",
+    "inbox_copy.py",
+    "local_llama.py",
+    "matching.py",
+    "material_search.py",
+    "migan_inpaint.py",
+    "model.py",
+    "music_actions.py",
+    "music_analyze.py",
+    "music_audioset_analyze.py",
+    "music_audioset_merge.py",
+    "music_full_vocal_worker.py",
+    "music_intake.py",
+    "music_manual_review.py",
+    "music_mood_full.py",
+    "music_pipeline.py",
+    "music_profile.py",
+    "music_review_manifest.py",
+    "music_rotation.py",
+    "music_search_upstream.py",
+    "music_torchaudio_separate.py",
+    "network_shots.py",
+    "owned_auto_ingest.py",
+    "paddle_ocr.py",
+    "publish_text.py",
+    "reference_library.py",
+    "render.py",
+    "runtime_paths.py",
+    "runtime_root.py",
+    "script_pipeline.py",
+    "setup_downloaders.py",
+    "shot_cleanup.py",
+    "source_caption_guard.py",
+    "source_ocr.py",
+    "stage_quality.py",
+    "stages.py",
+    "store.py",
+    "studio.py",
+    "sync_rules.py",
+    "v2_batches.py",
+    "v2_generation.py",
+    "v2_video.py",
+    "visual_batch.py",
+    "visual_clean_batch.py",
+    "visual_index.py",
+    "visual_semantics.py",
+    "voice_qc.py",
+    "voice_timeline.py",
+    "vsr_inpaint.py",
+    "warehouse_review.py",
+    "writing_jobs.py",
+    "writing_model.py"
+  ],
+  "registered_assets": [
+    "download_profile.cjs",
+    "material_search_browser.cjs"
+  ],
+  "registered_cli": [
+    "mixcut_cli.py",
+    "music_cli.py",
+    "policy_cli.py",
+    "publish_cli.py",
+    "sync_cli.py"
+  ],
+  "registered_sidecar": [
+    "douyin_profile.py",
+    "mixcut_sidecar.py",
+    "publishing.py",
+    "publish_events.py",
+    "publish_receipt.py",
+    "apply_patches.py",
+    "sau_conf.py",
+    "setup.ps1"
+  ],
+  "registered_configs": [
+    "public_food_sources.json",
+    "source_caption_rules.json",
+    "music_manual_review.json"
+  ]
+}

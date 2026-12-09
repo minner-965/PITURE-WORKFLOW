@@ -1,0 +1,75 @@
+[
+ {
+  "id": "a",
+  "start": 4.8,
+  "end": 6.84,
+  "engine": "HyperFrames 0.9.86 (Apache-2.0, github.com/heygen-com/hyperframes)",
+  "card": "先看样品信息：1 产品名 对订单 2 批号 对得上"
+ },
+ {
+  "id": "b",
+  "start": 8.6,
+  "end": 10.88,
+  "engine": "HyperFrames 0.9.86 (Apache-2.0, github.com/heygen-com/hyperframes)",
+  "footageFrame": {
+   "rect": [
+    81,
+    716,
+    918,
+    689
+   ],
+   "titleRect": [
+    0,
+    612,
+    1080,
+    80
+   ],
+   "title": "新一批大货",
+   "fit": "cover (ffmpeg crop=ih*4/3:ih:(iw-ih*4/3)/2:0, no stretch)",
+   "borderPx": 4,
+   "cornerRadiusPx": 28,
+   "source": "E:/共享文件夹/素材库/万物荟工厂/横屏剪辑素材/26.10.30/2026-10-08 170456_20261030_172047.mp4",
+   "sourceStart": 0.5
+  }
+ },
+ {
+  "id": "c",
+  "start": 13.4,
+  "end": 17.32,
+  "engine": "HyperFrames 0.9.86 (Apache-2.0, github.com/heygen-com/hyperframes)",
+  "card": "老报告≠这批的依据"
+ },
+ {
+  "id": "e",
+  "start": 19.4,
+  "end": 23.52,
+  "engine": "HyperFrames 0.9.86 (Apache-2.0, github.com/heygen-com/hyperframes)",
+  "card": "交货时说清楚：1 哪一批送了检 2 测了哪些项目 3 结果在哪份报告"
+ },
+ {
+  "id": "d",
+  "start": 24.6,
+  "end": 27.12,
+  "engine": "HyperFrames 0.9.86 (Apache-2.0, github.com/heygen-com/hyperframes)",
+  "footageFrame": {
+   "rect": [
+    81,
+    716,
+    918,
+    689
+   ],
+   "titleRect": [
+    0,
+    612,
+    1080,
+    80
+   ],
+   "title": "香港万物荟保健食品工厂",
+   "fit": "cover (ffmpeg crop=ih*4/3:ih:(iw-ih*4/3)/2:0, no stretch)",
+   "borderPx": 4,
+   "cornerRadiusPx": 28,
+   "source": "E:/共享文件夹/素材库/万物荟工厂/横屏剪辑素材/26.10.30/2026-10-09 135248_20261030_172142.mp4",
+   "sourceStart": 4.0
+  }
+ }
+]

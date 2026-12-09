@@ -1,0 +1,206 @@
+{
+  "version": 1,
+  "physical_text_reviews": [
+    {
+      "source_sha256": "a91bdb7e3d0a84c682e77366979b46ce16c138e16ee76b24ffcd25cd6dcca722",
+      "review_path": "验收样例/方案一-20261202/第2步-成片质检/原片逐帧复看/实体门牌复核.json",
+      "review_sha256": "fe9a2663c14f89260ca54c446ed66e5e403f58f6a62c083353f852c269587cc2"
+    },
+    {
+      "source_sha256": "de03d8b7cc2c94760d336f0067cf2b2038ef54011a2276200dab76c5edab3ca3",
+      "review_path": "验收样例/方案一-20261202/第2步-成片质检/四片隔离回归/旧片源画面复核/07-镜1-实体纹理复核.json",
+      "review_sha256": "8ec7d5085eb2aa0deb60e3f0ebc38eacb621d5c7d53f6bf52cf0b157c0fc280a"
+    },
+    {
+      "source_sha256": "f65c47e8f363375aef6f18c9f56db3e5c8d87bcd99e0dadbdf3bdca3f0f0b57f",
+      "review_path": "验收样例/方案一-20261202/第2步-成片质检/四片隔离回归/旧片源画面复核/07-镜4-实体纹理复核.json",
+      "review_sha256": "bcdbe5514ca4a064dcc36ab8fe702e9f5b23da09f2b971ad11b533e1a608ad6e"
+    },
+    {
+      "source_sha256": "181cf16f5505a0705d24bf2c0cf52610bcc703841f0fe79434672340282a941b",
+      "review_path": "验收样例/方案一-20261202/第2步-成片质检/四片隔离回归/旧片源画面复核/07-镜5-实体纹理复核.json",
+      "review_sha256": "ee6ec25c5fd61d13ef68fdd088a317b41576d6cd7f83b09d057cb1a0a50ee0ef"
+    },
+    {
+      "source_sha256": "707b558862eebad17bd156de34f441e4ce3f6bcba4ab94174c90c4e89739626b",
+      "review_path": "验收样例/方案一-20261202/第2步-成片质检/四片隔离回归/旧片源画面复核/01-镜1-实体纹理复核.json",
+      "review_sha256": "ea4d3d1f55cc8eaca19923dc8fb9377aeb1569dd0807ea97dd4679700f364d52"
+    },
+    {
+      "source_sha256": "7a49bd5581bdbd9fc4b1c6503959551c5f1c4a22652f80d8837b5a24a2764b42",
+      "review_path": "验收样例/方案一-20261202/第2步-成片质检/四片隔离回归/旧片源画面复核/01-镜2-实体纹理复核.json",
+      "review_sha256": "4fc4ae5166cc35c21cd24da86eb7869d6a9d448c51ca31eb9a1b364c0fd14ef0"
+    },
+    {
+      "source_sha256": "9caae44f3b50e47c2f537ead1d34c8a6a0058b8316d73a210bcf8194500a75b0",
+      "review_path": "验收样例/方案一-20261202/第2步-成片质检/四片隔离回归/旧片源画面复核/01-镜4-实体铭牌复核.json",
+      "review_sha256": "2ce23a90011d6fb64447f0085628a29b46438644cf9880a5089380aa3d366ff7"
+    },
+    {
+      "source_sha256": "91ee0728b9f65560fdf2b4779409122b0719a2c193fb86756a17e40c9c3701bd",
+      "review_path": "验收样例/方案一-20261202/第2步-成片质检/四片隔离回归/旧片源画面复核/01-镜6-实体纹理复核.json",
+      "review_sha256": "524602ea5a38688836662a998620920eb893b0412328870d15b7894036630054"
+    },
+    {
+      "source_sha256": "ef492b17372c54605f36cda42b7f56bebeeb873f9abc01a127a41b39a87db216",
+      "review_path": "验收样例/方案一-20261202/第2步-成片质检/四片隔离回归/旧片源画面复核/01-镜7-实体铭牌复核.json",
+      "review_sha256": "d18068d86df77bce8960d4174c54404a6f1dc34b93d740c9979f7a3f600dafbd"
+    },
+    {
+      "source_sha256": "8ea479ed5aa8ec0abab8519082a8810c68aeed848a56ae788d4cdaec8cc9c241",
+      "review_path": "验收样例/方案一-20261202/第2步-成片质检/四片隔离回归/旧片源画面复核/11-镜1-实体标识复核.json",
+      "review_sha256": "cab830c03523fac2545c8771f5908ed07cffe8f86b73a2ed5259d91bbc0008a9"
+    },
+    {
+      "source_sha256": "d75e1c3f4ff298650463df09ca37a838c3d71effccf8339b64d47ab21bc39bd6",
+      "review_path": "验收样例/方案一-20261202/第2步-成片质检/四片隔离回归/旧片源画面复核/11-镜2-实体标识复核.json",
+      "review_sha256": "c819d5a852b527b0ee42bcb94ff80d1d4384e1d0ab1bf97935e0eee8ad239537"
+    },
+    {
+      "source_sha256": "7abf35d6dd6bc0ed2101086c3b89d9259ed7d4bbacccdade19cf4151447af756",
+      "review_path": "验收样例/方案一-20261202/第2步-成片质检/四片隔离回归/旧片源画面复核/11-镜3-实体纹理复核.json",
+      "review_sha256": "80ff273eacdef401753f272cd66026dba5b228d92618593368ab2aeb20cd2242"
+    },
+    {
+      "source_sha256": "794ee8790aa176282dfe4d7e8d94b56438c55e33f3fa054dd3bbb1d7f0c1f8fd",
+      "review_path": "验收样例/方案一-20261202/第2步-成片质检/四片隔离回归/旧片源画面复核/11-镜4-实体标识复核.json",
+      "review_sha256": "330f5cb6e399a7b8d0ffefef5acc3ac86069358af719195a3ca09d73ba6b27ff"
+    },
+    {
+      "source_sha256": "09b9d0cf4c3a4223af0216ae94b00a9fdd03870f40845859d6ae70fbc5bc25fa",
+      "review_path": "本地素材实体区域复核/09b9d0cf4c3a4223af0216ae94b00a9fdd03870f40845859d6ae70fbc5bc25fa/实体图框.json",
+      "review_sha256": "cd2c1a95fb9f9b313f833c3adf51d5be9f2f2d66b78e0bc98137b3284a201c73"
+    },
+    {
+      "source_sha256": "f834faf77f71b8cca3c9ecb3059245575ff0ac77364405ecb58fd4b02f391eee",
+      "review_path": "本地素材实体区域复核\\0198de8a-precise\\shot-02-review.json",
+      "review_sha256": "38a7f68edea9ebdf0446683464713e0908eff062386f0e41371f3d38a5a1409b"
+    },
+    {
+      "source_sha256": "00b8eaefac7e461101708adc523fea7c6d8fcec5229028e6341143850081ee10",
+      "review_path": "验收样例\\第6步-硬胶囊换平台\\源镜OCR复核\\第5轮\\film\\00b8eaef-output-review.json",
+      "review_sha256": "34efb8d453d247685353669f3c30f203c0ac5e401fd2aaa7e0abf4d039b491ab"
+    },
+    {
+      "source_sha256": "26d810c0dcf676955975e765b70e4d8f933be91e34118e486a86305e1d35b873",
+      "review_path": "验收样例\\第6步-硬胶囊换平台\\源镜OCR复核\\shot-02\\实体区复核.json",
+      "review_sha256": "bf6958f00045ddb68e2fe8d74e4fe858760077deb95aada2899c96edde77e0cb"
+    },
+    {
+      "source_sha256": "c5e072f6670e2bfa2420419c57b6d1569670b06df6e7a90ebb5abd1ee68cdf9c",
+      "review_path": "验收样例\\第6步-硬胶囊换平台\\源镜OCR复核\\第5轮\\film\\c5e072f6-output-review.json",
+      "review_sha256": "715e3f7bce0bfeb8d9166465f6f13ec920b0d47cf4ecded2c73aa89f20760e64"
+    },
+    {
+      "source_sha256": "1ba4149555a03d54715a943d5ffc1c5c24d6070371e76d2d4294f59eaa989297",
+      "review_path": "验收样例\\第6步-硬胶囊换平台\\源镜OCR复核\\第5轮\\film\\physical-005.json",
+      "review_sha256": "c0dc143d738ef944a057cd89dea30d697bb520701262841de41df8c5dcc3e6c1"
+    },
+    {
+      "source_sha256": "886ddb35b9e94d3bdd260240d901db13e016820cc52c661b4c5f64d686b3b16b",
+      "review_path": "验收样例\\第6步-硬胶囊换平台\\源镜OCR复核\\shot-11\\实体区复核.json",
+      "review_sha256": "a5af76c27fc7f1f9153ac779a6afbc6d7a5ceca530ddba9dafcdc4b8037d7d04"
+    },
+    {
+      "source_sha256": "41bcd3c561daa0430ff74faab20ad7d01bfd79083be46c71c00eb2a8f56f499e",
+      "review_path": "验收样例\\第6步-硬胶囊换平台\\源镜OCR复核\\shot-08\\实体区复核.json",
+      "review_sha256": "61884ca40aaa12d0a075d400e23782be468c66da9f4441e1d738d0831e90acfb"
+    },
+    {
+      "source_sha256": "8402e512beebe3427ed930ef7b3c2d7453356f0d7792702bc4583167f0af5e78",
+      "review_path": "验收样例\\第6步-硬胶囊换平台\\源镜OCR复核\\shot-09\\实体区复核.json",
+      "review_sha256": "ced537c6531c756eb6ba2de9836982a74f47a6ea5f5dd478fe50703bd596beeb"
+    },
+    {
+      "source_sha256": "ee220bcb8a08e27b06e7719fc678454cf73f5fb2fcd03d418d0107507c1e97ec",
+      "review_path": "验收样例\\第6步-硬胶囊换平台\\源镜OCR复核\\第7轮\\film\\第7轮源实体区复核.json",
+      "review_sha256": "6cb604f8b91a6f173514f3788b859c085818af6350e33f31b76472d660264a42"
+    }
+  ],
+  "items": [
+    {
+      "sha256": "8c0fffb858597aba970dc8e0a773e99e71c097f841038662ddf2a5ef74cc26d7",
+      "classification": "burned_narration",
+      "verified_crop": [
+        0,
+        0,
+        720,
+        800
+      ],
+      "caption_regions": [
+        [
+          40,
+          810,
+          640,
+          170
+        ]
+      ],
+      "protected_regions": [],
+      "subject_regions": [
+        [
+          80,
+          220,
+          560,
+          520
+        ]
+      ],
+      "review_evidence": "2026-11-30 审看本段0.18、0.88、1.58秒：下方为原旁白字幕；上方保留软胶囊生产主体，抽样未见平台水印、来源标记或安全标识。仍须逐段复核，未经核实的字幕区域不得自动裁切。"
+    },
+    {
+      "sha256": "d8bb05e032d42bedbdd289342fa9c8da3b269f4654fdadab1c171fe8d1c569db",
+      "classification": "burned_narration",
+      "verified_clean_intervals": [
+        [
+          0.0,
+          1.3
+        ]
+      ],
+      "review_evidence": "0.1秒抽帧：先换下鞋字幕约1.4秒起；保守取0–1.30秒，鞋及门牌保留。"
+    },
+    {
+      "sha256": "ccddf3492fb012b35e520662387f4dbd8dec1218047d61f9de4702b2a33cb4b7",
+      "classification": "burned_narration",
+      "verified_clean_intervals": [
+        [
+          0.0,
+          1.7
+        ]
+      ],
+      "review_evidence": "0.1秒抽帧：女一更旁白字幕约1.8秒起；保守取0–1.70秒，人物及衣物保留。"
+    },
+    {
+      "sha256": "ee220bcb8a08e27b06e7719fc678454cf73f5fb2fcd03d418d0107507c1e97ec",
+      "classification": "burned_narration",
+      "verified_clean_intervals": [
+        [
+          3.4,
+          8.0
+        ],
+        [
+          9.8,
+          12.8
+        ]
+      ],
+      "review_evidence": "源字幕不在已核时间窗；额外裁切移除清洁用品标签与门牌，证据见裁切双OCR复核。",
+      "verified_crop": [
+        124,
+        126,
+        350,
+        620
+      ],
+      "crop_review_evidence_file": "F:\\codex\\矩阵制片\\内容生产数据\\验收样例\\第6步-硬胶囊换平台\\源镜OCR复核\\第5轮\\安全裁切\\裁切双OCR复核.json",
+      "crop_review_evidence_sha256": "a52fc826a9df20751dc31d9beb81f8840758e38ea97b8d2495699cea01e167b9"
+    },
+    {
+      "sha256": "9c05a43a156fdb22a89fc32d7e4504e181e8f15ef8b2dddc64ab22dba84c0fbc",
+      "classification": "burned_narration",
+      "verified_clean_intervals": [
+        [
+          0.0,
+          2.8
+        ]
+      ],
+      "review_evidence": "0–2.8秒着装画面抽帧未见原字幕；保留人物、工作服、鞋与场内标识。"
+    }
+  ]
+}

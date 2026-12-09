@@ -1,0 +1,293 @@
+{
+  "stage": "04 爆款对标库与结构模板",
+  "passed": true,
+  "checkedAt": "2026-11-28T04:21:01-05:00",
+  "version": "0.15.2.0",
+  "workflow": "桌面「爆款对标与仿写」的收件箱导入、自动分析、重复导入、结构时间轴修改保存和重开读回。",
+  "tests": {
+    "desktopPassed": 211,
+    "desktopFailed": 0,
+    "contentPassed": 23,
+    "contentFailed": 0
+  },
+  "offlineWindows": {
+    "installerCompiler": "Inno Setup 6.4.3",
+    "guestNetworking": false,
+    "media": [
+      {
+        "name": "MixCut-Setup-v0.15.2-win-x64.exe",
+        "size": 1914888,
+        "sha256": "ae6a3a0c44d702fbe4e74796c512549d116ff3d29efa1207c1a9160843e254f0"
+      },
+      {
+        "name": "MixCut-Setup-v0.15.2-win-x64-1.bin",
+        "size": 1498084608,
+        "sha256": "2b89dd09ff6392c835d14eb20d81143bc34f9ce7f621329d4e7a8c7723ddb0b2"
+      },
+      {
+        "name": "MixCut-Setup-v0.15.2-win-x64-2.bin",
+        "size": 768709858,
+        "sha256": "05fb93af8bb06eb11613143ffcb05542c4776c2140662da07ba105172a197c3a"
+      }
+    ],
+    "installedSha256ComparedAgainstPublish": true,
+    "desktopDllSha256": "cb64e4a3f7cc6774abcbcccdae8c25b5c46a0628e48c0f3e63222d6a0b1e4977",
+    "stage04PythonModulesMatched": 14,
+    "installedPythonHashes": {
+      "batches.py": "ac9e84e85ad66d7fd1a87d8f3dbd8aa47a3d6f9590c4c90b268eddcdedd45018",
+      "benchmark_template.py": "f2892f2ee7fb212c0cd9e662e17d1590b18828bbfa681b13c606d1b2f476fb8b",
+      "benchmark_vision.py": "81757518b127fd9326a6ca7d827e4e554d970ee51899b0341af94f57851af6dd",
+      "benchmarks.py": "4feba1398008d8be06a4cf60b26850c0d5d4c1bad5a6aa24614117142af18624",
+      "brand_studio.py": "abf1415c5b80aaebb69413563395af6c6b84917159293f6c4ee4e9c37bac0abe",
+      "downloads.py": "5aaef085a09b224d23820bd747a0a43ea1fe19fea578db6da92bd257012a5813",
+      "extract_link.py": "3f4f0ffb55f911ac53c53f43b7d2e7621d521381d8cb040e8d8f91bc40c53993",
+      "matching.py": "9fafa171ee9554a72289a7a00f5627a0c4d1219e31900b510e605ef3edb7d66e",
+      "model.py": "5196413b2099bd9de6ce8f7ff35aa83cbe4f3dce097145c66fb4b412ebfcefbb",
+      "render.py": "e3c1ff2ee2cd020ec9bfc3130427baf9f2c0337dcf383d2d7d6b7eadb8ee37ac",
+      "scripts.py": "04cbd884990972d2850b9ce452a78ab7dc2d642d1cd8f7049447bde8387c047c",
+      "setup_downloaders.py": "851bcfbce790db646f94a901951fc1745598563e37ba92982736680d8e13235d",
+      "store.py": "ecea85c060d30bf722d3b7d5f86128c6c3afc3253d7f90a6b62bff256fce9055",
+      "studio.py": "f7329052c5319732a63b35c4d0b64dee86e9bd1e8f7c7c347cd59986d2963802"
+    },
+    "schemaWheelSha256": "1c797122d0a86c5cace2e54bf4e819c36223b552017172f32c5c024a6b77e463",
+    "vcRuntimeSha256": "ae8d922b00cdd93e3ebecc37beb46c800f383ebdeb9f9e5b84e04a72428b6fb3",
+    "packageIncludesWhisperModelBytes": 1624555275,
+    "localTextModelProvisioning": "沙盒在本地另备文本模型。独立电脑需配置模型服务或提供本地模型权重。",
+    "mediaInstalledAndLaunched": true,
+    "uiUtc": "2026-11-28T09:20:14.6229722Z",
+    "savedTemplate": "验厂三问（分段复核）",
+    "hookEndBefore": 0.1,
+    "hookEndAfterReopen": 0.083,
+    "timeControlUsed": "界面自动化通过时间轴滑块修改分界，重开后读回。",
+    "reopenedSuccessfully": true,
+    "duplicateImportsSkipped": 3,
+    "samples": [
+      {
+        "style": "个人经历叙述",
+        "title": "进口保健品供应链｜从业者自述",
+        "sha256": "6108b0b6905c41c54f166c83aa8282b186a26996f18dfef34d00ff9c6ec2780b",
+        "durationSeconds": 62.533333,
+        "physicalShots": 1,
+        "semanticLabels": {
+          "产品方案": 1
+        },
+        "spokenCues": 41,
+        "transcriptSource": "已有字幕",
+        "visualMode": "文本",
+        "thumbnailVerified": true,
+        "name": "供应链逻辑拆解：市场痛点+路径验证",
+        "cueStyle": "待核实",
+        "hookEnds": 6.5,
+        "endingStarts": 58.5,
+        "endingType": "收束于行业判断，形成认知闭环",
+        "middleUnits": 4,
+        "stage04SchemaPassed": true
+      },
+      {
+        "style": "招商询盘",
+        "title": "小规模合作｜首单门槛与询盘",
+        "sha256": "c35c820cf677839d9bd8b26fa50797ad1ec3c18e026df73072f8ecd2f17f186d",
+        "durationSeconds": 25.912993,
+        "physicalShots": 3,
+        "semanticLabels": {
+          "噱头引入": 1,
+          "产品方案": 1,
+          "产品定位": 1
+        },
+        "spokenCues": 8,
+        "transcriptSource": "MixCut Whisper",
+        "visualMode": "文本",
+        "thumbnailVerified": true,
+        "name": "首单门槛与询盘",
+        "cueStyle": "待核实",
+        "hookEnds": 0.1,
+        "endingStarts": 8.966667,
+        "endingType": "直接行动引导",
+        "middleUnits": 1,
+        "stage04SchemaPassed": true
+      },
+      {
+        "style": "数字清单讲解",
+        "title": "功能性食品代工｜验厂三问",
+        "sha256": "901fbd416f76b6f5fd1c721e009ccb73735923831dc0fcbed9892551ea1f65b2",
+        "durationSeconds": 40.0,
+        "physicalShots": 12,
+        "semanticLabels": {
+          "噱头引入": 1,
+          "产品方案": 5,
+          "产品定位": 4,
+          "信任背书": 1,
+          "行动号召": 1
+        },
+        "spokenCues": 19,
+        "transcriptSource": "已有字幕",
+        "visualMode": "文本",
+        "thumbnailVerified": true,
+        "name": "验厂三问（分段复核）",
+        "cueStyle": "待核实",
+        "hookEnds": 0.083,
+        "endingStarts": 38,
+        "endingType": "直接行动引导",
+        "middleUnits": 10,
+        "stage04SchemaPassed": true
+      }
+    ],
+    "srtOrigins": [
+      {
+        "video": "A-供应链从业者.mp4",
+        "sha256": "6108b0b6905c41c54f166c83aa8282b186a26996f18dfef34d00ff9c6ec2780b",
+        "source": "precheck native MixCut Whisper; exported stored cues",
+        "srt": "A-供应链从业者.srt",
+        "cues": 41
+      },
+      {
+        "video": "B-首单门槛.mp4",
+        "sha256": "c35c820cf677839d9bd8b26fa50797ad1ec3c18e026df73072f8ecd2f17f186d",
+        "source": "native MixCut Whisper in final test",
+        "srt": null
+      },
+      {
+        "video": "C-验厂三问.mp4",
+        "sha256": "901fbd416f76b6f5fd1c721e009ccb73735923831dc0fcbed9892551ea1f65b2",
+        "source": "precheck native MixCut Whisper; exported stored cues",
+        "srt": "C-验厂三问.srt",
+        "cues": 19
+      }
+    ],
+    "candidateIsolation": {
+      "nativeVideosAfterReferenceImport": 0,
+      "nativeSegmentsAfterReferenceImport": 0,
+      "publishTasks": 0,
+      "renamedReferenceRejected": true,
+      "genuineOwnedControlReturned": true,
+      "benchmarkCandidateCount": 0
+    }
+  },
+  "workspace": {
+    "referenceCount": 6,
+    "schemaValidOnReopen": 6,
+    "ownedLibrary": {
+      "root": "E:\\共享文件夹",
+      "mediaFolder": "E:\\共享文件夹\\素材库",
+      "scanTime": "2026-11-28T03:30:55-05:00",
+      "counts": {
+        "video": 207,
+        "image": 9,
+        "audio": 27
+      },
+      "uniqueCounts": {
+        "video": 203,
+        "image": 9,
+        "audio": 27
+      },
+      "readErrors": [],
+      "supplementaryOpeningFiles": 20,
+      "candidateEntriesFromSharedFolder": 106,
+      "candidateGroups": {
+        "工艺": 60,
+        "细节": 16,
+        "结尾": 18,
+        "开头": 12
+      },
+      "registeredReferences": 6,
+      "referencesInCandidatePool": 0,
+      "ownedControl": {
+        "path": "E:\\共享文件夹\\素材库\\万物荟工厂\\工厂竖屏素材\\26.10.30\\分料.mov",
+        "sha256": "0cde94b22f46e878094ecaa47b4187c0e7d31063a73254cfda012cf9333e8901"
+      },
+      "report": "F:\\codex\\矩阵制片\\内容生产数据\\自有素材库存清单.md"
+    },
+    "automaticallyReanalyzed": [
+      {
+        "title": "功能性食品代工｜验厂三问",
+        "sha256": "901fbd416f76b6f5fd1c721e009ccb73735923831dc0fcbed9892551ea1f65b2",
+        "name": "验厂三问",
+        "duration": 40.0,
+        "physicalShots": 11,
+        "transcript": "已有字幕",
+        "cueCount": 19,
+        "visualSource": "本机关键帧描述",
+        "visualEvidenceShots": 11,
+        "automaticallyGenerated": true,
+        "reviewedAndSaved": false,
+        "originalFieldLeftBlank": false,
+        "hookEnd": 8.433,
+        "endingStart": 38.0,
+        "timingNormalization": false,
+        "revisionReadBack": 6
+      },
+      {
+        "title": "小成本做大健康品牌！源头代工厂，低门槛贴牌定制",
+        "sha256": "8b2843f25314f7089ad928e3c0c2a90a0002dba89a083affc2c64876da7c7e0b",
+        "name": "代工招商 · 从产线到发货",
+        "duration": 7.616009,
+        "physicalShots": 4,
+        "transcript": "疑似识别幻觉，待核实",
+        "cueCount": 0,
+        "visualSource": "本机关键帧描述",
+        "visualEvidenceShots": 4,
+        "automaticallyGenerated": true,
+        "reviewedAndSaved": true,
+        "originalFieldLeftBlank": true,
+        "hookEnd": 2.533333,
+        "endingStart": 6.466667,
+        "timingNormalization": false,
+        "revisionReadBack": 4
+      },
+      {
+        "title": "工厂沉浸式生产，跨境保健品OEM/ODM",
+        "sha256": "a09c178b52fbfe71eda6521068b0e870f84be05a1f0d13982fd46e86393b4cd9",
+        "name": "生产线实拍 · 顺着工序看灌装",
+        "duration": 21.548163,
+        "physicalShots": 8,
+        "transcript": "疑似识别幻觉，待核实",
+        "cueCount": 0,
+        "visualSource": "本机关键帧描述",
+        "visualEvidenceShots": 8,
+        "automaticallyGenerated": true,
+        "reviewedAndSaved": true,
+        "originalFieldLeftBlank": true,
+        "hookEnd": 2.2,
+        "endingStart": 17.233333,
+        "timingNormalization": true,
+        "revisionReadBack": 4
+      }
+    ],
+    "taskStatesBeforeAndAfter": {
+      "published": 3
+    }
+  },
+  "equipment": {
+    "keyBinariesSha256": {
+      "ffmpeg.exe": "ed8f66cb877087a96f5bbb40a2944f0e764f2ad8870d5cb647360d912e62bc07",
+      "whisper-cli.exe": "b7c6dc2e999a80bc2d23cd4c76701211f392ae55d5cabdf0d45eb2ca4faf09af",
+      "whisper.dll": "bbeceed370799687a363244edc583bac3dc5d472f5bd14691a26f22c7e710bb8",
+      "llama-server.exe": "b2af81b9d62043b7f0e13bfe54fb01236efd211ca0112fffceb6440b929de3f0",
+      "Qwen3-4B-Instruct-2507-Q4_K_M.gguf": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597"
+    },
+    "visionWeights": {
+      "source": "https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct-GGUF",
+      "license": "Apache-2.0",
+      "revision": "52d6c8ffea26cc873ac5ad116f8631268d7eb503",
+      "ggufSha256": "089d75c52f4b7ffc56ba998ffc50aae89fcafc755f9e7208aacca281dca6c2ae",
+      "projectionSha256": "f9a68fabba69c3b81e153367b2c7521030b0fa8bb0de400c9599c8e6725f9c82"
+    },
+    "visionWeightDelivery": "本机工作区可选组件，安装介质不含 Qwen 文本及视觉权重。",
+    "localVisionTrialsSeconds": [
+      18.03,
+      17.84
+    ],
+    "nativeImageTransportTest": {
+      "localRecipient": "SmolVLM-256M-Instruct-Q8_0",
+      "bytes": 22749,
+      "decodedAnswerReceived": true
+    },
+    "cloudProviderTests": "Claude 与兼容接口覆盖图片请求格式；本次真实推理使用本地模型。"
+  },
+  "qualityNotes": [
+    "抖音、小红书两条实际分享视频的音轨通过 FFmpeg 解码后，用 faster-whisper 的 Silero VAD v6 检查均未检出语音；40 秒口播对照检出 7 段。该检查是此次独立验收证据。",
+    "两条视频自动生成模板后逐镜复核并保存。抖音补上四镜一直可见的底部到厂邀约，小红书依八个关键帧校正工序、字幕与出镜；两条原文栏均为空，保留误识别诊断。",
+    "模板优先抽象口号、数字和来源品牌，来源摘录继续显示在原文栏。孤立出现的品牌名及专业术语的听写仍需复核。",
+    "输出依实测时长校验并保存。分界、字幕样式、人员出镜和邀约的含义仍可由运营在结构模板页复核。"
+  ]
+}

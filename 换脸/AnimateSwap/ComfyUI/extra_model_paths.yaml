@@ -1,0 +1,14 @@
+# AnimateSwap: standalone Wan2.2-Animate person-replacement workspace (split from MixCut on 2026-12-02).
+# Models live in D:/AnimateSwap/models so a ComfyUI reinstall keeps them.
+animateswap:
+    base_path: D:/AnimateSwap/models
+    is_default: true
+    diffusion_models: diffusion_models
+    text_encoders: text_encoders
+    clip: text_encoders
+    vae: vae
+    clip_vision: clip_vision
+    loras: loras
+    sam2: sam2
+    detection: detection
+    checkpoints: checkpoints

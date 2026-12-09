@@ -1,0 +1,342 @@
+<UserControl x:Class="MixCut.Views.ContentProductionView" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <!-- 版式参照飞书：浅灰底、白色圆角卡片分区，卡片标题 + 灰色说明，主操作用蓝色主按钮，其余用描边按钮。 -->
+  <UserControl.Resources>
+    <Style TargetType="Button" BasedOn="{StaticResource SecondaryButtonStyle}">
+      <Setter Property="Margin" Value="0,4,8,4"/><Setter Property="Padding" Value="12,5"/>
+    </Style>
+    <Style x:Key="Primary" TargetType="Button" BasedOn="{StaticResource PrimaryButtonStyle}">
+      <Setter Property="Margin" Value="0,4,8,4"/><Setter Property="Padding" Value="16,6"/>
+    </Style>
+    <Style x:Key="Danger" TargetType="Button" BasedOn="{StaticResource DangerButtonStyle}">
+      <Setter Property="Margin" Value="0,4,8,4"/><Setter Property="Padding" Value="12,5"/>
+    </Style>
+    <Style x:Key="Ghost" TargetType="Button" BasedOn="{StaticResource GhostButtonStyle}">
+      <Setter Property="Margin" Value="0,4,4,4"/>
+    </Style>
+    <!-- 流程计数：灰底胶囊标签 -->
+    <Style x:Key="ChipButton" TargetType="Button">
+      <Setter Property="Background" Value="{StaticResource BgTertiaryBrush}"/>
+      <Setter Property="Foreground" Value="{StaticResource TextSecondaryBrush}"/>
+      <Setter Property="FontSize" Value="12"/><Setter Property="Cursor" Value="Hand"/>
+      <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="Button">
+        <Border x:Name="bd" Background="{TemplateBinding Background}" CornerRadius="11" Padding="10,3">
+          <ContentPresenter VerticalAlignment="Center"/></Border>
+        <ControlTemplate.Triggers><Trigger Property="IsMouseOver" Value="True">
+          <Setter TargetName="bd" Property="Background" Value="{StaticResource AccentBlueLightBrush}"/>
+          <Setter Property="Foreground" Value="{StaticResource AccentBlueBrush}"/></Trigger></ControlTemplate.Triggers>
+      </ControlTemplate></Setter.Value></Setter>
+    </Style>
+    <Style TargetType="TextBox"><Setter Property="Padding" Value="6,4"/><Setter Property="Margin" Value="0,0,0,8"/>
+      <Setter Property="VerticalScrollBarVisibility" Value="Auto"/><Setter Property="TextWrapping" Value="Wrap"/></Style>
+    <Style TargetType="ComboBox" BasedOn="{StaticResource {x:Type ComboBox}}"><Setter Property="VerticalAlignment" Value="Center"/></Style>
+    <Style TargetType="CheckBox" BasedOn="{StaticResource {x:Type CheckBox}}"><Setter Property="VerticalAlignment" Value="Center"/><Setter Property="Margin" Value="0,0,16,0"/></Style>
+    <Style x:Key="Card" TargetType="Border" BasedOn="{StaticResource CardBorderStyle}">
+      <Setter Property="Padding" Value="18,14"/><Setter Property="Margin" Value="0,0,0,12"/><Setter Property="BorderBrush" Value="{StaticResource BorderSubtleBrush}"/>
+    </Style>
+    <Style x:Key="CardTitle" TargetType="TextBlock"><Setter Property="FontSize" Value="15"/><Setter Property="FontWeight" Value="SemiBold"/>
+      <Setter Property="Foreground" Value="{StaticResource TextPrimaryBrush}"/><Setter Property="Margin" Value="0,0,0,4"/></Style>
+    <Style x:Key="Hint" TargetType="TextBlock"><Setter Property="FontSize" Value="12"/><Setter Property="Foreground" Value="{StaticResource TextTertiaryBrush}"/>
+      <Setter Property="TextWrapping" Value="Wrap"/><Setter Property="Margin" Value="0,0,0,10"/></Style>
+    <Style x:Key="Label" TargetType="TextBlock"><Setter Property="FontSize" Value="13"/><Setter Property="Foreground" Value="{StaticResource TextSecondaryBrush}"/>
+      <Setter Property="TextWrapping" Value="Wrap"/><Setter Property="Margin" Value="0,4,0,4"/></Style>
+    <Style x:Key="InlineLabel" TargetType="TextBlock" BasedOn="{StaticResource Label}"><Setter Property="VerticalAlignment" Value="Center"/><Setter Property="Margin" Value="0,0,8,0"/></Style>
+    <Style x:Key="Info" TargetType="TextBlock"><Setter Property="FontSize" Value="13"/><Setter Property="Foreground" Value="{StaticResource TextSecondaryBrush}"/>
+      <Setter Property="TextWrapping" Value="Wrap"/><Setter Property="Margin" Value="0,2,0,6"/></Style>
+    <Style x:Key="Heading" TargetType="TextBlock" BasedOn="{StaticResource CardTitle}"/>
+    <Style x:Key="Divider" TargetType="Border"><Setter Property="Height" Value="1"/><Setter Property="Background" Value="{StaticResource BorderSubtleBrush}"/><Setter Property="Margin" Value="0,10"/></Style>
+    <DataTemplate x:Key="DraftCard"><StackPanel Margin="4,6">
+      <TextBlock Text="{Binding Name}" FontWeight="SemiBold" TextWrapping="Wrap" Foreground="{StaticResource TextPrimaryBrush}"/>
+      <TextBlock Text="{Binding Detail}" Foreground="{Binding Color}" FontSize="12" TextWrapping="Wrap" Margin="0,2,0,0"/>
+    </StackPanel></DataTemplate>
+  </UserControl.Resources>
+  <DockPanel Background="{StaticResource BgSecondaryBrush}">
+    <!-- 页头 -->
+    <StackPanel DockPanel.Dock="Top" Margin="20,16,20,0">
+      <DockPanel Margin="0,0,0,12">
+        <StackPanel x:Name="HeaderActions" DockPanel.Dock="Right" Orientation="Horizontal" VerticalAlignment="Center">
+          <Button Content="检查同步" Click="CheckProductionSyncClick"/>
+          <Button Content="配乐管理" Click="MusicLibraryClick" Margin="0,4,0,4"/>
+        </StackPanel>
+        <TextBlock x:Name="ContentHeading" Text="爆款对标与仿写" FontSize="22" FontWeight="SemiBold" Foreground="{StaticResource TextPrimaryBrush}" VerticalAlignment="Center"/>
+      </DockPanel>
+      <!-- 生产概况：流程计数、自动化开关、成片声音 -->
+      <Border x:Name="OverviewCard" Style="{StaticResource Card}">
+        <StackPanel>
+          <StackPanel x:Name="PipelinePanel">
+            <DockPanel Margin="0,0,0,4"><TextBlock Text="混剪" Width="44" Style="{StaticResource InlineLabel}" FontWeight="SemiBold"/>
+              <WrapPanel x:Name="FactoryStages"><WrapPanel.Resources><Style TargetType="Button" BasedOn="{StaticResource ChipButton}"/></WrapPanel.Resources></WrapPanel></DockPanel>
+            <DockPanel Margin="0,0,0,4"><TextBlock Text="科普" Width="44" Style="{StaticResource InlineLabel}" FontWeight="SemiBold"/>
+              <WrapPanel x:Name="ScienceStages"><WrapPanel.Resources><Style TargetType="Button" BasedOn="{StaticResource ChipButton}"/></WrapPanel.Resources></WrapPanel></DockPanel>
+          </StackPanel>
+          <Border x:Name="PipelineDivider" Style="{StaticResource Divider}" Margin="0,6"/>
+          <WrapPanel>
+            <WrapPanel x:Name="PipelineSwitches" Margin="0,0,24,0">
+              <CheckBox x:Name="AutoProduce" Content="自动出片" Click="PipelineToggleClick"/>
+              <CheckBox x:Name="AutoPublish" Content="自动发布" Click="PipelineToggleClick"/>
+              <Button x:Name="PipelinePause" Content="暂停两项" Click="PipelinePauseClick"/>
+              <Button x:Name="MaterialVerifyButton" Content="抖音要验证" Visibility="Collapsed" Click="MaterialVerifyClick" Style="{StaticResource Danger}"/>
+              <TextBlock x:Name="PipelineSummary" Style="{StaticResource InlineLabel}" Margin="4,0"/>
+            </WrapPanel>
+            <WrapPanel x:Name="AudioControls">
+              <CheckBox x:Name="FilmMusic" Content="成片加配乐" Click="FilmMusicClick"/>
+              <CheckBox x:Name="FilmEffects" Content="特效音：有" Click="FilmEffectsClick"/>
+              <ItemsControl x:Name="VoicePreviews" VerticalAlignment="Center">
+                <ItemsControl.ItemsPanel><ItemsPanelTemplate><WrapPanel/></ItemsPanelTemplate></ItemsControl.ItemsPanel>
+                <ItemsControl.ItemTemplate><DataTemplate>
+                  <Button Content="{Binding Name}" Tag="{Binding Id}" Click="PreviewVoiceClick"/>
+                </DataTemplate></ItemsControl.ItemTemplate>
+              </ItemsControl>
+              <TextBlock x:Name="VoiceError" Style="{StaticResource InlineLabel}" Foreground="{StaticResource DangerRedBrush}"/>
+            </WrapPanel>
+          </WrapPanel>
+        </StackPanel>
+      </Border>
+      <!-- 当前对标与筛选 -->
+      <Border x:Name="ReferencePicker" Style="{StaticResource Card}" Padding="18,10">
+        <Grid>
+          <Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*" MinWidth="200"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+          <TextBlock Text="当前对标" Style="{StaticResource InlineLabel}" FontWeight="SemiBold"/>
+          <ComboBox x:Name="Library" Grid.Column="1" SelectionChanged="LibraryChanged">
+            <ComboBox.ItemTemplate><DataTemplate><StackPanel Orientation="Horizontal">
+              <Image Source="{Binding Thumbnail}" Width="26" Height="28" Margin="0,0,8,0"/>
+              <TextBlock Text="{Binding Name}" VerticalAlignment="Center"/>
+            </StackPanel></DataTemplate></ComboBox.ItemTemplate>
+          </ComboBox>
+          <StackPanel Grid.Column="2" Orientation="Horizontal" Margin="12,0,0,0" VerticalAlignment="Center">
+            <TextBlock Text="来源" Style="{StaticResource InlineLabel}"/>
+            <ComboBox x:Name="SubmissionSourceFilter" Width="90" Margin="0,0,8,0" SelectedIndex="0"><ComboBoxItem Content="全部" Tag=""/><ComboBoxItem Content="MixCut" Tag="MixCut"/><ComboBoxItem Content="同事" Tag="同事"/></ComboBox>
+            <TextBox x:Name="SubmitterFilter" Width="120" Margin="0,0,8,0" ToolTip="提交人：姓名或 Open ID" VerticalAlignment="Center"/>
+            <Button Content="筛选" Click="SubmissionFilterClick"/>
+            <Button Content="刷新" Click="RefreshClick" Margin="0,4,0,4"/>
+          </StackPanel>
+        </Grid>
+      </Border>
+    </StackPanel>
+    <!-- 底部状态栏 -->
+    <Border DockPanel.Dock="Bottom" Background="{StaticResource BgPrimaryBrush}" BorderBrush="{StaticResource BorderSubtleBrush}" BorderThickness="0,1,0,0" Padding="20,6">
+      <DockPanel>
+        <Button x:Name="Stop" DockPanel.Dock="Right" Content="取消操作" IsEnabled="False" Click="StopClick" Margin="8,0,0,0"/>
+        <TextBox x:Name="Status" AutomationProperties.AutomationId="ContentStatus" IsReadOnly="True" BorderThickness="0" Background="Transparent" MaxHeight="54" Margin="0" Padding="0,4" Foreground="{StaticResource TextSecondaryBrush}" VerticalAlignment="Center" Text="就绪"/>
+      </DockPanel>
+    </Border>
+    <TabControl x:Name="Tabs" Margin="20,0,20,0" SelectionChanged="ContentTabChanged">
+      <TabItem x:Name="CreativeLibraryTab" Header="全部原文与变体" Visibility="Collapsed" AutomationProperties.AutomationId="CreativeLibraryTab">
+        <DockPanel Margin="0,12,0,0">
+          <Border DockPanel.Dock="Top" Style="{StaticResource Card}"><StackPanel>
+            <TextBlock Text="全部对标原文与变体" Style="{StaticResource CardTitle}"/>
+            <TextBlock Text="按来源查看完整原文和已保存的变体。缺原文或片型未确认的来源需先逐条核对；已有变体不会被批量生成覆盖。" Style="{StaticResource Hint}"/>
+            <WrapPanel><Button Content="刷新全部" Click="RefreshCreativeLibraryClick"/><Button Content="提取缺失原文" AutomationProperties.AutomationId="CreativeTranscribe" Click="CreativeTranscribeClick"/><Button x:Name="CreativeBatch" Content="为未生成来源逐条裂变" Style="{StaticResource Primary}" Click="CreativeBatchClick"/><TextBlock Text="每条生成" Style="{StaticResource InlineLabel}"/><ComboBox x:Name="CreativeCount" Width="55" Margin="0,0,6,0" SelectedIndex="2"><ComboBoxItem Content="1"/><ComboBoxItem Content="2"/><ComboBoxItem Content="3"/><ComboBoxItem Content="4"/><ComboBoxItem Content="5"/></ComboBox><TextBlock Text="稿" Style="{StaticResource InlineLabel}"/></WrapPanel>
+            <WrapPanel Margin="0,4,0,0"><TextBlock Text="稿件状态" Style="{StaticResource InlineLabel}"/><ComboBox x:Name="CreativeFilter" AutomationProperties.AutomationId="CreativeFilter" Width="145" Margin="0,0,16,0" SelectedIndex="0" SelectionChanged="CreativeFilterChanged"><ComboBoxItem Content="全部来源" Tag="all"/><ComboBoxItem Content="通过" Tag="pass"/><ComboBoxItem Content="提醒需检查" Tag="warn"/><ComboBoxItem Content="禁止制作" Tag="block"/><ComboBoxItem Content="未审核 / 需复审" Tag="pending"/><ComboBoxItem Content="用户认可稿" Tag="curated"/></ComboBox><TextBlock Text="来源" Style="{StaticResource InlineLabel}"/><ComboBox x:Name="CreativeSourceFilter" AutomationProperties.AutomationId="CreativeSourceFilter" Width="280" DisplayMemberPath="Name" SelectedValuePath="Id" SelectionChanged="CreativeFilterChanged"/></WrapPanel>
+            <TextBlock x:Name="CreativeSummary" AutomationProperties.AutomationId="CreativeSummary" Style="{StaticResource Info}" Margin="0,8,0,0"/>
+            <TextBox x:Name="CreativeBatchReport" AutomationProperties.AutomationId="CreativeBatchReport" IsReadOnly="True" AcceptsReturn="True" MaxHeight="120" Visibility="Collapsed"/>
+          </StackPanel></Border>
+          <ScrollViewer VerticalScrollBarVisibility="Auto"><ItemsControl x:Name="CreativeSources" AutomationProperties.AutomationId="CreativeSources"><ItemsControl.ItemTemplate><DataTemplate>
+            <Border Style="{StaticResource Card}"><StackPanel>
+              <TextBlock Text="{Binding Name}" Style="{StaticResource CardTitle}" TextWrapping="Wrap"/>
+              <TextBlock Text="{Binding Status}" Style="{StaticResource Info}"/>
+              <TextBlock Text="原文" Style="{StaticResource Label}" FontWeight="SemiBold"/><TextBlock Text="{Binding Source}" TextWrapping="Wrap"/>
+              <TextBlock Text="变体文案" Style="{StaticResource Label}" FontWeight="SemiBold" Margin="0,10,0,4"/>
+              <TextBlock Text="{Binding EmptyMessage}" Style="{StaticResource Info}"/>
+              <ItemsControl ItemsSource="{Binding Drafts}"><ItemsControl.ItemTemplate><DataTemplate><Border Background="{StaticResource BgSecondaryBrush}" CornerRadius="6" Padding="12,10" Margin="0,4"><StackPanel>
+                <TextBlock Text="{Binding Text}" TextWrapping="Wrap"/>
+                <WrapPanel Margin="0,4,0,0"><Button Content="{Binding Action}" Tag="{Binding}" Click="OpenCreativeDraftClick"/><Button Content="打开本地示意预览" Tag="{Binding PreviewPath}" Visibility="{Binding PreviewVisibility}" Click="OpenCreativePreviewClick"/></WrapPanel>
+              </StackPanel></Border></DataTemplate></ItemsControl.ItemTemplate></ItemsControl>
+              <TextBlock Text="{Binding History}" Style="{StaticResource Info}"/>
+              <WrapPanel><Button Content="打开此来源编辑" Tag="{Binding Id}" Click="OpenCreativeSourceClick"/><Button Content="查看画面文字候选" Tag="{Binding Id}" Click="CreativeOcrClick"/></WrapPanel>
+            </StackPanel></Border>
+          </DataTemplate></ItemsControl.ItemTemplate></ItemsControl></ScrollViewer>
+        </DockPanel>
+      </TabItem>
+      <TabItem x:Name="ReferenceTab" Header="爆款对标"><ScrollViewer VerticalScrollBarVisibility="Auto" AllowDrop="True" Drop="DropFiles"><StackPanel Margin="0,12,0,0">
+        <Border Style="{StaticResource Card}"><StackPanel>
+          <TextBlock Text="从链接获取" Style="{StaticResource CardTitle}"/>
+          <TextBlock Text="粘贴抖音或小红书的作品分享文字，可一次粘贴多条。" Style="{StaticResource Hint}"/>
+          <TextBox x:Name="Links" AcceptsReturn="True" MinHeight="60"/>
+          <WrapPanel><Button Content="获取并分析链接" Style="{StaticResource Primary}" Click="FetchClick"/>
+            <Button Content="小红书下载专用账号登录" Tag="小红书" Click="LoginClick"/></WrapPanel>
+        </StackPanel></Border>
+        <Border Style="{StaticResource Card}"><StackPanel>
+          <TextBlock Text="导入本地对标视频" Style="{StaticResource CardTitle}"/>
+          <TextBlock Text="视频号请将手动下载的作品放入收件箱。也可以直接把视频文件拖到这一页。" Style="{StaticResource Hint}"/>
+          <WrapPanel><TextBlock Text="平台" Style="{StaticResource InlineLabel}"/><ComboBox x:Name="Platform" Width="100" Margin="0,0,16,0" IsEditable="True"/>
+            <TextBlock Text="点赞数" Style="{StaticResource InlineLabel}"/><TextBox x:Name="Likes" Width="75" Margin="0,0,16,0" VerticalAlignment="Center"/>
+            <TextBlock Text="来源链接" Style="{StaticResource InlineLabel}"/><TextBox x:Name="Source" Width="220" Margin="0" VerticalAlignment="Center"/></WrapPanel>
+          <Border BorderBrush="{StaticResource BorderPrimaryBrush}" BorderThickness="1" CornerRadius="6" Padding="12,8" Margin="0,10,0,0" Background="{StaticResource BgSecondaryBrush}">
+            <WrapPanel><Button Content="选择视频" Style="{StaticResource Primary}" Click="FilesClick"/><Button Content="从文件夹导入" Click="FolderClick"/>
+              <Button Content="打开收件箱" Click="InboxClick"/><Button x:Name="ImportBenchmarkInbox" Content="导入收件箱" Click="ImportInboxClick"/></WrapPanel></Border>
+        </StackPanel></Border>
+        <Border Style="{StaticResource Card}"><StackPanel>
+          <TextBlock Text="当前对标" Style="{StaticResource CardTitle}"/>
+          <DockPanel Margin="0,6,0,0"><Border DockPanel.Dock="Left" CornerRadius="6" ClipToBounds="True" Margin="0,0,14,0"><Image x:Name="Thumbnail" Width="78" Height="105"/></Border>
+            <StackPanel><TextBlock x:Name="ReferenceInfo" Style="{StaticResource Info}"/><WrapPanel><Button Content="预览原片" Click="PreviewClick"/>
+              <Button Content="提取结构模板" Style="{StaticResource Primary}" Click="ExtractClick"/><Button Content="使用已有 SRT 提取" Click="ExtractSrtClick"/></WrapPanel></StackPanel></DockPanel>
+          <TextBox x:Name="ImportResults" IsReadOnly="True" MaxHeight="180" AcceptsReturn="True" Margin="0,10,0,0"/>
+        </StackPanel></Border>
+      </StackPanel></ScrollViewer></TabItem>
+      <TabItem x:Name="MaterialTab" Header="补素材"><ScrollViewer VerticalScrollBarVisibility="Auto"><StackPanel Margin="0,12,0,0">
+        <Border x:Name="MaterialInput" Style="{StaticResource Card}"><StackPanel>
+          <TextBlock Text="补工厂素材" Style="{StaticResource CardTitle}"/>
+          <TextBlock Text="按关键词搜索抖音，搜到的作品全部下载（已下载过的按原片指纹跳过），也可以直接粘贴分享链接。下载后自动去重、拆镜，再回到选镜。出片或换人片占用显卡时，补素材排在后面；遇到抖音验证会停下提醒。" Style="{StaticResource Hint}"/>
+          <TextBlock Text="关键词（空格、逗号或换行分开）" Style="{StaticResource Label}"/>
+          <TextBox x:Name="MaterialKeywords" ToolTip="输入关键词，以空格、逗号或换行分开"/>
+          <TextBlock Text="抖音分享链接（可一次粘贴多条）" Style="{StaticResource Label}"/>
+          <TextBox x:Name="MaterialLinks" AcceptsReturn="True" MinHeight="60" ToolTip="可一次粘贴多条抖音分享链接"/>
+          <WrapPanel>
+            <Button Content="开始补素材" Style="{StaticResource Primary}" Click="MaterialInputClick"/>
+            <Button Content="按关键词文档补素材" Click="MaterialDocumentClick"/>
+          </WrapPanel>
+        </StackPanel></Border>
+      </StackPanel></ScrollViewer></TabItem>
+      <TabItem x:Name="StructureTab" Header="结构模板"><ScrollViewer VerticalScrollBarVisibility="Auto"><StackPanel Margin="0,12,0,0">
+        <Border Style="{StaticResource Card}"><StackPanel>
+          <TextBlock Text="模板名称" Style="{StaticResource Label}"/><TextBox x:Name="TemplateName"/>
+          <TextBlock x:Name="BoundaryLabel" FontWeight="SemiBold" Margin="0,4,0,0"/>
+          <Grid x:Name="TimelineBar" Height="22" Margin="0,6"><Grid.ColumnDefinitions><ColumnDefinition x:Name="HookWidth"/><ColumnDefinition x:Name="MiddleWidth"/><ColumnDefinition x:Name="EndingWidth"/></Grid.ColumnDefinitions>
+            <Border Background="#22695D" CornerRadius="4,0,0,4"/><Border Grid.Column="1" Background="#526F9A"/><Border Grid.Column="2" Background="#A76A37" CornerRadius="0,4,4,0"/>
+            <Thumb x:Name="HookBoundary" HorizontalAlignment="Right" Width="8" Cursor="SizeWE" DragDelta="DragBoundary" ToolTip="拖动钩子结束位置"/>
+            <Thumb x:Name="EndingBoundary" Grid.Column="1" HorizontalAlignment="Right" Width="8" Cursor="SizeWE" DragDelta="DragBoundary" ToolTip="拖动结尾开始位置"/></Grid>
+          <TextBlock Text="钩子结束" Style="{StaticResource Label}"/><Slider x:Name="HookEnd" ValueChanged="BoundaryChanged"/>
+          <TextBlock Text="结尾开始" Style="{StaticResource Label}"/><Slider x:Name="EndingStart" ValueChanged="BoundaryChanged"/>
+        </StackPanel></Border>
+        <Border Style="{StaticResource Card}"><StackPanel>
+          <TextBlock Text="钩子手法" Style="{StaticResource Label}"/><TextBox x:Name="HookPattern"/>
+          <TextBlock Text="中段卖点单元，每行填写「作用 | 画面类型 | 话术手法 | 时长权重」" Style="{StaticResource Label}"/><TextBox x:Name="Units" AcceptsReturn="True" MinHeight="60"/>
+          <TextBlock Text="结尾引导手法" Style="{StaticResource Label}"/><TextBox x:Name="EndingPattern"/>
+          <TextBlock x:Name="EvidenceSource" Style="{StaticResource Info}"/><TextBlock Text="字幕风格" Style="{StaticResource Label}"/><TextBox x:Name="Rhythm"/>
+          <CheckBox x:Name="Presenter" IsThreeState="True" Content="有真人出镜（半选表示待核实）" Margin="0,0,0,8"/>
+          <TextBlock Text="结构摘要" Style="{StaticResource Label}"/><TextBox x:Name="Summary" AcceptsReturn="True"/>
+          <TextBlock Text="三段原文" Style="{StaticResource Label}"/><TextBox x:Name="Original" IsReadOnly="True" MaxHeight="120" AcceptsReturn="True"/>
+          <WrapPanel><Button x:Name="SaveBenchmarkTemplate" Content="保存校正" Style="{StaticResource Primary}" Click="SaveTemplateClick"/></WrapPanel>
+          <Expander Header="逐镜头分类与原文" Margin="0,8,0,0"><TextBox x:Name="ShotEvidence" IsReadOnly="True" AcceptsReturn="True" MaxHeight="190"/></Expander>
+        </StackPanel></Border>
+      </StackPanel></ScrollViewer></TabItem>
+      <TabItem x:Name="CreativeEditorTab" Header="文案"><ScrollViewer VerticalScrollBarVisibility="Auto"><StackPanel Margin="0,12,0,0">
+        <Border Style="{StaticResource Card}"><StackPanel>
+          <TextBlock Text="原文与环节" Style="{StaticResource CardTitle}"/>
+          <TextBlock Text="按文案技能提取对标原文、判断环节并生成不同角度的待审批口播。" Style="{StaticResource Hint}"/>
+          <WrapPanel>
+            <TextBlock Text="跨境环节" Style="{StaticResource InlineLabel}"/><ComboBox x:Name="V2Stage" Width="180" Margin="0,0,8,0" SelectedValuePath="Tag"/><Button Content="保存环节" Click="V2StageClick" Margin="0,4,24,4"/>
+            <TextBlock Text="片型" Style="{StaticResource InlineLabel}"/><ComboBox x:Name="V2Kind" Width="170" Margin="0,0,16,0" SelectedIndex="0"><ComboBoxItem Content="自动识别" Tag="auto"/><ComboBoxItem Content="真人口播" Tag="spoken"/><ComboBoxItem Content="无口播，字幕叙述" Tag="subtitles"/><ComboBoxItem Content="纯空镜 / 固定标题" Tag="fixed"/></ComboBox>
+            <TextBlock Text="变体数" Style="{StaticResource InlineLabel}"/><ComboBox x:Name="V2Count" Width="55" SelectedIndex="2"><ComboBoxItem Content="1"/><ComboBoxItem Content="2"/><ComboBoxItem Content="3"/><ComboBoxItem Content="4"/><ComboBoxItem Content="5"/></ComboBox>
+          </WrapPanel>
+          <TextBlock x:Name="V2Detection" Style="{StaticResource Info}" Margin="0,8,0,6"/>
+          <DockPanel><Button DockPanel.Dock="Right" Content="重新提取 Whisper 口播" Click="V2TranscribeClick" Margin="8,0,0,4"/>
+            <TextBlock Text="识别文本（与下方画面字幕或人工原文对照）" Style="{StaticResource Label}" VerticalAlignment="Center"/></DockPanel>
+          <TextBox x:Name="V2Transcript" IsReadOnly="True" AcceptsReturn="True" MinHeight="60" Background="{StaticResource BgSecondaryBrush}"/>
+          <TextBlock Text="核对后的原文（可粘贴画面字幕或修正识别结果）" Style="{StaticResource Label}"/><TextBox x:Name="V2Source" AcceptsReturn="True" MinHeight="100"/>
+          <WrapPanel><CheckBox x:Name="V2SourceConfirmed" Content="我已逐字对照原片核对这段原文"/><Button Content="保存已核对的画面文字" Click="SaveScreenTextClick"/><Button Content="标记为纯画面" Click="MarkSilentClick"/></WrapPanel>
+          <Border Style="{StaticResource Divider}"/>
+          <WrapPanel><Button Content="生成文案并复审" Style="{StaticResource Primary}" Click="V2GenerateClick"/></WrapPanel>
+        </StackPanel></Border>
+        <Border Style="{StaticResource Card}"><StackPanel>
+          <TextBlock Text="选择稿件" Style="{StaticResource CardTitle}"/><TextBlock Text="选择稿件后可编辑、通过、驳回或重写。" Style="{StaticResource Hint}"/>
+          <ListBox x:Name="V2Variants" Height="250" ItemTemplate="{StaticResource DraftCard}" SelectionChanged="V2Changed"/>
+          <WrapPanel Margin="0,8,0,0"><Button x:Name="FeishuPushSelected" Content="将选中工厂口播送飞书" Style="{StaticResource Primary}" Click="FeishuPushClick"/><Button x:Name="FeishuPushMultiple" Content="勾选多篇工厂口播送飞书" Click="FeishuChoosePendingClick"/><Button x:Name="FeishuSubmitDraft" Visibility="Collapsed" Content="编写或导入工厂口播" Click="FeishuSubmitDraftClick"/><Button Content="刷新飞书状态" Click="FeishuStatusClick"/><Button Content="打开飞书设置" Style="{StaticResource Ghost}" Click="FeishuSettingsClick"/></WrapPanel>
+          <TextBlock x:Name="FeishuStatusText" Style="{StaticResource Info}"/><ListBox x:Name="FeishuConflicts" DisplayMemberPath="Label" MaxHeight="100"/>
+          <WrapPanel><Button Content="冲突：保留本地稿" Click="FeishuKeepLocalClick"/><Button Content="冲突：采用飞书稿" Click="FeishuKeepRemoteClick"/></WrapPanel>
+        </StackPanel></Border>
+        <Border Style="{StaticResource Card}"><StackPanel>
+          <TextBlock Text="编辑本篇" Style="{StaticResource CardTitle}"/>
+          <WrapPanel Margin="0,4,0,4"><TextBlock Text="音色" Style="{StaticResource InlineLabel}"/><ComboBox x:Name="V2Voice" Width="110" Margin="0,0,8,0" IsEditable="False"/><TextBlock x:Name="NextVoice" Style="{StaticResource InlineLabel}" Margin="0,0,16,0" Visibility="Collapsed"/><TextBlock Text="标题重点词" Style="{StaticResource InlineLabel}" Margin="8,0,8,0"/><TextBox x:Name="V2Focus" Width="150" Margin="0" VerticalAlignment="Center"/></WrapPanel>
+          <TextBlock Text="标题（两行）" Style="{StaticResource Label}"/><TextBox x:Name="V2Titles" AcceptsReturn="True"/>
+          <TextBlock Text="正文（每行一屏）" Style="{StaticResource Label}"/><TextBox x:Name="V2Lines" AcceptsReturn="True" MinHeight="70"/>
+          <TextBlock Text="配画面建议（每行对应一屏或一个镜头）" Style="{StaticResource Label}"/><TextBox x:Name="V2Shots" AcceptsReturn="True" MinHeight="70"/>
+          <TextBlock Text="素材绑定（选填）" Style="{StaticResource Label}"/>
+          <TextBlock Text="按上方建议每行填写一组。单镜格式为 路径 | 起点秒 | 裁切 x,y,w,h | 适配 contain | 相对时长 | 画面标注。起点后的各项可留空。同一句内的镜头用「 || 」分开。填 - 表示自动选镜。" Style="{StaticResource Hint}" Margin="0,0,0,6"/>
+          <TextBox x:Name="V2Files" AcceptsReturn="True" MinHeight="60"/>
+          <WrapPanel><TextBlock Text="镜头序号" Style="{StaticResource InlineLabel}"/><TextBox x:Name="V2ShotNumber" Width="45" Text="1" Margin="0,0,8,0" VerticalAlignment="Center"/><Button Content="选择此镜素材" Click="V2PickFileClick"/></WrapPanel>
+          <Border Style="{StaticResource Divider}"/>
+          <WrapPanel><Button Content="保存修改并复审" Style="{StaticResource Primary}" Click="V2EditClick"/></WrapPanel>
+        </StackPanel></Border>
+        <Border Style="{StaticResource Card}"><StackPanel>
+          <TextBlock Text="发布标题、描述与话题" Style="{StaticResource CardTitle}"/>
+          <TextBlock Text="与本稿一同审核。" Style="{StaticResource Hint}"/>
+          <TextBlock Text="发布标题" Style="{StaticResource Label}"/><TextBox x:Name="V2PublishTitle"/>
+          <TextBlock Text="发布描述" Style="{StaticResource Label}"/><TextBox x:Name="V2PublishDescription" AcceptsReturn="True" MinHeight="50"/>
+          <TextBlock Text="话题（每行一个，无需 #）" Style="{StaticResource Label}"/><TextBox x:Name="V2PublishTags" AcceptsReturn="True" MinHeight="45"/>
+          <WrapPanel><Button Content="保存发布文字" Style="{StaticResource Primary}" Click="V2PublishSaveClick"/></WrapPanel>
+        </StackPanel></Border>
+        <Border Style="{StaticResource Card}"><StackPanel>
+          <TextBlock Text="审核与出片" Style="{StaticResource CardTitle}"/>
+          <TextBox x:Name="V2Output" IsReadOnly="True" AcceptsReturn="True" MinHeight="180" Background="{StaticResource BgSecondaryBrush}" Margin="0,6,0,8"/>
+          <TextBlock x:Name="V2RenderResult" Style="{StaticResource Info}"/>
+          <WrapPanel><Button Content="通过本篇" Style="{StaticResource Primary}" Click="V2ApproveClick"/><Button Content="驳回本篇" Style="{StaticResource Danger}" Click="V2RejectClick"/><Button Content="重写本篇" Click="V2RewriteClick"/></WrapPanel>
+          <WrapPanel><Button Content="加入送阅素材" Click="V2AddRefClick"/><Button Content="导出送阅文案" Click="V2ExportClick"/><Button Content="加入批次候选" Click="V2AddBatchItemClick"/><Button Content="制作所选成片" Click="V2RenderClick"/></WrapPanel>
+          <TextBlock x:Name="V2SelectionSummary" Style="{StaticResource Info}"/>
+        </StackPanel></Border>
+      </StackPanel></ScrollViewer></TabItem>
+      <TabItem x:Name="ReferenceScripts" Header="参考文案库" AutomationProperties.AutomationId="ReferenceScripts"><ScrollViewer VerticalScrollBarVisibility="Auto"><StackPanel Margin="0,12,0,0">
+        <Border Style="{StaticResource Card}"><StackPanel>
+          <DockPanel><StackPanel DockPanel.Dock="Right" Orientation="Horizontal"><Button Content="刷新状态" Click="ReflibStatusClick"/><Button Content="登记新原片并继续转写" Click="ReflibStartClick" Margin="0,4,0,4"/></StackPanel>
+            <TextBlock Text="参考文案库" Style="{StaticResource CardTitle}" VerticalAlignment="Center"/></DockPanel>
+          <TextBlock x:Name="ReflibStatus" AutomationProperties.AutomationId="ReflibStatus" Style="{StaticResource Info}"/>
+        </StackPanel></Border>
+        <Border Style="{StaticResource Card}"><StackPanel>
+          <TextBlock Text="按参考写稿" Style="{StaticResource CardTitle}"/>
+          <TextBlock Text="从已下载的抖音原片里挑最相关的参考口播，按现行写法写新稿；和全部旧稿、参考原文查重，撞稿换角度重写，两次不行换参考。写好的稿存为待审批。" Style="{StaticResource Hint}"/>
+          <WrapPanel>
+            <TextBlock Text="环节" Style="{StaticResource InlineLabel}"/>
+            <ComboBox x:Name="ReflibStage" Width="170" Margin="0,0,16,0" SelectedValuePath="Tag"/>
+            <TextBlock Text="篇数" Style="{StaticResource InlineLabel}"/>
+            <ComboBox x:Name="ReflibCount" Width="55" Margin="0,0,16,0" SelectedIndex="0"><ComboBoxItem Content="1"/><ComboBoxItem Content="2"/><ComboBoxItem Content="3"/><ComboBoxItem Content="4"/><ComboBoxItem Content="5"/></ComboBox>
+            <CheckBox x:Name="ReflibSendFeishu" Content="写好后送飞书"/>
+          </WrapPanel>
+          <TextBlock Text="老板问题（可空；填了会优先挑问到这件事的参考）" Style="{StaticResource Label}" Margin="0,8,0,4"/>
+          <TextBox x:Name="ReflibQuestion" ToolTip="可空；填了会优先挑问到这件事的参考"/>
+          <WrapPanel><Button Content="按参考写稿" Style="{StaticResource Primary}" AutomationProperties.AutomationId="ReflibWrite" Click="ReflibWriteClick"/></WrapPanel>
+          <TextBox x:Name="ReflibReport" AutomationProperties.AutomationId="ReflibReport" IsReadOnly="True" AcceptsReturn="True" TextWrapping="Wrap" MaxHeight="260" VerticalScrollBarVisibility="Auto" Visibility="Collapsed" Background="{StaticResource BgSecondaryBrush}" Margin="0,8,0,0"/>
+        </StackPanel></Border>
+      </StackPanel></ScrollViewer></TabItem>
+      <TabItem Header="手动操作"><ScrollViewer VerticalScrollBarVisibility="Auto"><StackPanel Margin="0,12,0,0">
+        <Border Style="{StaticResource Card}"><StackPanel>
+          <TextBlock Text="批次候选" Style="{StaticResource CardTitle}"/>
+          <TextBlock Text="从文案页逐篇加入已通过的稿件，再建立批次。" Style="{StaticResource Hint}"/>
+          <ListBox x:Name="BatchItems" DisplayMemberPath="Name" Height="120"/>
+          <WrapPanel Margin="0,6,0,0"><Button Content="移除所选" Click="V2RemoveBatchItemClick" Margin="0,4,24,4"/><TextBlock Text="批次名称" Style="{StaticResource InlineLabel}"/><TextBox x:Name="V2BatchName" Width="180" Margin="0,0,8,0" VerticalAlignment="Center"/><Button Content="建立批次" Style="{StaticResource Primary}" Click="V2BatchCreateClick"/></WrapPanel>
+        </StackPanel></Border>
+        <Border Style="{StaticResource Card}"><StackPanel>
+          <DockPanel><StackPanel DockPanel.Dock="Right" Orientation="Horizontal"><Button Content="刷新批次" Click="V2BatchListClick"/></StackPanel>
+            <TextBlock Text="批次" Style="{StaticResource CardTitle}" VerticalAlignment="Center"/></DockPanel>
+          <ListBox x:Name="V2Batches" DisplayMemberPath="Name" Height="160" SelectionChanged="V2BatchChanged" Margin="0,6,0,0"/><TextBlock x:Name="V2BatchDetails" Style="{StaticResource Info}"/>
+          <WrapPanel><Button Content="制作所选批次" Style="{StaticResource Primary}" Click="V2BatchRenderClick"/><Button x:Name="PublishHandoff" Content="送发布中心收件" Click="V2BatchHandoffClick"/></WrapPanel>
+        </StackPanel></Border>
+      </StackPanel></ScrollViewer></TabItem>
+      <TabItem x:Name="BrandTab" Header="品牌与合规"><DockPanel Margin="0,12,0,0">
+        <Border DockPanel.Dock="Bottom" Padding="0,8"><Button x:Name="SaveBrand" Content="保存品牌与词库" Style="{StaticResource Primary}" HorizontalAlignment="Left" Click="SettingsClick"/></Border>
+        <TabControl><TabItem x:Name="BrandProfileTab" Header="品牌资料"><ScrollViewer VerticalScrollBarVisibility="Auto"><StackPanel Margin="0,12,0,0">
+        <Border Style="{StaticResource Card}"><StackPanel>
+        <TextBlock Text="品牌名称" Style="{StaticResource Label}"/><TextBox x:Name="BrandName"/>
+        <UniformGrid Columns="2"><StackPanel Margin="0,0,12,0"><TextBlock Text="品牌卖点（每行一项，核实后启用）" Style="{StaticResource Label}"/><TextBox x:Name="Selling" AcceptsReturn="True" Height="76"/>
+          <TextBlock Text="目标受众（每行一项）" Style="{StaticResource Label}"/><TextBox x:Name="Audience" AcceptsReturn="True" Height="65"/></StackPanel>
+          <StackPanel><TextBlock Text="有证据支持的资质（每行一项）" Style="{StaticResource Label}"/><TextBox x:Name="Proof" AcceptsReturn="True" Height="76"/>
+          <TextBlock Text="允许的引导话术（每行一项）" Style="{StaticResource Label}"/><TextBox x:Name="Ctas" AcceptsReturn="True" Height="65"/></StackPanel></UniformGrid>
+        <TextBlock Text="品牌表述要求" Style="{StaticResource Label}"/><TextBox x:Name="Notes"/><CheckBox x:Name="EnabledBrand" Content="品牌资料已经人工核实，启用该资料"/>
+        </StackPanel></Border>
+        <Expander x:Name="ProductionSettings" Header="生产设置" Margin="0,0,0,12"><Border Style="{StaticResource Card}" Margin="0,8,0,0"><StackPanel>
+        <TextBlock Text="口播、复审和发布文案模型" Style="{StaticResource Label}"/>
+        <ComboBox x:Name="WritingProvider" Margin="0,0,0,8" HorizontalAlignment="Left" MinWidth="260">
+          <ComboBoxItem Content="Codex（本机已登录账号）"/>
+          <ComboBoxItem Content="设置 → API 中已配置的模型"/>
+        </ComboBox>
+        <TextBlock Text="镜头映射，每行填写「类别 | 文件夹关键词（顿号分隔） | 镜头类型（顿号分隔）」" Style="{StaticResource Label}"/>
+        <TextBox x:Name="Mapping" AcceptsReturn="True" MinHeight="76"/>
+        <WrapPanel><TextBlock Text="每类目标镜头数" Style="{StaticResource InlineLabel}"/><TextBox x:Name="Threshold" Width="48" Margin="0,0,16,0" VerticalAlignment="Center"/>
+          <TextBlock Text="轮换音色" Style="{StaticResource InlineLabel}"/><TextBox x:Name="Voices" Width="110" Margin="0" VerticalAlignment="Center"/><TextBlock x:Name="RotationOrder" Style="{StaticResource InlineLabel}" Margin="8,0" Visibility="Collapsed"/></WrapPanel>
+        </StackPanel></Border></Expander>
+        </StackPanel></ScrollViewer></TabItem>
+        <TabItem x:Name="BrandRulesTab" Header="合规词库"><ScrollViewer VerticalScrollBarVisibility="Auto"><StackPanel Margin="0,12,0,0">
+        <Border Style="{StaticResource Card}"><StackPanel>
+        <TextBlock Text="合规词库" Style="{StaticResource CardTitle}"/>
+        <TextBlock Text="每行填写「等级 block 或 warn | 类别 | 用空格分隔的词条」" Style="{StaticResource Hint}"/>
+        <TextBox x:Name="Dictionary" AcceptsReturn="True" MinHeight="95"/>
+        </StackPanel></Border>
+        <Border Style="{StaticResource Card}"><StackPanel>
+        <TextBlock Text="测试一段文案" Style="{StaticResource CardTitle}"/><TextBox x:Name="TestCopy" AcceptsReturn="True" MinHeight="42" Margin="0,6,0,8"/>
+        <WrapPanel><Button x:Name="CheckLocalCopy" Content="本地检测" Style="{StaticResource Primary}" Tag="local-test" Click="TestClick"/><Button Content="AI 复审" Tag="test" Click="TestClick"/></WrapPanel>
+        <TextBlock x:Name="TestOutput" Style="{StaticResource Info}"/>
+        </StackPanel></Border>
+        </StackPanel></ScrollViewer></TabItem></TabControl>
+      </DockPanel></TabItem>
+    </TabControl>
+  </DockPanel>
+</UserControl>

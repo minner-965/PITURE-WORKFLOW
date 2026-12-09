@@ -1,0 +1,133 @@
+{
+  "method": "从每条成片计算 SHA-256 匹配现场交付清单。逐镜计算原始父文件的实际播放区间、重验采用的源文件指纹，对第02篇音视频完整解码，并检查时间线帧连续。短镜根文件不同但摄影内容相似的情况另行抽帧检查。",
+  "statistics": {
+    "shot_count": 10,
+    "different_source_hashes": 10,
+    "different_parent_hashes": 7,
+    "within_overlaps": 0,
+    "cross_film_overlaps": 0
+  },
+  "entries": [
+    {
+      "file": "F:\\codex\\矩阵成片\\五篇原创实拍终版-20261130\\02-这段探厂片-现场实拍版.mp4",
+      "sha256": "b5029ffd9b5e3c59ecd009df97d54ed471814307d0fed490750077432d374e57",
+      "duration": 34.8,
+      "decode": "passed",
+      "manifest": "F:\\codex\\矩阵制片\\内容生产数据\\现场动态工程\\factory-dynamic-1g7_po_e\\delivery.json",
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "25/1",
+          "nb_frames": "870"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "r_frame_rate": "0/0",
+          "nb_frames": "1633"
+        }
+      ],
+      "shots": [
+        {
+          "original_sha256": "fbc5791873b3c22fbf3d4a7ffbf65fb263b090b4d3f9be8f0ba9e22563ff47c5",
+          "source_sha256": "e6384bdabc95c2f5358e9ec3533236dd2274ebe7f0c1c47d7145a4411c1be599",
+          "source": "F:\\codex\\矩阵制片\\内容生产数据\\验收样例\\五篇现场引擎输入-20261130\\02-本厂产品资料-实物原图.mp4",
+          "source_start": 0.0,
+          "source_end": 2.0,
+          "first_frame": 0,
+          "last_frame_exclusive": 50
+        },
+        {
+          "original_sha256": "e2b2c91efc3098d7943aa2cf8e8295bde85b2ce7285dbadc453d5196b9d4e665",
+          "source_sha256": "e2b2c91efc3098d7943aa2cf8e8295bde85b2ce7285dbadc453d5196b9d4e665",
+          "source": "E:\\共享文件夹\\素材库\\万物荟工厂\\工厂竖屏素材\\26.10.30\\硬胶囊制作3.mp4",
+          "source_start": 0,
+          "source_end": 1.28,
+          "first_frame": 50,
+          "last_frame_exclusive": 82
+        },
+        {
+          "original_sha256": "9a53cdb4593bf8a4e15fb98793d9bba6cdd8a2477231421e20fb4e46f56e1c3a",
+          "source_sha256": "d8bb05e032d42bedbdd289342fa9c8da3b269f4654fdadab1c171fe8d1c569db",
+          "source": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\保健食品工厂\\朗力福工厂_7101164383224499497\\shot_16_035.1-041.3.mp4",
+          "source_start": 35.08,
+          "source_end": 36.76,
+          "first_frame": 82,
+          "last_frame_exclusive": 124
+        },
+        {
+          "original_sha256": "9a53cdb4593bf8a4e15fb98793d9bba6cdd8a2477231421e20fb4e46f56e1c3a",
+          "source_sha256": "6ec0f8a7475e75e0d6fc35ab044e705b216e942b455e53f405cd0bf95eca628f",
+          "source": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\保健食品工厂\\朗力福工厂_7101164383224499497\\shot_21_051.2-059.0.mp4",
+          "source_start": 51.2,
+          "source_end": 58.92,
+          "first_frame": 124,
+          "last_frame_exclusive": 317
+        },
+        {
+          "original_sha256": "9a53cdb4593bf8a4e15fb98793d9bba6cdd8a2477231421e20fb4e46f56e1c3a",
+          "source_sha256": "ccddf3492fb012b35e520662387f4dbd8dec1218047d61f9de4702b2a33cb4b7",
+          "source": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\保健食品工厂\\朗力福工厂_7101164383224499497\\shot_25_068.6-074.3.mp4",
+          "source_start": 68.64,
+          "source_end": 70.64,
+          "first_frame": 317,
+          "last_frame_exclusive": 367
+        },
+        {
+          "original_sha256": "9a53cdb4593bf8a4e15fb98793d9bba6cdd8a2477231421e20fb4e46f56e1c3a",
+          "source_sha256": "ee220bcb8a08e27b06e7719fc678454cf73f5fb2fcd03d418d0107507c1e97ec",
+          "source": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\保健食品工厂\\朗力福工厂_7101164383224499497\\shot_27_086.1-101.6.mp4",
+          "source_start": 86.1,
+          "source_end": 96.5,
+          "first_frame": 367,
+          "last_frame_exclusive": 627
+        },
+        {
+          "original_sha256": "877a7ea3032ae9ca6ceac346a5c0a703ac5590a9d6fc6b5a8ea9fe5aa8a38442",
+          "source_sha256": "877a7ea3032ae9ca6ceac346a5c0a703ac5590a9d6fc6b5a8ea9fe5aa8a38442",
+          "source": "E:\\共享文件夹\\素材库\\万物荟工厂\\工厂竖屏素材\\26.10.30\\操作机器2.mp4",
+          "source_start": 0.0,
+          "source_end": 3.16,
+          "first_frame": 627,
+          "last_frame_exclusive": 706
+        },
+        {
+          "original_sha256": "8402e512beebe3427ed930ef7b3c2d7453356f0d7792702bc4583167f0af5e78",
+          "source_sha256": "8402e512beebe3427ed930ef7b3c2d7453356f0d7792702bc4583167f0af5e78",
+          "source": "E:\\共享文件夹\\素材库\\万物荟工厂\\工厂竖屏素材\\26.10.30\\混料.mp4",
+          "source_start": 0,
+          "source_end": 2.04,
+          "first_frame": 706,
+          "last_frame_exclusive": 757
+        },
+        {
+          "original_sha256": "864c34e49b839543ed5c73066e468ff34595c6ac32bdb4d3db78bdfa4edc0a8a",
+          "source_sha256": "864c34e49b839543ed5c73066e468ff34595c6ac32bdb4d3db78bdfa4edc0a8a",
+          "source": "F:\\codex\\矩阵制片\\内容生产数据\\验收样例\\06-按稿补镜-20261130\\M4-食物检查证书-真实抬头.mp4",
+          "source_start": 0.0,
+          "source_end": 2.24,
+          "first_frame": 757,
+          "last_frame_exclusive": 813
+        },
+        {
+          "original_sha256": "cc8de391b9a03df6c1f090e09694a52aa9128e88c23bc3f02fdc638dec01c36c",
+          "source_sha256": "cc8de391b9a03df6c1f090e09694a52aa9128e88c23bc3f02fdc638dec01c36c",
+          "source": "F:\\codex\\矩阵制片\\内容生产数据\\验收样例\\06-按稿补镜-20261130\\M4-香港产地来源证-真实抬头.mp4",
+          "source_start": 0.0,
+          "source_end": 2.28,
+          "first_frame": 813,
+          "last_frame_exclusive": 870
+        }
+      ]
+    }
+  ],
+  "within": {
+    "F:\\codex\\矩阵成片\\五篇原创实拍终版-20261130\\02-这段探厂片-现场实拍版.mp4": []
+  },
+  "pairwise": []
+}

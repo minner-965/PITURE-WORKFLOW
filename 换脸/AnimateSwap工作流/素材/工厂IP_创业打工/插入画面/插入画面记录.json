@@ -1,0 +1,94 @@
+[
+ {
+  "id": "a",
+  "start": 5.8,
+  "end": 8.72,
+  "engine": "HyperFrames 0.9.86 (Apache-2.0, github.com/heygen-com/hyperframes)",
+  "card": "瓶上写的≠瓶里装的"
+ },
+ {
+  "id": "b",
+  "start": 12.84,
+  "end": 16.26,
+  "engine": "HyperFrames 0.9.86 (Apache-2.0, github.com/heygen-com/hyperframes)",
+  "footageFrame": {
+   "rect": [
+    81,
+    716,
+    918,
+    689
+   ],
+   "titleRect": [
+    0,
+    612,
+    1080,
+    80
+   ],
+   "title": "瓶上写的含量 谁来核",
+   "fit": "cover (ffmpeg crop=ih*4/3:ih:iw*0.06:0, no stretch)",
+   "borderPx": 4,
+   "cornerRadiusPx": 28,
+   "source": "E:/共享文件夹/素材库/万物荟工厂/横屏剪辑素材/26.12.3/47df92c87c05d1d126346f89bbe451ec_raw.mp4",
+   "sourceStart": 1.0
+  }
+ },
+ {
+  "id": "c",
+  "start": 19.29,
+  "end": 22.25,
+  "engine": "HyperFrames 0.9.86 (Apache-2.0, github.com/heygen-com/hyperframes)",
+  "card": "多问一句：1 含量由谁来核 2 凭哪张证书"
+ },
+ {
+  "id": "e",
+  "start": 25.3,
+  "end": 27.6,
+  "engine": "HyperFrames 0.9.86 (Apache-2.0, github.com/heygen-com/hyperframes)",
+  "footageFrame": {
+   "rect": [
+    81,
+    716,
+    918,
+    689
+   ],
+   "titleRect": [
+    0,
+    612,
+    1080,
+    80
+   ],
+   "title": "香港万物荟保健食品工厂",
+   "fit": "cover (ffmpeg crop=ih*4/3:ih:(iw-ih*4/3)/2:0, no stretch)",
+   "borderPx": 4,
+   "cornerRadiusPx": 28,
+   "source": "E:/共享文件夹/素材库/万物荟工厂/横屏剪辑素材/26.10.30/2026-10-09 135248_20261030_172142.mp4",
+   "sourceStart": 4.0
+  }
+ },
+ {
+  "id": "d",
+  "start": 29.7,
+  "end": 31.67,
+  "engine": "HyperFrames 0.9.86 (Apache-2.0, github.com/heygen-com/hyperframes)",
+  "footageFrame": {
+   "rect": [
+    81,
+    716,
+    918,
+    689
+   ],
+   "titleRect": [
+    0,
+    612,
+    1080,
+    80
+   ],
+   "title": "称料",
+   "fit": "cover (ffmpeg crop=ih*4/3:ih:(iw-ih*4/3)/2:0, no stretch)",
+   "borderPx": 4,
+   "cornerRadiusPx": 28,
+   "source": "E:/共享文件夹/素材库/万物荟工厂/横屏剪辑素材/26.10.30/2026-10-08 164422.mp4",
+   "sourceStart": 0.2
+  }
+ }
+]

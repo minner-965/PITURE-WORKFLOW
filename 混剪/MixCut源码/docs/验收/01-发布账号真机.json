@@ -1,0 +1,82 @@
+{
+  "scope": "发布中心真实测试账号",
+  "date": "2026-11-27",
+  "timeZone": "America/New_York",
+  "entry": "发布中心 → 账号 → 批量检查登录",
+  "beforeRestartProcess": 2068,
+  "afterRestartProcess": 24428,
+  "accounts": [
+    {
+      "platform": "channels",
+      "name": "视频号发布测试号",
+      "lastQrLogin": "2026-11-27 21:54:48.7863116",
+      "statusBeforeRestart": "ok",
+      "statusAfterRestart": "ok",
+      "checkedAfterRestart": "2026-11-27 21:59:14.9049155",
+      "checkedAfterComponentUpdate": "2026-11-27 22:05:57.0196837",
+      "lastQrLoginUnchanged": true
+    },
+    {
+      "platform": "douyin",
+      "name": "游戏阅览者",
+      "lastQrLogin": "2026-11-27 20:46:06.052346",
+      "statusBeforeRestart": "ok",
+      "statusAfterRestart": "ok",
+      "checkedAfterRestart": "2026-11-27 21:59:26.9043953",
+      "checkedAfterComponentUpdate": "2026-11-27 22:06:08.9219839",
+      "lastQrLoginUnchanged": true
+    },
+    {
+      "platform": "xiaohongshu",
+      "name": "小红书发布测试号",
+      "lastQrLogin": "2026-11-27 21:50:25.4187546",
+      "statusBeforeRestart": "ok",
+      "statusAfterRestart": "ok",
+      "checkedAfterRestart": "2026-11-27 21:59:47.6607915",
+      "checkedAfterComponentUpdate": "2026-11-27 22:06:23.1335987",
+      "lastQrLoginUnchanged": true
+    }
+  ],
+  "bulkCheckMessage": "3 个账号均已登录。",
+  "controlledExpiry": {
+    "provider": "小红书创作服务平台",
+    "input": "独立测试库，历史状态为已登录，过期样本凭据不含真实账号信息",
+    "expiresAt": "2026-11-27T02:52:19.3364214+00:00",
+    "previousStatus": "ok",
+    "afterBatchAndReopen": "expired",
+    "uiStatus": "需重新扫码",
+    "issues": [
+      "小红书 · 临时过期样本（需要扫码）"
+    ],
+    "passed": true,
+    "checkedAt": "2026-11-27T21:52:33.7082944-05:00"
+  },
+  "unitTests": {
+    "suite": "PublishAccountTests",
+    "passed": 3
+  },
+  "passed": true,
+  "alternateLauncherAfterFix": [
+    {
+      "platform": "channels",
+      "ok": true,
+      "loggedIn": true,
+      "error": "",
+      "at": "2026-11-27T22:07:27.365908-05:00"
+    },
+    {
+      "platform": "douyin",
+      "ok": true,
+      "loggedIn": true,
+      "error": "",
+      "at": "2026-11-27T22:07:39.894995-05:00"
+    },
+    {
+      "platform": "xiaohongshu",
+      "ok": true,
+      "loggedIn": true,
+      "error": "",
+      "at": "2026-11-27T22:07:51.614582-05:00"
+    }
+  ]
+}

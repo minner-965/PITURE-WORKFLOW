@@ -1,0 +1,65 @@
+{
+  "scope": "disconnected Windows Sandbox",
+  "environment": {
+    "timestamp": "2026-11-28T02:17:18.8551513Z",
+    "computer": "341E7E08-04DC-4",
+    "windows": "Microsoft Windows NT 10.0.22621.0",
+    "emptyProfile": true,
+    "initial": "发布组件尚未安装。请点击「安装 / 修复」。",
+    "summary": "发布环境正常",
+    "generation": "ccad0530dbcd4042",
+    "python": "正常 · 3.12.14",
+    "sau": "正常 · 0.1.0 · 0012d2c355f88f683cc38dde2a2db209e14091bc",
+    "chromium": "正常 · 145.0.7632.6 · Patchright 1.58.2"
+  },
+  "publishingCenter": {
+    "accounts": 17,
+    "realUnsignedCheck": true,
+    "drafts": 0,
+    "confirmed": 30,
+    "failed": 0,
+    "planned": 30,
+    "runnerStarted": 0,
+    "perPlatform": {
+      "douyin": 15,
+      "xiaohongshu": 15
+    },
+    "windows": "341E7E08-04DC-4",
+    "validMp4Inputs": 15,
+    "simulatedSignedInAccounts": 16,
+    "verifiedQuotaGapAndBatch": true,
+    "publishedToPlatforms": false,
+    "timestamp": "2026-11-27T21:17:27.88351-05:00",
+    "autoScheduled": 0,
+    "runnerProbe": {
+      "fixtureDueTimeAdvanced": true,
+      "started": 1,
+      "status": "failed",
+      "reason": "需要扫码",
+      "remainingConfirmed": 29,
+      "realPlatformSubmissions": 0
+    },
+    "folderIntake": {
+      "newFiles": 2,
+      "scheduledDrafts": 4,
+      "platforms": [
+        "douyin",
+        "xiaohongshu"
+      ],
+      "confirmed": 0,
+      "submissions": 0,
+      "archivedFilesImported": 0,
+      "uiActionsForFolderIntake": 0
+    },
+    "browserEvents": {
+      "page": "local offline test page",
+      "manualSmsEvents": 1,
+      "nativeButtonClicks": 1,
+      "actualPngOnFailure": true,
+      "simulatedSessionReplacementVerified": true,
+      "realPlatformVerification": false
+    }
+  },
+  "installedAssemblySha256": "4eb442cfb4d56a3c9d97829f57b60fcd496d0adc18ae9892639920e9858cee3c",
+  "dotnetTestsPassed": 193
+}

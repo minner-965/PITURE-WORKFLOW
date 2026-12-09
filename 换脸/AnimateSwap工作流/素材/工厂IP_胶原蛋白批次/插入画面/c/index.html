@@ -1,0 +1,8 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=1080, height=1920"><script src="assets/gsap.min.js"></script><style>@font-face{font-family:S;src:url(assets/serif.ttf)}@font-face{font-family:Y;src:url(assets/yahei.ttc)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:#17352a}
+#root{position:relative;width:1080px;height:1920px;background:#17352a;font-family:Y;color:#f6f3e8}
+.lab{position:absolute;left:0;width:1080px;top:612px;text-align:center;font:64px S;line-height:80px}
+.fr{position:absolute;left:81px;top:716px;width:918px;height:689px;border-radius:28px;border:4px solid #8fc26b;overflow:hidden}.fr video{width:100%;height:100%;object-fit:cover;display:block}</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="3.92" data-fps="25" data-width="1080" data-height="1920"><style>.r{position:absolute;left:0;width:1080px;text-align:center;font-family:S}</style><div class="r" id="x" style="top:720px;font-size:140px;line-height:170px">老报告</div>
+<div class="r" id="ne" style="top:910px;font-size:150px;line-height:160px;color:#e8b04a;font-family:Y">≠</div><div class="r" id="z" style="top:1090px;font-size:130px;line-height:170px;color:#a9dc83">这批的依据</div></div>
+<script>window.__timelines=window.__timelines||{};const tl=gsap.timeline({paused:true});tl.fromTo("#x",{opacity:0,y:30},{opacity:1,y:0,duration:.25,ease:"power2.out"},0);tl.fromTo("#ne",{opacity:0,scale:.4},{opacity:1,scale:1,duration:.25,ease:"back.out(2)"},1.6);tl.fromTo("#z",{opacity:0,y:30},{opacity:1,y:0,duration:.25,ease:"power2.out"},2.4);window.__timelines["main"]=tl;</script></body></html>

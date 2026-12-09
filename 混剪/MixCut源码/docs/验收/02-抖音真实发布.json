@@ -1,0 +1,676 @@
+{
+  "date": "2026-11-27",
+  "timeZone": "America/New_York",
+  "taskId": "0b56332e-a778-4233-997b-321887dab4b5",
+  "account": "游戏阅览者",
+  "platform": "douyin",
+  "title": "节日礼盒赶档期，从哪天往回排",
+  "file": "032-检验检疫与跨境电商-024-2025-03-13-节日礼盒赶档期，从哪天往回排.mp4",
+  "sha256": "830eff1ee59f0e891fdf3b5d41c44cb73bbb792cb97d32b135892601fb6f69cd",
+  "queueFingerprintMatchesFile": true,
+  "localDecodeWithBundledChromium": {
+    "bytes": 12934291,
+    "read": true,
+    "width": 1080,
+    "height": 1920,
+    "duration": 29.866667
+  },
+  "firstAttempt": {
+    "scheduledAt": "2026-11-27 20:59:00",
+    "startedAt": "2026-11-27 20:59:08",
+    "result": "failed",
+    "lastVisibleStep": "文件解析中，0%",
+    "platformReceipt": null,
+    "screenshot": "F:/codex/WHFactory/runtime/mixcut-store/logs/发布/0b56332ea7784233997b321887dab4b5-7e6cd5c92d2343ea9fff5abec431a74a.png"
+  },
+  "beforeRetry": "账号持有人在作品管理核对，未看到同一作品，随后确认今晚使用临时测试时点。",
+  "schedule": {
+    "scheduled": "2026-11-27T22:21:00",
+    "originalWindows": "09:00-11:30,12:00-13:30,17:30-21:30",
+    "testPoint": "22:21",
+    "restored": true,
+    "observedStatus": "confirmed",
+    "restoredAt": "2026-11-27T22:19:15.708971"
+  },
+  "retry": {
+    "confirmedAt": "2026-11-27 22:19:15.5416581",
+    "scheduledAt": "2026-11-27 22:21:00",
+    "result": "failed",
+    "startedAt": "2026-11-27 22:21:19.3124812",
+    "error": "已安装的发布组件缺少文件。请点击「安装 / 修复」。",
+    "platformUploadStarted": false,
+    "platformReceipt": null,
+    "accountAutomaticallyPaused": true
+  },
+  "passed": true,
+  "installedFilesAfterOtherLauncherUpdate": {
+    "generation": "7d367e15855f4b85",
+    "pythonExists": false,
+    "entryExists": false
+  },
+  "installerFix": {
+    "mechanism": "更新程序只清理本次安装实际写入的版本目录，防止把桌面入口正在使用的版本从合并视图里删除。",
+    "reproduction": "桌面版本安装完成，再从存在 LocalAppData 重定向的启动入口执行一次组件更新，最后分别自检。",
+    "desktop": {
+      "generation": "f20acb14b6a74249",
+      "pythonExists": true,
+      "entryExists": true,
+      "environmentReady": true
+    },
+    "packagedLauncher": {
+      "generation": "90fd070cd5684d8a",
+      "pythonExists": true,
+      "entryExists": true,
+      "environmentReady": true
+    }
+  },
+  "regression": {
+    "dotnetPassed": 196,
+    "uploadCardStates": [
+      "文件解析中 0%",
+      "上传失败",
+      "上传完成"
+    ],
+    "renderedPage": "离线 Chromium",
+    "platformSubmissionsDuringRegressionTests": 0
+  },
+  "mediaValidation": {
+    "fullFfmpegDecode": true,
+    "video": "H.264 High yuv420p 30 fps",
+    "audio": "AAC-LC 48 kHz stereo",
+    "moovBeforeMdat": true
+  },
+  "updatedBuildSandbox": {
+    "timestamp": "2026-11-28T03:27:39.534637+00:00",
+    "emptyProfile": true,
+    "validMp4Inputs": 15,
+    "confirmed": {
+      "douyin": 15,
+      "xiaohongshu": 15
+    },
+    "rulesVerified": true,
+    "inboxDrafts": 4,
+    "realSubmissions": 0,
+    "browserEvents": {
+      "page": "local offline test page",
+      "manualSmsEvents": 1,
+      "nativeButtonClicks": 1,
+      "actualPngOnFailure": true,
+      "simulatedSessionReplacementVerified": true,
+      "uploadCardStates": [
+        "parsingAtZero",
+        "failed",
+        "complete"
+      ],
+      "realPlatformVerification": false
+    }
+  },
+  "postRepairAttempt": {
+    "operatorApprovedResume": true,
+    "sameExistingTask": true,
+    "confirmedAt": "2026-11-27 22:32:14.7931488",
+    "scheduledAt": "2026-11-27 22:34:00",
+    "testSlot": {
+      "scheduled": "2026-11-27T22:34:00",
+      "originalWindows": "09:00-11:30,12:00-13:30,17:30-21:30",
+      "testPoint": "22:34",
+      "restored": true,
+      "observedStatus": "confirmed",
+      "restoredAt": "2026-11-27T22:32:14.896130"
+    },
+    "status": "failed",
+    "startedAt": "2026-11-27 22:34:15.1372174",
+    "publishedAt": null,
+    "postUrl": "",
+    "queueError": "抖音提示文件解析或上传失败，尚未提交发布。",
+    "screenshot": "F:/codex/WHFactory/runtime/mixcut-store/logs/发布/0b56332ea7784233997b321887dab4b5-d92c83bac1044ad79dcc0f97d34ba501.png",
+    "evidenceTime": "2026-11-27T22:36:44.936613-05:00",
+    "platformText": "上传失败，重新上传",
+    "submitReached": false,
+    "accountPaused": false
+  },
+  "transportDiagnosis": {
+    "viaSystemProxy": {
+      "mode": "transfer only",
+      "title": "节日礼盒赶档期，从哪天往回排",
+      "status": "transfer_failed",
+      "network": [
+        {
+          "host": "lf-fe-creator.douyinstatic.com",
+          "method": "GET",
+          "result": 200
+        },
+        {
+          "host": "summon.bytedance.com",
+          "method": "GET",
+          "result": 200
+        },
+        {
+          "host": "creator.douyin.com",
+          "method": "GET",
+          "result": 200
+        },
+        {
+          "host": "vod.bytedanceapi.com",
+          "method": "GET",
+          "result": 200
+        },
+        {
+          "host": "tos-mya2lf.vodupload.com",
+          "method": "POST",
+          "result": 200
+        },
+        {
+          "host": "tos-mya2hl.vodupload.com",
+          "method": "POST",
+          "result": 200
+        },
+        {
+          "host": "tos-mya2lq.vodupload.com",
+          "method": "POST",
+          "result": 200
+        }
+      ],
+      "pageErrors": [],
+      "submitClicks": 0,
+      "detail": "抖音提示「上传失败」，尚未提交发布。",
+      "checkedAt": "2026-11-27T22:43:23.935422-05:00"
+    },
+    "windowsSystemProxy": true,
+    "publicGatewayChecks": [
+      {
+        "host": "tos-mya2lf.vodupload.com",
+        "httpHead": 204,
+        "clashChain": "GLOBAL / 代理节点"
+      },
+      {
+        "host": "tos-mya2hl.vodupload.com",
+        "httpHead": 204,
+        "clashChain": "GLOBAL / 代理节点"
+      },
+      {
+        "host": "tos-mya2lq.vodupload.com",
+        "httpHead": 204,
+        "clashChain": "GLOBAL / 代理节点"
+      }
+    ],
+    "causality": "系统代理与单任务直连均在文件上传阶段失败。已在直连版本核实三个上传节点均建立 IPv6 连接，本机该类公网地址前缀离线归属中国大陆移动网络。当前证据无法将失败归因于 VPN，亦未取得真实发布回执。",
+    "oneOffDirect": {
+      "mode": "transfer only",
+      "route": "this Chromium process used --no-proxy-server",
+      "title": "节日礼盒赶档期，从哪天往回排",
+      "status": "transfer_failed",
+      "network": [
+        {
+          "host": "lf-fe-creator.douyinstatic.com",
+          "method": "GET",
+          "result": 200
+        },
+        {
+          "host": "creator.douyin.com",
+          "method": "GET",
+          "result": 200
+        },
+        {
+          "host": "vod.bytedanceapi.com",
+          "method": "GET",
+          "result": 200
+        },
+        {
+          "host": "summon.bytedance.com",
+          "method": "GET",
+          "result": 200
+        },
+        {
+          "host": "tos-mya2lq.vodupload.com",
+          "method": "POST",
+          "result": 200
+        },
+        {
+          "host": "tos-mya2hl.vodupload.com",
+          "method": "POST",
+          "result": 200
+        },
+        {
+          "host": "tos-mya2lf.vodupload.com",
+          "method": "POST",
+          "result": 200
+        }
+      ],
+      "pageErrors": [],
+      "submitClicks": 0,
+      "detail": "抖音提示「上传失败」，尚未提交发布。",
+      "checkedAt": "2026-11-27T22:51:39.120491-05:00"
+    },
+    "directBrowserFlagObserved": true,
+    "unchangedSystemProxy": true,
+    "underlay": {
+      "ipv6": [
+        {
+          "family": 6,
+          "country": "CN",
+          "provider": "China Mobile Communications Group Co., Ltd."
+        }
+      ],
+      "assignedPublicIpv4": false,
+      "douyinUploadDns": [
+        "IPv4",
+        "IPv6"
+      ],
+      "actualFamilyUsedByFirstDirectProbe": null,
+      "source": "本机网卡和 Clash Country.mmdb / ASN.mmdb 离线查询；未记录 IP 地址。"
+    },
+    "originalFileRead": {
+      "filePath": {
+        "sameSha256": true,
+        "bytes": 12934291,
+        "mime": "video/mp4"
+      },
+      "filePayload": {
+        "sameSha256": true,
+        "bytes": 12934291,
+        "mime": "video/mp4"
+      }
+    },
+    "domesticOriginalBytes": {
+      "checkedAt": "2026-11-27T22:58:47.479728-05:00",
+      "status": "transfer_failed",
+      "detail": "抖音提示「上传失败」，尚未提交发布。",
+      "submitClicks": 0,
+      "input": "documented FilePayload, original verified bytes",
+      "gateway": [
+        {
+          "host": "tos-mya2lq.vodupload.com",
+          "stage": "upload",
+          "method": "POST",
+          "http": 200,
+          "remoteFamily": 6,
+          "requestBytes": 44,
+          "gatewayCode": 2000,
+          "gatewayLabels": [
+            "success"
+          ]
+        },
+        {
+          "host": "tos-mya2lq.vodupload.com",
+          "stage": "upload",
+          "method": "POST",
+          "http": 200,
+          "remoteFamily": 6,
+          "requestBytes": 43044,
+          "gatewayCode": 2000,
+          "gatewayLabels": [
+            "success"
+          ]
+        },
+        {
+          "host": "tos-mya2lf.vodupload.com",
+          "stage": "upload",
+          "method": "POST",
+          "http": 200,
+          "remoteFamily": 6,
+          "requestBytes": 8833,
+          "gatewayCode": 2000,
+          "gatewayLabels": [
+            "success"
+          ]
+        },
+        {
+          "host": "tos-mya2lf.vodupload.com",
+          "stage": "upload",
+          "method": "POST",
+          "http": 200,
+          "remoteFamily": 6,
+          "requestBytes": 14774,
+          "gatewayCode": 2000,
+          "gatewayLabels": [
+            "success"
+          ]
+        },
+        {
+          "host": "tos-mya2hl.vodupload.com",
+          "stage": "upload",
+          "method": "POST",
+          "http": 200,
+          "remoteFamily": 6,
+          "requestBytes": 26662,
+          "gatewayCode": 2000,
+          "gatewayLabels": [
+            "success"
+          ]
+        },
+        {
+          "host": "tos-mya2lf.vodupload.com",
+          "stage": "upload",
+          "method": "POST",
+          "http": 200,
+          "remoteFamily": 6,
+          "requestBytes": 53928,
+          "gatewayCode": 2000,
+          "gatewayLabels": [
+            "success"
+          ]
+        }
+      ]
+    },
+    "providerStages": {
+      "checkedAt": "2026-11-27T23:05:06.436809-05:00",
+      "status": "transfer_failed",
+      "detail": "抖音提示「上传失败」，尚未提交发布。",
+      "submitClicks": 0,
+      "input": "documented FilePayload, original verified bytes",
+      "stages": [
+        {
+          "host": "creator.douyin.com",
+          "stage": "other",
+          "http": 200,
+          "method": "GET",
+          "pageStatus": 0
+        },
+        {
+          "host": "creator.douyin.com",
+          "stage": "other",
+          "http": 200,
+          "method": "POST",
+          "pageStatus": 0
+        },
+        {
+          "host": "vod.bytedanceapi.com",
+          "stage": "ApplyUploadInner",
+          "http": 200,
+          "method": "GET",
+          "hasResult": true
+        },
+        {
+          "host": "tos-mya2lq.vodupload.com",
+          "stage": "init",
+          "http": 200,
+          "method": "POST"
+        },
+        {
+          "host": "tos-mya2lf.vodupload.com",
+          "stage": "other",
+          "http": 200,
+          "method": "POST"
+        },
+        {
+          "host": "tos-mya2lq.vodupload.com",
+          "stage": "other",
+          "http": 200,
+          "method": "POST"
+        },
+        {
+          "host": "tos-mya2hl.vodupload.com",
+          "stage": "other",
+          "http": 200,
+          "method": "POST"
+        }
+      ],
+      "uiHints": [],
+      "browserErrors": [
+        "Content Security Policy"
+      ],
+      "sdkCodes": []
+    },
+    "installedTaskRoute": {
+      "checkedAt": "2026-11-27T23:11:00.885183-05:00",
+      "status": "transfer_failed",
+      "detail": "抖音提示「上传失败」，尚未提交发布。",
+      "submitClicks": 0,
+      "input": "native uploader, original disk file",
+      "titleEntry": "deferred until upload finishes",
+      "stages": [
+        {
+          "host": "creator.douyin.com",
+          "stage": "other",
+          "http": 200,
+          "method": "GET",
+          "pageStatus": 0
+        },
+        {
+          "host": "creator.douyin.com",
+          "stage": "other",
+          "http": 200,
+          "method": "POST",
+          "pageStatus": 0
+        },
+        {
+          "host": "vod.bytedanceapi.com",
+          "stage": "ApplyUploadInner",
+          "http": 200,
+          "method": "GET",
+          "hasResult": true
+        },
+        {
+          "host": "tos-mya2lf.vodupload.com",
+          "stage": "other",
+          "http": 200,
+          "method": "POST"
+        },
+        {
+          "host": "tos-mya2lq.vodupload.com",
+          "stage": "init",
+          "http": 200,
+          "method": "POST"
+        },
+        {
+          "host": "tos-mya2lq.vodupload.com",
+          "stage": "other",
+          "http": 200,
+          "method": "POST"
+        },
+        {
+          "host": "tos-mya2hl.vodupload.com",
+          "stage": "other",
+          "http": 200,
+          "method": "POST"
+        }
+      ],
+      "policyEvents": [
+        {
+          "directive": "worker-src",
+          "disposition": "unspecified",
+          "resourceKind": "blob:"
+        }
+      ],
+      "failedRequests": [
+        {
+          "origin": "other origin",
+          "method": "GET",
+          "type": "media",
+          "error": "net::ERR_ABORTED"
+        }
+      ],
+      "sdkCodes": []
+    },
+    "stableBrowserComparison": {
+      "checkedAt": "2026-11-27T23:13:38.099993-05:00",
+      "status": "transfer_failed",
+      "detail": "抖音提示「上传失败」，尚未提交发布。",
+      "submitClicks": 0,
+      "input": "native uploader, original disk file",
+      "browserComparison": "installed Google Chrome stable, MixCut temporary context, native task route",
+      "titleEntry": "normal upstream form",
+      "stages": [
+        {
+          "host": "creator.douyin.com",
+          "stage": "other",
+          "http": 200,
+          "method": "GET",
+          "pageStatus": 0
+        },
+        {
+          "host": "creator.douyin.com",
+          "stage": "other",
+          "http": 200,
+          "method": "POST",
+          "pageStatus": 0
+        },
+        {
+          "host": "vod.bytedanceapi.com",
+          "stage": "ApplyUploadInner",
+          "http": 200,
+          "method": "GET",
+          "hasResult": true
+        },
+        {
+          "host": "tos-mya2lf.vodupload.com",
+          "stage": "other",
+          "http": 200,
+          "method": "POST"
+        },
+        {
+          "host": "tos-mya2lq.vodupload.com",
+          "stage": "init",
+          "http": 200,
+          "method": "POST"
+        },
+        {
+          "host": "tos-mya2lq.vodupload.com",
+          "stage": "other",
+          "http": 200,
+          "method": "POST"
+        },
+        {
+          "host": "tos-mya2hl.vodupload.com",
+          "stage": "other",
+          "http": 200,
+          "method": "POST"
+        }
+      ],
+      "policyEvents": [
+        {
+          "directive": "worker-src",
+          "disposition": "unspecified",
+          "resourceKind": "blob:"
+        }
+      ],
+      "browserPolicy": [],
+      "failedRequests": [
+        {
+          "origin": "other origin",
+          "method": "GET",
+          "type": "media",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "origin": "sf3-cdn-tos.douyinstatic.com",
+          "method": "GET",
+          "type": "image",
+          "error": "net::ERR_TIMED_OUT"
+        }
+      ],
+      "sdkCodes": [],
+      "version": "Google Chrome 158.0.8127.89"
+    },
+    "remainingEvidence": "未识别第一条真正的媒体分片或返回给上传器的业务错误。worker-src / blob 控制台提示的因果关系未证实。常规浏览器人工选择同一文件的对照尚无结果。"
+  },
+  "perTaskDirect": {
+    "defaultForExistingRows": false,
+    "platform": "douyin",
+    "commands": [
+      "check",
+      "upload"
+    ],
+    "browserArgument": "--no-proxy-server",
+    "systemProxyChanged": false,
+    "desktop": {
+      "generation": "df617df7b8234aea",
+      "pythonExists": true,
+      "entryExists": true,
+      "environmentReady": true
+    },
+    "alternativeLauncher": {
+      "generation": "811123962fd94990",
+      "pythonExists": true,
+      "entryExists": true,
+      "environmentReady": true
+    },
+    "cleanSandbox": {
+      "timestamp": "2026-11-28T04:14:13.940621+00:00",
+      "validMp4Inputs": 15,
+      "confirmed": 30,
+      "runnerProbe": {
+        "fixtureDueTimeAdvanced": true,
+        "started": 1,
+        "status": "failed",
+        "reason": "需要扫码",
+        "remainingConfirmed": 29,
+        "realPlatformSubmissions": 0
+      },
+      "folderIntake": {
+        "newFiles": 2,
+        "scheduledDrafts": 4,
+        "platforms": [
+          "douyin",
+          "xiaohongshu"
+        ],
+        "confirmed": 0,
+        "submissions": 0,
+        "archivedFilesImported": 0,
+        "uiActionsForFolderIntake": 0
+      },
+      "browserEvents": {
+        "page": "local offline test page",
+        "manualSmsEvents": 1,
+        "nativeButtonClicks": 1,
+        "actualPngOnFailure": true,
+        "simulatedSessionReplacementVerified": true,
+        "perTaskDirectChoice": true,
+        "uploadCardStates": [
+          "parsingAtZero",
+          "failed",
+          "complete"
+        ],
+        "realPlatformVerification": false
+      }
+    }
+  },
+  "formalPublishAfterFix": {
+    "fix": "apply_patches.patch_video 删除 DouYinVideo.upload 中的 set_init_script(context)，避免 Patchright 改写页面 CSP 后拦截上传 SDK 的 blob Worker",
+    "deployment": {
+      "program": "F:/codex/矩阵制片/程序/MixCut",
+      "updatedFiles": [
+        "sidecar/publish_events.py",
+        "sidecar/apply_patches.py"
+      ],
+      "backup": "previous-files/sidecar-20261128",
+      "installRepair": "setup.ps1 -Root %LOCALAPPDATA%/MixCut/sidecar",
+      "previousGeneration": "df617df7b8234aea",
+      "generation": "6f36860fa5014f3f",
+      "environmentReady": true,
+      "installedEqualsShipped": true,
+      "stealthInitScriptInVideoUpload": false
+    },
+    "uploadOnlyDiagnosis": {
+      "beforeFix": "02-抖音上传诊断-代理.json",
+      "withFix": "02-抖音上传诊断-修复后.json",
+      "submitClicks": 0
+    },
+    "sameExistingTask": true,
+    "testSlot": {
+      "originalWindows": "09:00-11:30,12:00-13:30,17:30-21:30",
+      "temporaryWindow": "00:27-01:06",
+      "changedAt": "2026-11-28T00:26:25",
+      "restoredAt": "2026-11-28T00:28:39",
+      "restored": true
+    },
+    "editedViaUi": "发布中心 → 任务 → 调整 / 重新编辑，计划 2026-11-28 00:33，系统代理，标题不变",
+    "confirmedAt": "2026-11-28 00:28:29.9416216",
+    "scheduledAt": "2026-11-28 00:33:00",
+    "startedAt": "2026-11-28 00:33:12.7077091",
+    "publishedAt": "2026-11-28 00:36:17.7290784",
+    "status": "published",
+    "postUrl": "",
+    "error": "",
+    "platformCheck": {
+      "page": "创作者中心 → 内容管理 → 作品",
+      "checkedAt": "2026-11-28T00:38",
+      "titleOccurrences": 1,
+      "state": "已发布",
+      "platformTime": "2026-11-28 00:36",
+      "duration": "00:30",
+      "method": "只读打开，未点击"
+    }
+  }
+}

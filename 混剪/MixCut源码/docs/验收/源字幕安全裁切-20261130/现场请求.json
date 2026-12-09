@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "title": "软胶囊生产",
+  "title_lines": [
+    "软胶囊",
+    "生产"
+  ],
+  "focus": "软胶囊",
+  "output_file": "F:\\codex\\WHFactory\\project\\work\\mixcut-windows-main\\docs\\验收\\源字幕安全裁切-20261130\\源字幕裁切-同类软胶囊参考.mp4",
+  "audio_mode": "silent",
+  "subtitles": [
+    {
+      "text": "同类工厂软胶囊生产画面",
+      "first": 0,
+      "last": 43
+    }
+  ],
+  "source_text": "同类工厂软胶囊生产画面",
+  "shots": [
+    {
+      "file": "E:\\共享文件夹\\素材库\\网络素材（抖音）\\跨境保健食品工厂\\广元生物大健康贴牌代工源头工厂_7526834988160322873\\shot_02_012.9-014.7.mp4",
+      "sha256": "8c0fffb858597aba970dc8e0a773e99e71c097f841038662ddf2a5ef74cc26d7",
+      "start": 0.0,
+      "end": 1.72,
+      "first": 0,
+      "last": 43,
+      "original_sha256": "06368c9d88880347450cf328d2c0d69d6860ff6eeab1e91fef374de5a66720dd",
+      "original_offset": 12.9,
+      "label": "同类食品工厂实拍参考"
+    }
+  ]
+}

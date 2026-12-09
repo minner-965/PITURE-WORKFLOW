@@ -1,0 +1,98 @@
+{
+  "workspace": "F:\\codex\\WechatVideo",
+  "checked": [
+    "inspection-022",
+    "inspection-023",
+    "inspection-024",
+    "white-009",
+    "white-010",
+    "white-011"
+  ],
+  "versions": {
+    "python": "Python 3.12.14",
+    "node": "v24.22.3",
+    "ffmpeg": "ffmpeg version 9.1-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+    "hyperframes": "0.9.86",
+    "remotion": "4.0.547",
+    "voiceStudio": "0.5.8"
+  },
+  "editor": {
+    "tokens": 8,
+    "generated": "哪些内容？ 1. 产品"
+  },
+  "voice": {
+    "model": "VoiceStudio · CosyVoice 3 Q8_0",
+    "role": "4e06f14f",
+    "reference": "da62b21e047195c87325fb64b302b538f263fa2b612917c68fd9b266600688c9",
+    "source": "先确认收货日，再排打样时间。",
+    "recognized": "先确认收货日再排打样时间",
+    "seconds": 3.48,
+    "wav": "F:\\codex\\WechatVideo\\_kit\\qa\\voice\\dry\\line_1.wav"
+  },
+  "remotion": {
+    "frames": 104,
+    "width": 1080,
+    "height": 1920,
+    "audio": true,
+    "captions": 2,
+    "mixLevels": {
+      "voice": -15.03,
+      "music": -35.29
+    }
+  },
+  "hyperframes": {
+    "seconds": 29.866667,
+    "frames": 896,
+    "meanAbsRGB": [
+      {
+        "at": 0.1,
+        "meanAbs": 0.3962
+      },
+      {
+        "at": 0.37,
+        "meanAbs": 0.4162
+      },
+      {
+        "at": 1.5,
+        "meanAbs": 0.4352
+      },
+      {
+        "at": 1.93,
+        "meanAbs": 0.4502
+      },
+      {
+        "at": 4,
+        "meanAbs": 0.2536
+      },
+      {
+        "at": 10.73,
+        "meanAbs": 0.03
+      },
+      {
+        "at": 12.9,
+        "meanAbs": 0.032
+      },
+      {
+        "at": 14.5,
+        "meanAbs": 0.044
+      },
+      {
+        "at": 15.8,
+        "meanAbs": 0.0521
+      },
+      {
+        "at": 19.1,
+        "meanAbs": 0.1424
+      },
+      {
+        "at": 24.8,
+        "meanAbs": 0.0681
+      },
+      {
+        "at": 29.5,
+        "meanAbs": 0.0707
+      }
+    ],
+    "audioCorrelation": 0.999999
+  }
+}

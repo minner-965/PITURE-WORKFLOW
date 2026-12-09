@@ -1,0 +1,7 @@
+{
+  "1": {"class_type": "VHS_LoadVideo", "inputs": {"video": "i2v_out.mp4", "force_rate": 25, "custom_width": 0, "custom_height": 0, "frame_load_cap": 0, "skip_first_frames": 0, "select_every_nth": 1, "format": "None"}},
+  "2": {"class_type": "LoadAudio", "inputs": {"audio": "woman.wav"}},
+  "3": {"class_type": "VideoLengthAdjuster", "inputs": {"images": ["1", 0], "audio": ["2", 0], "mode": "pingpong", "fps": 25, "silent_padding_sec": 0.5}},
+  "4": {"class_type": "LatentSyncNode", "inputs": {"images": ["3", 0], "audio": ["3", 1], "seed": 42, "lips_expression": 1.5, "inference_steps": 20}},
+  "5": {"class_type": "VHS_VideoCombine", "inputs": {"images": ["4", 0], "audio": ["4", 1], "frame_rate": 25, "loop_count": 0, "filename_prefix": "bench/b1_latentsync", "format": "video/h264-mp4", "pingpong": false, "save_output": true}}
+}

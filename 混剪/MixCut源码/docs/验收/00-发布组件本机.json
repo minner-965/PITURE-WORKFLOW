@@ -1,0 +1,22 @@
+[
+  {
+    "timestamp": "2026-11-27T13:40:49.9154852Z",
+    "windows": "Microsoft Windows NT 10.0.22631.0",
+    "emptyProfile": true,
+    "initial": "发布组件尚未安装。请点击「安装 / 修复」。",
+    "summary": "发布环境正常",
+    "python": "正常 · 3.12.14",
+    "sau": "正常 · 0.1.0 · 0012d2c355f88f683cc38dde2a2db209e14091bc",
+    "chromium": "正常 · 145.0.7632.6 · Patchright 1.58.2"
+  },
+  {
+    "timestamp": "2026-11-27T13:45:04.9467529Z",
+    "windows": "Microsoft Windows NT 10.0.22631.0",
+    "emptyProfile": false,
+    "initial": "发布环境正常",
+    "summary": "发布环境正常",
+    "python": "正常 · 3.12.14",
+    "sau": "正常 · 0.1.0 · 0012d2c355f88f683cc38dde2a2db209e14091bc",
+    "chromium": "正常 · 145.0.7632.6 · Patchright 1.58.2"
+  }
+]

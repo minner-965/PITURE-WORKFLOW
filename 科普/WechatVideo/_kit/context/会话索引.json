@@ -1,0 +1,47 @@
+[
+  {
+    "thread": "01a20b28-23e0-7493-8c3a-b76740d9bc27",
+    "name": "介绍科普视频—Hyperframes skill",
+    "file": "chats/01a20b28-23e0-7493-8c3a-b76740d9bc27.md",
+    "messages": 234,
+    "user": 60,
+    "attachments": 3,
+    "scope": "本项目"
+  },
+  {
+    "thread": "01a20ce8-dc98-7e21-b1b5-644009fe5a10",
+    "name": "修复视频开头配音音质",
+    "file": "chats/01a20ce8-dc98-7e21-b1b5-644009fe5a10.md",
+    "messages": 7,
+    "user": 2,
+    "attachments": 0,
+    "scope": "本项目"
+  },
+  {
+    "thread": "01a2118d-b44c-7293-b233-0bfd82ff3b22",
+    "name": "查找视频文件",
+    "file": "chats/01a2118d-b44c-7293-b233-0bfd82ff3b22.md",
+    "messages": 3,
+    "user": 2,
+    "attachments": 0,
+    "scope": "本项目"
+  },
+  {
+    "thread": "01a211fd-e4d2-79f2-82ae-9542bcac7fc1",
+    "name": "制作科普视频技能包",
+    "file": "chats/01a211fd-e4d2-79f2-82ae-9542bcac7fc1.md",
+    "messages": 7,
+    "user": 2,
+    "attachments": 0,
+    "scope": "本项目"
+  },
+  {
+    "thread": "01a21737-9a4b-7303-a910-ea68d5c8d98d",
+    "name": "克隆并对比杨平配音",
+    "file": "chats/01a21737-9a4b-7303-a910-ea68d5c8d98d.md",
+    "messages": 24,
+    "user": 9,
+    "attachments": 0,
+    "scope": "本系列新版杨平配音"
+  }
+]

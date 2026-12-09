@@ -1,0 +1,152 @@
+--- a/sidecar/apply_patches.py
++++ b/sidecar/apply_patches.py
+@@ -31,6 +31,14 @@
+         source = replace_once(source, launch, launch + '*douyin_network_args(), ')
+         check_launch = 'launch_kwargs = {"headless": use_headless, "channel": "chromium", "args": ['
+         source = replace_once(source, check_launch, check_launch + '*douyin_network_args(), ')
++        # With any init script registered, Patchright rewrites each HTML response's CSP and appends
++        # `script-src ... *` when the page has none. Douyin's enforced policy has no script-src, so
++        # worker-src falls back to the injected one, `*` excludes blob:, and the uploader SDK's blob
++        # Worker is refused: only small requests go out and the card shows 上传失败. Patchright is the
++        # stealth layer, so the video upload context runs without the extra stealth script.
++        stealth = "        context = await set_init_script(context)\n"
++        index = source.index(stealth, source.index(marker))
++        source = source[:index] + source[index + len(stealth):]
+         # The pinned loop treats a retry button as success and silently retries failed transfers.
+         # Watch the video card before continuing with the upstream metadata and submission steps.
+         check = source.index("number = await page.locator(", source.index("async with record_page(page)"))
+--- a/sidecar/publish_events.py
++++ b/sidecar/publish_events.py
+@@ -47,20 +47,78 @@
+         submitted = True
+ 
+ 
++pending_transfers = {}
++largest_transfer = 0
++
++
++def is_transfer(request):
++    """Media transfer and upload-API requests, including those a page Worker issues.
++    The creator page path itself contains "upload", so only hosts and non-GET calls count."""
++    u = urlsplit(request.url)
++    host = (u.hostname or "").lower()
++    if not host or request.resource_type not in ("xhr", "fetch", "other"):
++        return False
++    return (request.method == "PUT" or host.startswith(("tos-", "vod.")) or "upload" in host
++            or (request.method != "GET" and "upload" in u.path.lower()))
++
++
+ def record_transfer_error(request, detail):
+-    """Retain a transfer host and error code. Signed URLs and request data stay in the browser."""
++    """Retain a transfer host and error code. Signed URLs and request data stay in the browser.
++    The first error is kept: later ones are usually retries or cancellations caused by it."""
+     global transfer_error
+-    u = urlsplit(request.url)
+-    if not u.hostname or request.resource_type not in ("xhr", "fetch") or not detail:
++    pending_transfers.pop(id(request), None)
++    if transfer_error or not detail or not is_transfer(request):
+         return
+-    target = (u.hostname + u.path).lower()
+-    if request.method == "PUT" or any(part in target for part in ("upload", "/tos", "tos-", "vod.")):
+-        if re.fullmatch(r"net::ERR_[A-Z0-9_]+|HTTP [45]\d\d", detail):
+-            transfer_error = f"{u.hostname} {detail}"
++    if re.fullmatch(r"net::ERR_[A-Z0-9_]+|HTTP [45]\d\d|业务码 [\w.-]{1,40}", detail):
++        transfer_error = f"{urlsplit(request.url).hostname} {detail}"
++
++
++def business_code(data):
++    """vodupload replies {"code": 2000}; the VOD OpenAPI wraps errors in ResponseMetadata.Error."""
++    if not isinstance(data, dict):
++        return ""
++    if "code" in data and data["code"] not in (2000, "2000"):
++        return str(data["code"])
++    error = (data.get("ResponseMetadata") or {}).get("Error") if isinstance(data.get("ResponseMetadata"), dict) else None
++    if isinstance(error, dict) and (error.get("CodeN") or error.get("Code")):
++        return str(error.get("CodeN") or error.get("Code"))
++    return ""
++
++
++async def check_transfer_response(response):
++    """HTTP 200 with a business error code used to pass unnoticed."""
++    if response.status >= 400:
++        record_transfer_error(response.request, f"HTTP {response.status}")
++        return
++    if not is_transfer(response.request) or "json" not in (response.headers.get("content-type") or ""):
++        return
++    try:
++        code = business_code(await response.json())
++    except Exception:
++        return
++    if code:
++        record_transfer_error(response.request, f"业务码 {code}")
++
++
++async def note_finished(request):
++    global largest_transfer
++    if pending_transfers.pop(id(request), None) is not None:
++        try:
++            largest_transfer = max(largest_transfer, (await request.sizes())["requestBodySize"])
++        except Exception:
++            pass
+ 
+ 
+ def transfer_failure(reason):
+-    detail = f" 上传连接报告 {transfer_error}。" if transfer_error else ""
++    if transfer_error:
++        detail = f" 上传连接报告 {transfer_error}。"
++    elif stalled := [r for r, since in pending_transfers.values() if time.monotonic() - since >= 10]:
++        # Only requests open for a while: a reply whose body is still draining is not a stall.
++        detail = f" 有 {len(stalled)} 个上传请求超过 10 秒未结束（{urlsplit(stalled[0].url).hostname}）。"
++    elif largest_transfer:
++        detail = f" 上传节点收到的最大请求为 {largest_transfer} 字节。"
++    else:
++        detail = ""
+     return RuntimeError(f"{reason}，尚未提交发布。{detail}")
+ 
+ 
+@@ -79,7 +137,10 @@
+             reason = next((word for word in ("上传失败", "解析失败", "格式不支持") if word in visible), "上传失败")
+             raise transfer_failure(f"抖音提示「{reason}」")
+         is_parsing = await parsing.first.is_visible()
+-        value = (await percent.first.inner_text()).strip() if await percent.first.is_visible() else ""
++        try:  # The label disappears when the transfer completes; a vanished label means no value.
++            value = (await percent.first.inner_text(timeout=1000)).strip() if await percent.first.is_visible() else ""
++        except Exception:
++            value = ""
+         transferring = bool(value) and float(value.rstrip("%").strip()) < 100
+         if not is_parsing and not transferring and await complete.first.is_visible():
+             return
+@@ -118,15 +179,18 @@
+ 
+ @asynccontextmanager
+ async def record_page(page):
+-    global post_url, transfer_error
+-    transfer_error = ""
++    global post_url, transfer_error, largest_transfer
++    transfer_error, largest_transfer = "", 0
++    pending_transfers.clear()
++    def on_request(request):
++        if is_transfer(request):
++            pending_transfers[id(request)] = (request, time.monotonic())
+     def on_failed(request):
+         record_transfer_error(request, request.failure)
+-    def on_response(response):
+-        if response.status >= 400:
+-            record_transfer_error(response.request, f"HTTP {response.status}")
+-    page.on("requestfailed", on_failed)
+-    page.on("response", on_response)
++    listeners = (("request", on_request), ("requestfailed", on_failed),
++                 ("requestfinished", note_finished), ("response", check_transfer_response))
++    for name, handler in listeners:
++        page.on(name, handler)
+     try:
+         yield
+         if not submitted or "login" in page.url.lower():
+@@ -143,5 +207,5 @@
+         await auth_invalid(page)
+         raise
+     finally:
+-        page.remove_listener("requestfailed", on_failed)
+-        page.remove_listener("response", on_response)
++        for name, handler in listeners:
++            page.remove_listener(name, handler)

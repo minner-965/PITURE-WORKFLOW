@@ -1,0 +1,212 @@
+{
+  "fps": 30,
+  "duration": 52.033333,
+  "scenes": [
+    {
+      "id": "cover",
+      "title": "开场提问",
+      "start": 0.0,
+      "duration": 6.066667,
+      "lines": [
+        {
+          "text": "海外装个瓶，保健品就算海外原产了吗？",
+          "start": 1.09,
+          "end": 5.739
+        }
+      ]
+    },
+    {
+      "id": "inbound",
+      "title": "半成品进口",
+      "start": 6.066667,
+      "duration": 12.733333,
+      "lines": [
+        {
+          "text": "先看进口。海外半成品运进国内。",
+          "start": 0.2,
+          "end": 4.222
+        },
+        {
+          "text": "在这类保税物流中心，可以换包装。",
+          "start": 4.402,
+          "end": 8.393
+        },
+        {
+          "text": "生产性灌装，要另找合规场所。",
+          "start": 8.573,
+          "end": 12.428
+        }
+      ]
+    },
+    {
+      "id": "outbound",
+      "title": "境外灌装后复进口",
+      "start": 18.8,
+      "duration": 10.033333,
+      "lines": [
+        {
+          "text": "反过来，国产半成品送到国外，装瓶后再运回来。",
+          "start": 0.2,
+          "end": 5.464
+        },
+        {
+          "text": "单凭装瓶地点，还定不了原产地。",
+          "start": 5.644,
+          "end": 9.703
+        }
+      ]
+    },
+    {
+      "id": "origin",
+      "title": "认定原产地",
+      "start": 28.833333,
+      "duration": 12.2,
+      "lines": [
+        {
+          "text": "按非优惠原产地规则，先看税则归类有没有变。",
+          "start": 0.2,
+          "end": 5.476
+        },
+        {
+          "text": "反映不了实质性改变时，再看适用的加工工序或增值比例。",
+          "start": 5.656,
+          "end": 11.879
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "申报材料",
+      "start": 41.033333,
+      "duration": 11.0,
+      "lines": [
+        {
+          "text": "申报前，备好工序记录、成本资料和物流单证。",
+          "start": 0.2,
+          "end": 5.184
+        },
+        {
+          "text": "货怎么走、在哪儿加工，都有据可查。",
+          "start": 5.364,
+          "end": 9.547
+        }
+      ]
+    }
+  ],
+  "captions": [
+    {
+      "start": 1.055,
+      "end": 2.498,
+      "text": "海外装个瓶",
+      "scene": "cover"
+    },
+    {
+      "start": 2.508,
+      "end": 5.804,
+      "text": "保健品就算海外原产了吗？",
+      "scene": "cover"
+    },
+    {
+      "start": 6.232,
+      "end": 7.459,
+      "text": "先看进口",
+      "scene": "inbound"
+    },
+    {
+      "start": 7.469,
+      "end": 10.354,
+      "text": "海外半成品运进国内",
+      "scene": "inbound"
+    },
+    {
+      "start": 10.434,
+      "end": 12.989,
+      "text": "在这类保税物流中心",
+      "scene": "inbound"
+    },
+    {
+      "start": 12.999,
+      "end": 14.524,
+      "text": "可以换包装",
+      "scene": "inbound"
+    },
+    {
+      "start": 14.604,
+      "end": 18.56,
+      "text": "生产性灌装，要另找合规场所",
+      "scene": "inbound"
+    },
+    {
+      "start": 18.965,
+      "end": 22.28,
+      "text": "反过来，国产半成品送到国外",
+      "scene": "outbound"
+    },
+    {
+      "start": 22.29,
+      "end": 24.329,
+      "text": "装瓶后再运回来",
+      "scene": "outbound"
+    },
+    {
+      "start": 24.409,
+      "end": 26.273,
+      "text": "单凭装瓶地点",
+      "scene": "outbound"
+    },
+    {
+      "start": 26.283,
+      "end": 28.568,
+      "text": "还定不了原产地",
+      "scene": "outbound"
+    },
+    {
+      "start": 28.998,
+      "end": 31.487,
+      "text": "按非优惠原产地规则",
+      "scene": "origin"
+    },
+    {
+      "start": 31.497,
+      "end": 34.374,
+      "text": "先看税则归类有没有变",
+      "scene": "origin"
+    },
+    {
+      "start": 34.454,
+      "end": 37.037,
+      "text": "反映不了实质性改变时",
+      "scene": "origin"
+    },
+    {
+      "start": 37.047,
+      "end": 40.777,
+      "text": "再看适用的加工工序或增值比例",
+      "scene": "origin"
+    },
+    {
+      "start": 41.198,
+      "end": 43.68,
+      "text": "申报前，备好工序记录",
+      "scene": "records"
+    },
+    {
+      "start": 43.69,
+      "end": 46.283,
+      "text": "成本资料和物流单证",
+      "scene": "records"
+    },
+    {
+      "start": 46.363,
+      "end": 49.041,
+      "text": "货怎么走、在哪儿加工",
+      "scene": "records"
+    },
+    {
+      "start": 49.051,
+      "end": 50.645,
+      "text": "都有据可查",
+      "scene": "records"
+    }
+  ]
+}

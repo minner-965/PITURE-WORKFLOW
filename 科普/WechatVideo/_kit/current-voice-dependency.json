@@ -1,0 +1,10 @@
+{
+  "description": "迁移后须安装同工作区的万物荟 WWHP 工厂和矩阵制片内容库；科普不恢复 VoiceStudio 角色",
+  "workspaceRelative": [
+    "万物荟/WWHP/voices/音色登记.json",
+    "万物荟/WWHP/tools/q8/runtime/cosyvoice-cli.exe",
+    "矩阵制片/content/store.py",
+    "矩阵制片/内容生产数据/content.sqlite3"
+  ],
+  "verification": "setup_workspace 验证 configured_voices 和登记音色文件哈希；所列语音文件与模型来自 WWHP 原目录，音色以运行时数据库配置为准"
+}

@@ -1,0 +1,23 @@
+<template>
+  <div id="root" data-composition-id="cover" data-width="1080" data-height="1920">
+    <div id="cover-page" class="page">
+<header class="rail"><span class="section">跨境保健品</span><span>原产地解读</span></header>
+<h1 class="center-title cover-title"><span>海外装瓶，</span><span class="clay">就算海外原产？</span></h1>
+<figure class="photo-box cover-visual"><img class="photo" src="assets/images/bottle.jpg" alt="琥珀色瓶装保健品与胶囊的示意图"></figure>
+<div class="cover-rule" aria-hidden="true"></div>
+<footer class="credits"><span>选题源自《跨境进口保健品半成品》</span><span class="folio">01 / 05</span></footer>
+    </div>
+  </div>
+  <script>
+  (() => {
+    const tl=gsap.timeline({paused:true});
+    
+tl.fromTo("#cover-page .photo",{scale:1.01,y:-4},{scale:1.071,y:7,duration:5.817,ease:"sine.inOut"},0);
+tl.fromTo("#cover-page h1 span:last-child",{y:9},{y:0,duration:.65,ease:"power2.out"},0);
+tl.fromTo("#cover-page .cover-rule",{scaleX:.05,transformOrigin:"center"},{scaleX:1,duration:1.0,ease:"power2.out"},.20);
+
+    window.__timelines=window.__timelines||{};
+    window.__timelines.cover=tl;
+  })();
+  </script>
+</template>

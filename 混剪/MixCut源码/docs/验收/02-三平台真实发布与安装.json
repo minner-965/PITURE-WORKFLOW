@@ -1,0 +1,95 @@
+{
+  "title": "节日礼盒赶档期，从哪天往回排",
+  "media": "公众号科普第 032 条",
+  "sha256": "830eff1ee59f0e891fdf3b5d41c44cb73bbb792cb97d32b135892601fb6f69cd",
+  "timeZone": "America/New_York",
+  "tasks": [
+    {
+      "id": "0B56332E-A778-4233-997B-321887DAB4B5",
+      "platform": "douyin",
+      "account": "游戏阅览者",
+      "scheduledAt": "2026-11-28 00:33:00",
+      "startedAt": "2026-11-28 00:33:12.7077091",
+      "publishedAt": "2026-11-28 00:36:17.7290784",
+      "status": "published",
+      "workLink": "https://creator.douyin.com/creator-micro/work-management/work-detail/7713091889754279222",
+      "platformState": "已发布",
+      "platformCheck": "按标题匹配一条，打开该作品取得创作者中心详情链接。",
+      "evidence": "02-抖音真实发布.json"
+    },
+    {
+      "id": "3F4F49F6-9FE7-4A31-B7D2-4595C4599920",
+      "platform": "channels",
+      "account": "视频号发布测试号",
+      "scheduledAt": "2026-11-28 01:21:00",
+      "startedAt": "2026-11-28 01:21:16.7855779",
+      "publishedAt": "2026-11-28 01:23:26.2551183",
+      "status": "published",
+      "workLink": "",
+      "platformState": "视频管理中已出现",
+      "platformCheck": "发布前按完整标题搜索为零条，发布后出现同名作品，账号视频数由 39 增至 40。",
+      "evidence": "02-视频号作品管理.png"
+    },
+    {
+      "id": "670F32FB-B2E0-4039-928D-118447C86CCC",
+      "platform": "xiaohongshu",
+      "account": "小红书发布测试号",
+      "scheduledAt": "2026-11-28 01:25:00",
+      "startedAt": "2026-11-28 01:25:16.7844091",
+      "publishedAt": "2026-11-28 01:26:52.505321",
+      "status": "published",
+      "workLink": "",
+      "platformState": "已发布，账号持有人设为仅自己可见",
+      "platformCheck": "发布前 22 篇，提交后 23 篇。在已发布页按完整标题搜索为一篇。",
+      "evidence": "02-小红书作品管理.png"
+    }
+  ],
+  "transport": "由 MixCut 确认排期并自动上传。平台扫码由账号持有人完成。",
+  "restoredWindows": "09:00-11:30,12:00-13:30,17:30-21:30",
+  "launcher": {
+    "codexEnvironment": {
+      "generation": "13572e40ff2a4aa5",
+      "pythonExists": true,
+      "entryExists": true,
+      "environmentReady": true
+    },
+    "accountChecks": {
+      "douyin": true,
+      "channels": true,
+      "xiaohongshu": true
+    }
+  },
+  "cleanInstaller": {
+    "version": "0.15.0",
+    "passed": true,
+    "offlineGuest": true,
+    "compiler": "Inno Setup 6.4.3",
+    "media": [
+      {
+        "name": "MixCut-Setup-v0.15.0-win-x64.exe",
+        "size": 1912936,
+        "sha256": "1001c93929ea4ea2ea664f398ab777e62f05efc50d19bf353e996cf5a00008ef"
+      },
+      {
+        "name": "MixCut-Setup-v0.15.0-win-x64-1.bin",
+        "size": 1498086656,
+        "sha256": "b3ced9286bc1f83b1e1f6ad02bc8e2613382279731b071cc7a9db79c24346213"
+      },
+      {
+        "name": "MixCut-Setup-v0.15.0-win-x64-2.bin",
+        "size": 769744586,
+        "sha256": "b1217421cd6ba900cf3608be7b2b0883f74acfd3558935a285be655defd85cb2"
+      }
+    ],
+    "settingsReady": "发布环境正常",
+    "planned": 30,
+    "confirmed": 30,
+    "folderDrafts": 4,
+    "sandboxPublicSubmissions": 0
+  },
+  "currentFolderTargets": [
+    "douyin",
+    "channels"
+  ],
+  "recordedAt": "2026-11-28T01:57:50.891102-05:00"
+}

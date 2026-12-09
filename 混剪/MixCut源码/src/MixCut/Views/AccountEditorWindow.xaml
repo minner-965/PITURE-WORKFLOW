@@ -1,0 +1,21 @@
+<Window x:Class="MixCut.Views.AccountEditorWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="发布账号" WindowStartupLocation="CenterOwner"
+        Width="390" SizeToContent="Height" ResizeMode="NoResize" Background="White">
+    <StackPanel Margin="20">
+        <TextBlock Text="平台"/><ComboBox x:Name="Platform" DisplayMemberPath="Value" SelectedValuePath="Key" Margin="0,3,0,8"/>
+        <TextBlock Text="账号名（可留空，扫码后自动识别）"/><TextBox x:Name="AccountName" Margin="0,3,0,8"/>
+        <TextBlock Text="阶段"/><ComboBox x:Name="Stage" Margin="0,3,0,8"><ComboBoxItem Content="白号"/><ComboBoxItem Content="老号"/></ComboBox>
+        <TextBlock Text="分组"/><TextBox x:Name="Group" Margin="0,3,0,8"/>
+        <TextBlock Text="发布内容"/><WrapPanel x:Name="ContentTypeOptions" Margin="0,3,0,8"/>
+        <TextBlock Text="混剪 : 科普比例（两种都有时）"/><WrapPanel><TextBox x:Name="FactoryRatio" Width="45"/><TextBlock Text=" : "/><TextBox x:Name="ArticleRatio" Width="45"/></WrapPanel>
+        <TextBlock Text="每日上限（留空继承全局，0 为不限）"/><TextBox x:Name="Quota" Margin="0,3,0,8"/>
+        <TextBlock Text="间隔分钟（留空继承全局，0 为不限）"/><TextBox x:Name="GapOverride" Margin="0,3,0,8"/>
+        <CheckBox x:Name="OverrideWindows" Content="覆盖允许时段（留空为全天）"/><TextBox x:Name="WindowsOverride" Margin="0,3,0,8"/>
+        <TextBlock Text="备注"/><TextBox x:Name="Notes" AcceptsReturn="True" MinHeight="42" Margin="0,3,0,8"/>
+        <CheckBox x:Name="Paused" Content="暂停发布" Margin="0,2,0,8"/>
+        <TextBlock x:Name="Error" Foreground="#B02D23" TextWrapping="Wrap"/>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button Content="取消" IsCancel="True" Margin="0,0,8,0"/><Button x:Name="SaveAccountButton" Content="保存" IsDefault="True" Click="Save"/>
+        </StackPanel>
+    </StackPanel>
+</Window>
