@@ -36,6 +36,8 @@ F:\codex\WechatVideo\_kit\runtime\python\python.exe -I -X utf8 D:\AnimateSwap\pi
 
 ## 模型（D:\AnimateSwap\models）
 
+自定义节点包和 DWPose 模型的来源、版本见 `换脸/README.md` 的“自定义节点包和 DWPose 模型”一节。
+
 | 文件 | 用途 | 许可 |
 |---|---|---|
 | diffusion_models/wan2.2_animate_14B_int8_convrot.safetensors | Wan2.2-Animate 主模型 | Apache-2.0 |

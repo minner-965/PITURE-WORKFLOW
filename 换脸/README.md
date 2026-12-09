@@ -28,6 +28,37 @@
 - 坐着口播先批量做，全身和动作多的排在后面。
 - 2026-12-07 起回到正式 ComfyUI（8189）的 Wan2.2-Animate 流程。MoCha、SAM3+SDPose 测试环境已删除，SCAIL-2 暂停。
 
+## 自定义节点包和 DWPose 模型（2026-12-09 从原机核对）
+
+ComfyUI 便携版目录是 `D:\AnimateSwap\ComfyUI\ComfyUI`（外层与 `python_embeded` 并排），节点装在其下的 `custom_nodes`。原机装了 6 个节点包，都是 `git clone` 下来的，复原时克隆后切到下面的提交：
+
+| 目录 | 来源 | 提交 |
+|---|---|---|
+| ComfyUI-GGUF | https://github.com/city96/ComfyUI-GGUF | 6ea2651 |
+| ComfyUI-KJNodes | https://github.com/kijai/ComfyUI-KJNodes | 3775437 |
+| ComfyUI-segment-anything-2 | https://github.com/kijai/ComfyUI-segment-anything-2 | 0c35fff |
+| ComfyUI-VideoHelperSuite | https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite | 775ae69 |
+| ComfyUI-WanVideoWrapper | https://github.com/kijai/ComfyUI-WanVideoWrapper | a7439db |
+| comfyui_controlnet_aux | https://github.com/Fannovel16/comfyui_controlnet_aux | c2655d2 |
+
+```
+cd D:\AnimateSwap\ComfyUI\ComfyUI\custom_nodes
+git clone <来源> ; git -C <目录> checkout <提交>
+```
+
+每个节点包装好后，用 ComfyUI 自带的 Python 装它的依赖：`..\..\python_embeded\python.exe -m pip install -r <目录>\requirements.txt`。
+
+DWPose 模型由 `comfyui_controlnet_aux` 首次运行时自动从 Hugging Face 下载，存在该节点包的 `ckpts` 目录里，不在 `models` 下。原机有这两份：
+
+| 文件（相对 `comfyui_controlnet_aux\ckpts`） | 来源仓库 | 用途 |
+|---|---|---|
+| hr16/DWPose-TorchScript-BatchSize5/dw-ll_ucoco_384_bs5.torchscript.pt | hr16/DWPose-TorchScript-BatchSize5 | 人体/脸部关键点（骨架） |
+| yzd-v/DWPose/yolox_l.onnx | yzd-v/DWPose | 人体检测 |
+
+人物跟踪用的 SAM3（`checkpoints/sam3.1_multiplex_fp16.safetensors`）是 ComfyUI 自带节点，不在 `custom_nodes` 里。`ComfyUI-segment-anything-2` 是 SAM2 的节点包，当前流程的 SAM3 步骤不依赖它。
+
+提交号来自 2026-12-09 的原机状态，这些节点更新很快，升级前先备份，节点改版后工作流可能要重新接线。
+
 ## 没有上传的
 
-模型（几十 GB）、ComfyUI 本体和自定义节点、参考照片、原片、配音和所有成片。模型名称、来源和许可证写在两份说明里。
+模型（几十 GB）、ComfyUI 本体和自定义节点的代码（来源和版本见上一节）、参考照片、原片、配音和所有成片。模型名称、来源和许可证写在两份说明里。
