@@ -10,7 +10,9 @@
 import ast
 import importlib.util
 import re
+import subprocess
 import sys
+import warnings
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -43,11 +45,26 @@ diffusers accelerate peft decord typing_extensions yt_dlp edge_tts dashscope cli
 win32file win32event win32process opencc omegaconf hydra""".split())
 
 
+def tracked():
+    """只看已提交进 Git 的文件，本地没加入 Git 的副本（第三方包等）不算。没有 Git 时退回全盘扫描。"""
+    try:
+        out = subprocess.run(["git", "-c", "core.quotepath=off", "ls-files", "-z", "--", *LINES],
+                             cwd=ROOT, capture_output=True, check=True).stdout
+        return [ROOT / name for name in out.decode("utf-8").split("\0") if name]
+    except (OSError, subprocess.CalledProcessError):
+        return [path for line in LINES for path in (ROOT / line).rglob("*") if path.is_file()]
+
+
+_TRACKED = None
+
+
 def files(suffixes):
-    for line in LINES:
-        for path in (ROOT / line).rglob("*"):
-            if path.is_file() and path.suffix in suffixes and not SKIP.intersection(path.parts):
-                yield path
+    global _TRACKED
+    if _TRACKED is None:
+        _TRACKED = tracked()
+    for path in _TRACKED:
+        if path.suffix in suffixes and not SKIP.intersection(path.parts) and path.is_file():
+            yield path
 
 
 def rel(path):
@@ -58,15 +75,22 @@ def check_required():
     return [f"缺少 {item}" for item in REQUIRED if not (ROOT / item).exists()]
 
 
+# MixCut 里用到、必须有文件声明的类型（上次上传漏掉过）
+REQUIRED_TYPES = ["WindowsFeishuCredential"]
+
+
 def check_csharp():
-    used, declared = {}, set()
+    used, declared, types = {}, set(), set()
     for path in files({".cs"}):
         text = path.read_text(encoding="utf-8-sig", errors="ignore")
         declared.update(re.findall(r"^\s*namespace\s+(MixCut[\w.]*)", text, re.M))
+        types.update(re.findall(r"\b(?:class|record|struct|interface|enum)\s+(\w+)", text))
         for name in re.findall(r"^using\s+(MixCut[\w.]*)\s*;", text, re.M):
             used.setdefault(name, path)
-    return [f"命名空间 {name} 没有任何文件声明（例如 {rel(path)} 在用）"
-            for name, path in sorted(used.items()) if name not in declared]
+    problems = [f"命名空间 {name} 没有任何文件声明（例如 {rel(path)} 在用）"
+                for name, path in sorted(used.items()) if name not in declared]
+    problems += [f"类型 {name} 没有任何文件声明，MixCut 编译会失败" for name in REQUIRED_TYPES if name not in types]
+    return problems
 
 
 def check_csproj():
@@ -87,11 +111,15 @@ def check_csproj():
 
 
 def check_javascript():
-    pattern = re.compile(r"""(?:from\s+|require\(\s*|import\(\s*)['"](\.{1,2}/[^'"]+)['"]""")
+    # (?<!\\n)：跳过写在字符串里的代码（测试里生成的假脚本）
+    pattern = re.compile(r"""(?<!\\n)(?:from\s+|require\(\s*|import\(\s*)['"](\.{1,2}/[^'"]+)['"]""")
     problems = []
     for path in files({".mjs", ".cjs", ".js", ".ts", ".tsx"}):
         for target in pattern.findall(path.read_text(encoding="utf-8", errors="ignore")):
-            base = path.parent / target
+            # node_modules 里的包按约定不上传；?scene、?project 是构建工具的查询参数，不属于文件名
+            if "node_modules" in target:
+                continue
+            base = path.parent / target.split("?")[0]
             candidates = [base] + [base.with_name(base.name + ext) for ext in (".js", ".mjs", ".cjs", ".ts", ".tsx", ".json")]
             candidates += [base / ("index" + ext) for ext in (".js", ".mjs", ".ts", ".tsx")]
             if not any(candidate.exists() for candidate in candidates):
@@ -108,7 +136,9 @@ def check_python():
     missing = {}
     for path in sources:
         try:
-            tree = ast.parse(path.read_bytes())
+            with warnings.catch_warnings():
+                warnings.simplefilter("ignore", SyntaxWarning)
+                tree = ast.parse(path.read_bytes())
         except SyntaxError:
             missing.setdefault("(语法错误)", rel(path))
             continue
