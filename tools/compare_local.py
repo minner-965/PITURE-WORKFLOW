@@ -18,6 +18,7 @@ import argparse
 import hashlib
 import json
 import os
+import subprocess
 import sys
 from pathlib import Path
 
@@ -41,6 +42,18 @@ MAP = [
     ("换脸/AnimateSwap工作流", "AnimateSwap工作流"),
     ("换脸/AnimateSwap", "@"),
 ]
+
+
+def tracked_files():
+    """仓库里已提交进 Git 的文件（按目录分组）。本机克隆里没提交的副本不算。"""
+    out = subprocess.run(["git", "-c", "core.quotepath=off", "ls-files", "-z"], cwd=ROOT,
+                         capture_output=True, check=True).stdout.decode("utf-8")
+    by_dir = {}
+    for name in out.split("\0"):
+        if name:
+            parent, _, base = name.rpartition("/")
+            by_dir.setdefault(parent, set()).add(base)
+    return by_dir
 
 
 def digest(path):
@@ -79,14 +92,18 @@ def main():
             continue
         pairs.append((repo, src, repo_rel))
 
+    by_dir = tracked_files()
     for repo, src, repo_rel in pairs:
         for dirpath, dirnames, filenames in os.walk(repo):
             dirnames[:] = [d for d in dirnames if d != ".git"]
             here = Path(dirpath)
             rel_dir = here.relative_to(repo)
             src_dir = src / rel_dir
-            tracked = set(filenames)
-            for name in filenames:
+            key = (repo_rel + ("/" + rel_dir.as_posix() if rel_dir.as_posix() != "." else ""))
+            tracked = by_dir.get(key, set())
+            dirnames[:] = [d for d in dirnames if (key + "/" + d) in by_dir
+                           or any(k.startswith(key + "/" + d + "/") for k in by_dir)]
+            for name in sorted(tracked):
                 rel = (rel_dir / name).as_posix()
                 shown = f"{repo_rel}/{rel}"
                 s = src_dir / name
@@ -105,7 +122,8 @@ def main():
                     if (entry.name not in tracked and entry.suffix.lower() in CODE_EXT
                             and entry.stat().st_size <= MAX_BYTES):
                         new_files.append(f"{repo_rel}/{(rel_dir / entry.name).as_posix()}  （{entry.stat().st_size} 字节）")
-                elif entry.is_dir() and entry.name not in SKIP and not (here / entry.name).exists():
+                elif entry.is_dir() and entry.name not in SKIP and not any(
+                        k == key + "/" + entry.name or k.startswith(key + "/" + entry.name + "/") for k in by_dir):
                     count = 0
                     for _, ds, fs in os.walk(entry):
                         ds[:] = [d for d in ds if d not in SKIP]
