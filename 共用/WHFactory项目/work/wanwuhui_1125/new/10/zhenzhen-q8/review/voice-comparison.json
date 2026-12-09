@@ -1,0 +1,44 @@
+{
+  "reference": {
+    "median_f0_band_hz": [
+      221.5,
+      271.5,
+      385.5
+    ],
+    "mean_heldout_cosine": 0.876
+  },
+  "readings": {
+    "work/wanwuhui_1125/new/08/narration.wav": {
+      "mean_heldout_cosine": 0.761,
+      "heldout_cosines": [
+        0.761,
+        0.767,
+        0.8,
+        0.706,
+        0.756,
+        0.776
+      ],
+      "f0_band_hz": [
+        216,
+        296,
+        400
+      ]
+    },
+    "work/wanwuhui_1125/new/10/narration.wav": {
+      "mean_heldout_cosine": 0.775,
+      "heldout_cosines": [
+        0.762,
+        0.772,
+        0.821,
+        0.728,
+        0.774,
+        0.793
+      ],
+      "f0_band_hz": [
+        219,
+        276,
+        390
+      ]
+    }
+  }
+}

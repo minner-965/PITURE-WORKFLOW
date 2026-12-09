@@ -1,0 +1,90 @@
+[
+  {
+    "source": "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python",
+    "dest": "runtime/python"
+  },
+  {
+    "source": "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell",
+    "dest": "runtime/pwsh"
+  },
+  {
+    "source": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\MixCut",
+    "dest": "runtime/MixCut"
+  },
+  {
+    "source": "C:\\Users\\Administrator\\AppData\\Local\\MixCut\\whisper-models",
+    "dest": "runtime/mixcut-store/whisper-models"
+  },
+  {
+    "source": "C:\\Users\\Administrator\\AppData\\Local\\MixCut\\demucs-models",
+    "dest": "runtime/mixcut-store/demucs-models"
+  },
+  {
+    "source": "C:\\Users\\Administrator\\Documents\\Codex\\2026-11-23\\https-github-com-roshangh-mixcut-windows\\work\\migration_factory\\runtime\\mixcut-store.sqlite",
+    "dest": "runtime/mixcut-store/mixcut.db"
+  },
+  {
+    "source": "C:\\Users\\Administrator\\Documents\\Codex\\2026-11-23\\https-github-com-roshangh-mixcut-windows\\work\\migration_factory\\runtime\\mixcut-settings.json",
+    "dest": "runtime/mixcut-store/settings.json"
+  },
+  {
+    "source": "C:\\Users\\Administrator\\Documents\\Codex\\2026-11-24\\https-pcp-kuaizi-co-creative-v5share\\work\\copy-1125\\scripts.json",
+    "dest": "runtime/history/scripts.json"
+  },
+  {
+    "source": "C:\\Users\\Administrator\\AppData\\Roaming\\MixCut\\Videos",
+    "dest": "runtime/mixcut-store/Videos"
+  },
+  {
+    "source": "C:\\Users\\Administrator\\AppData\\Roaming\\MixCut\\Thumbnails",
+    "dest": "runtime/mixcut-store/Thumbnails"
+  },
+  {
+    "source": "C:\\Users\\Administrator\\AppData\\Roaming\\MixCut\\Dubs",
+    "dest": "runtime/mixcut-store/Dubs"
+  },
+  {
+    "source": "C:\\Users\\Administrator\\AppData\\Roaming\\MixCut\\BGM",
+    "dest": "runtime/mixcut-store/BGM"
+  },
+  {
+    "source": "C:\\Users\\Administrator\\Documents\\Codex\\2026-11-24\\h\\work\\account-series\\chronicle\\check_speech.py",
+    "dest": "runtime/history/h-work/account-series/chronicle/check_speech.py"
+  },
+  {
+    "source": "C:\\Users\\Administrator\\Documents\\Codex\\2026-11-24\\h\\work\\account-series\\chronicle\\arrange.py",
+    "dest": "runtime/history/h-work/account-series/chronicle/arrange.py"
+  },
+  {
+    "source": "C:\\Users\\Administrator\\Documents\\Codex\\2026-11-24\\h\\work\\account-series\\2025-2026\\素材索引\\library.json",
+    "dest": "runtime/history/h-work/account-series/2025-2026/素材索引/library.json"
+  },
+  {
+    "source": "C:\\Users\\Administrator\\Documents\\Codex\\2026-11-24\\h\\work\\revision-tools\\pylib",
+    "dest": "runtime/history/h-work/revision-tools/pylib"
+  },
+  {
+    "source": "C:\\Users\\Administrator\\Documents\\Codex\\2026-11-24\\h\\work\\revision-tools\\instruments",
+    "dest": "runtime/history/h-work/revision-tools/instruments"
+  },
+  {
+    "source": "C:\\Users\\Administrator\\Documents\\Codex\\2026-11-24\\h\\work\\revision-tools\\kokoro-int8-multi-lang-v1_1",
+    "dest": "runtime/history/h-work/revision-tools/kokoro-int8-multi-lang-v1_1"
+  },
+  {
+    "source": "C:\\Users\\Administrator\\Documents\\Codex\\2026-11-24\\h\\work\\revision-tools\\sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17",
+    "dest": "runtime/history/h-work/revision-tools/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17"
+  },
+  {
+    "source": "C:\\Users\\Administrator\\Documents\\Codex\\2026-11-24\\h\\work\\hyperframes-tools\\ffmpeg\\bin\\ffmpeg.exe",
+    "dest": "runtime/history/h-work/hyperframes-tools/ffmpeg/bin/ffmpeg.exe"
+  },
+  {
+    "source": "C:\\Windows\\Fonts\\msyh.ttc",
+    "dest": "runtime/fonts/msyh.ttc"
+  },
+  {
+    "source": "C:\\Windows\\Fonts\\msyhbd.ttc",
+    "dest": "runtime/fonts/msyhbd.ttc"
+  }
+]

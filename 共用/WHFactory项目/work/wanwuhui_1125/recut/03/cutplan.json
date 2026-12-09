@@ -1,0 +1,468 @@
+[
+  {
+    "id": 0,
+    "key": "410e3e3a2f03f1043dd3dc9bf3c5be2476da0673b30d88dadc3d9de5f81f3b0e",
+    "source": "F:\\codex\\WHFactory\\media\\openings\\从瓶群里挑选补充剂-去水印版.mp4",
+    "first": 0,
+    "last": 61,
+    "frames": 61,
+    "trim": 0.36,
+    "motion": 2.44,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      720,
+      1280
+    ],
+    "transfer": "",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        0,
+        61
+      ]
+    ],
+    "content": "俯视瓶群，手从中拿起一瓶，带出首单数量的问题"
+  },
+  {
+    "id": 1,
+    "key": "0cde94b22f46e878094ecaa47b4187c0e7d31063a73254cfda012cf9333e8901",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.10.30\\分料.mov",
+    "first": 61,
+    "last": 136,
+    "frames": 75,
+    "trim": 0.06,
+    "motion": 3.0,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      938,
+      1666
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        1,
+        35
+      ],
+      [
+        2,
+        40
+      ]
+    ],
+    "content": "切进洁净车间，工作人员在台边分料"
+  },
+  {
+    "id": 2,
+    "key": "73164080b07963986d26140109f8ec85c05f8bbd19fe984cf785142fa9568958",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.10.30\\已完成灌装扣合瓶盖、流水线移动3.mp4",
+    "first": 136,
+    "last": 177,
+    "frames": 41,
+    "trim": 0.55,
+    "motion": 1.64,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      540,
+      960
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        3,
+        41
+      ]
+    ],
+    "content": "盖好的成品瓶沿流水线转弯"
+  },
+  {
+    "id": 3,
+    "key": "46f0adbeae64ff268928f1722c7e9a2afdd3d7d7bb207508454122584aecb238",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\开头\\药罐产品短视频制作需求 (6).mp4",
+    "first": 177,
+    "last": 249,
+    "frames": 72,
+    "trim": 0.68,
+    "motion": 2.88,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      720,
+      1280
+    ],
+    "transfer": "",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        4,
+        72
+      ]
+    ],
+    "content": "双手拿起样瓶，与上方品牌彩盒示意对照"
+  },
+  {
+    "id": 4,
+    "key": "278083889c7588c7b252642648090443275708864a04efe842fa7cdf37dcd900",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\海运港口（剪辑\\1.mp4",
+    "first": 249,
+    "last": 277,
+    "frames": 28,
+    "trim": 4.55,
+    "motion": 1.12,
+    "stretch": 1.0,
+    "area": [
+      0,
+      284,
+      720,
+      712
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.54,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        5,
+        28
+      ]
+    ],
+    "content": "日间海港引出跨境店试单"
+  },
+  {
+    "id": 5,
+    "key": "67cf9521d60b6d90e161e81130138b866fe872546aacb67eaf1cd6306d794037",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.10.30\\磨砂玻璃瓶流水线.mov",
+    "first": 277,
+    "last": 343,
+    "frames": 66,
+    "trim": 0.64,
+    "motion": 2.64,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1728,
+      3072
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        6,
+        42
+      ],
+      [
+        7,
+        24
+      ]
+    ],
+    "content": "俯看透明瓶转盘，把试单数量落到实物"
+  },
+  {
+    "id": 6,
+    "key": "e115bf7bc97b4bace91d4b815dac9e9aeeb7b0fa9b7604321df70af354a16dec",
+    "source": "F:\\codex\\WHFactory\\media\\openings\\开头素材1\\豆包-165134-蓝色桌面上的白色补充剂瓶-去水印版.mp4",
+    "first": 343,
+    "last": 424,
+    "frames": 81,
+    "trim": 0.43,
+    "motion": 3.24,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      720,
+      1280
+    ],
+    "transfer": "",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        7,
+        15
+      ],
+      [
+        8,
+        66
+      ]
+    ],
+    "content": "桌上拿起单瓶，同屏配比从一瓶一盒展开到三百盒"
+  },
+  {
+    "id": 7,
+    "key": "2b8e39be1e0b4bb233af166c9fae0e92346f16ead1d6112b1c64acabfe893202",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.11.2\\祛湿黑瓶贴瓶标（竖屏）.mp4",
+    "first": 424,
+    "last": 469,
+    "frames": 45,
+    "trim": 6.3,
+    "motion": 1.8,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "transfer": "arib-std-b67",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        9,
+        45
+      ]
+    ],
+    "content": "黑瓶经过贴标位置，用包材示意提示另核彩盒印数",
+    "hlg_highlight_peak": 40
+  },
+  {
+    "id": 8,
+    "key": "fb81bd57777f1c1264d68528ebfcf5dc561b722bf02e4540060671706cce74cc",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\开头\\药罐产品短视频制作需求 (1).mp4",
+    "first": 469,
+    "last": 535,
+    "frames": 66,
+    "trim": 1.29,
+    "motion": 2.64,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      720,
+      1280
+    ],
+    "transfer": "",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        10,
+        45
+      ],
+      [
+        11,
+        21
+      ]
+    ],
+    "content": "手将最后一个样瓶从抽屉里取出"
+  },
+  {
+    "id": 9,
+    "key": "f364129e100470e71c2974e8f9d0bd33f52cf5cd52c85d3285dd068c8c0e0eb3",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\开头\\药罐产品短视频制作需求 (11).mp4",
+    "first": 535,
+    "last": 583,
+    "frames": 48,
+    "trim": 0.86,
+    "motion": 1.92,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      720,
+      1280
+    ],
+    "transfer": "",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        11,
+        48
+      ]
+    ],
+    "content": "留在台面的单瓶轮廓，配未用彩盒的堆叠示意"
+  },
+  {
+    "id": 10,
+    "key": "877a7ea3032ae9ca6ceac346a5c0a703ac5590a9d6fc6b5a8ea9fe5aa8a38442",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.10.30\\操作机器2.mp4",
+    "first": 583,
+    "last": 659,
+    "frames": 76,
+    "trim": 0.06,
+    "motion": 3.04,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      720,
+      1278
+    ],
+    "transfer": "arib-std-b67",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        12,
+        34
+      ],
+      [
+        13,
+        42
+      ]
+    ],
+    "content": "操作员在厂内设备面板上核对设置",
+    "hlg_highlight_peak": 40
+  },
+  {
+    "id": 11,
+    "key": "5a3d1f3e0a07501f9e079c3a583a5ec06182d259015a80c826d75a08f68124a0",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.10.30\\磨砂玻璃瓶灌装粒子2.mov",
+    "first": 659,
+    "last": 710,
+    "frames": 51,
+    "trim": 3.16,
+    "motion": 2.04,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1728,
+      3072
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        14,
+        51
+      ]
+    ],
+    "content": "灌装工位特写，对应成品最少做多少瓶"
+  },
+  {
+    "id": 12,
+    "key": "619ae8bb630bdcb7e1e500693fb23b5346e23635d445a77a67e3cbe8d9e1b193",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\开头\\药罐产品短视频制作需求 (5).mp4",
+    "first": 710,
+    "last": 802,
+    "frames": 92,
+    "trim": 0.17,
+    "motion": 3.68,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      720,
+      1280
+    ],
+    "transfer": "",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        15,
+        47
+      ],
+      [
+        16,
+        45
+      ]
+    ],
+    "content": "样瓶在自然光下，与彩盒起印和余盒成本的图示并置"
+  },
+  {
+    "id": 13,
+    "key": "1a7166bd89483b2097ed32f5d2763ceef526a21ca34a7f44d98c2f81c6772809",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.10.30\\瓶子在流水线上移动.mp4",
+    "first": 802,
+    "last": 887,
+    "frames": 85,
+    "trim": 4.36,
+    "motion": 3.4,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "transfer": "arib-std-b67",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        17,
+        52
+      ],
+      [
+        18,
+        33
+      ]
+    ],
+    "content": "由近及远看完整输送线，衔接下次补货和两笔账",
+    "hlg_highlight_peak": 40
+  },
+  {
+    "id": 14,
+    "key": "ede68be2e3f2070ecf02e7dd33776c5b7e7031b734c61d6ec6312331ea9f2385",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\开头\\药罐产品短视频制作需求 (4).mp4",
+    "first": 887,
+    "last": 957,
+    "frames": 70,
+    "trim": 1.12,
+    "motion": 2.8,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      720,
+      1280
+    ],
+    "transfer": "",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        19,
+        70
+      ]
+    ],
+    "content": "用桌面上的样瓶收束首单数量的决定"
+  }
+]

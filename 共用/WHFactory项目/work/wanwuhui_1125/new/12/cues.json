@@ -1,0 +1,142 @@
+[
+  {
+    "id": 0,
+    "text": "渠道一开口要独家",
+    "first": 0,
+    "last": 48,
+    "hook": true
+  },
+  {
+    "id": 1,
+    "text": "我会先把礼盒拆开",
+    "first": 48,
+    "last": 98,
+    "hook": false
+  },
+  {
+    "id": 2,
+    "text": "比如你的跨境店卖单瓶软胶囊",
+    "first": 98,
+    "last": 167,
+    "hook": false
+  },
+  {
+    "id": 3,
+    "text": "这次给直播间",
+    "first": 167,
+    "last": 200,
+    "hook": false
+  },
+  {
+    "id": 4,
+    "text": "配了个双瓶礼盒",
+    "first": 200,
+    "last": 241,
+    "hook": false
+  },
+  {
+    "id": 5,
+    "text": "对方说“这款只给我卖”",
+    "first": 241,
+    "last": 289,
+    "hook": false
+  },
+  {
+    "id": 6,
+    "text": "你以为他说的是礼盒",
+    "first": 289,
+    "last": 340,
+    "hook": false
+  },
+  {
+    "id": 7,
+    "text": "可要是他指的是里面那瓶",
+    "first": 340,
+    "last": 385,
+    "hook": false
+  },
+  {
+    "id": 8,
+    "text": "你自己店里那款还卖不卖？",
+    "first": 385,
+    "last": 445,
+    "hook": false
+  },
+  {
+    "id": 9,
+    "text": "把单瓶和礼盒摆在一起",
+    "first": 445,
+    "last": 492,
+    "hook": false
+  },
+  {
+    "id": 10,
+    "text": "让他指给你看",
+    "first": 492,
+    "last": 528,
+    "hook": false
+  },
+  {
+    "id": 11,
+    "text": "你在万物荟选成熟配方",
+    "first": 528,
+    "last": 581,
+    "hook": false
+  },
+  {
+    "id": 12,
+    "text": "做自己的牌子",
+    "first": 581,
+    "last": 612,
+    "hook": false
+  },
+  {
+    "id": 13,
+    "text": "如果对方连配方也想独家用",
+    "first": 612,
+    "last": 676,
+    "hook": false
+  },
+  {
+    "id": 14,
+    "text": "这件事得跟我们另外谈",
+    "first": 676,
+    "last": 736,
+    "hook": false
+  },
+  {
+    "id": 15,
+    "text": "他看中的就是礼盒？",
+    "first": 736,
+    "last": 777,
+    "hook": false
+  },
+  {
+    "id": 16,
+    "text": "那下一句就好问了",
+    "first": 777,
+    "last": 813,
+    "hook": false
+  },
+  {
+    "id": 17,
+    "text": "“这个双瓶装",
+    "first": 813,
+    "last": 836,
+    "hook": false
+  },
+  {
+    "id": 18,
+    "text": "你想在哪个平台独家卖",
+    "first": 836,
+    "last": 878,
+    "hook": false
+  },
+  {
+    "id": 19,
+    "text": "卖到几月？”",
+    "first": 878,
+    "last": 910,
+    "hook": false
+  }
+]

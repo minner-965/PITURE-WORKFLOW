@@ -1,0 +1,362 @@
+[
+  {
+    "id": 0,
+    "text": "渠道一开口要独家",
+    "first": 0,
+    "last": 48,
+    "hook": true,
+    "box": [
+      279,
+      1468,
+      801,
+      1534
+    ],
+    "font_px": 65,
+    "nominal_px": 65,
+    "ink_width": 522,
+    "width_fraction": 0.4833,
+    "rows": 1
+  },
+  {
+    "id": 1,
+    "text": "我会先把礼盒拆开",
+    "first": 48,
+    "last": 98,
+    "hook": false,
+    "box": [
+      279,
+      1469,
+      801,
+      1535
+    ],
+    "font_px": 65,
+    "nominal_px": 65,
+    "ink_width": 522,
+    "width_fraction": 0.4833,
+    "rows": 1
+  },
+  {
+    "id": 2,
+    "text": "比如你的跨境店卖单瓶软胶囊",
+    "first": 98,
+    "last": 167,
+    "hook": false,
+    "box": [
+      71,
+      1462,
+      1009,
+      1535
+    ],
+    "font_px": 72,
+    "nominal_px": 72,
+    "ink_width": 938,
+    "width_fraction": 0.8685,
+    "rows": 1
+  },
+  {
+    "id": 3,
+    "text": "这次给直播间",
+    "first": 167,
+    "last": 200,
+    "hook": false,
+    "box": [
+      260,
+      1445,
+      820,
+      1538
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 560,
+    "width_fraction": 0.5185,
+    "rows": 1
+  },
+  {
+    "id": 4,
+    "text": "配了个双瓶礼盒",
+    "first": 200,
+    "last": 241,
+    "hook": false,
+    "box": [
+      213,
+      1446,
+      866,
+      1538
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 653,
+    "width_fraction": 0.6046,
+    "rows": 1
+  },
+  {
+    "id": 5,
+    "text": "对方说“这款只给我卖”",
+    "first": 241,
+    "last": 289,
+    "hook": false,
+    "box": [
+      71,
+      1452,
+      1008,
+      1538
+    ],
+    "font_px": 85,
+    "nominal_px": 85,
+    "ink_width": 937,
+    "width_fraction": 0.8676,
+    "rows": 1
+  },
+  {
+    "id": 6,
+    "text": "你以为他说的是礼盒",
+    "first": 289,
+    "last": 340,
+    "hook": false,
+    "box": [
+      120,
+      1445,
+      959,
+      1538
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 839,
+    "width_fraction": 0.7769,
+    "rows": 1
+  },
+  {
+    "id": 7,
+    "text": "可要是他指的是里面那瓶",
+    "first": 340,
+    "last": 385,
+    "hook": false,
+    "box": [
+      71,
+      1452,
+      1008,
+      1537
+    ],
+    "font_px": 85,
+    "nominal_px": 85,
+    "ink_width": 937,
+    "width_fraction": 0.8676,
+    "rows": 1
+  },
+  {
+    "id": 8,
+    "text": "你自己店里那款还卖不卖？",
+    "first": 385,
+    "last": 445,
+    "hook": false,
+    "box": [
+      71,
+      1458,
+      1009,
+      1537
+    ],
+    "font_px": 78,
+    "nominal_px": 78,
+    "ink_width": 938,
+    "width_fraction": 0.8685,
+    "rows": 1
+  },
+  {
+    "id": 9,
+    "text": "把单瓶和礼盒摆在一起",
+    "first": 445,
+    "last": 492,
+    "hook": false,
+    "box": [
+      74,
+      1445,
+      1006,
+      1539
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 932,
+    "width_fraction": 0.863,
+    "rows": 1
+  },
+  {
+    "id": 10,
+    "text": "让他指给你看",
+    "first": 492,
+    "last": 528,
+    "hook": false,
+    "box": [
+      260,
+      1445,
+      820,
+      1537
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 560,
+    "width_fraction": 0.5185,
+    "rows": 1
+  },
+  {
+    "id": 11,
+    "text": "你在万物荟选成熟配方",
+    "first": 528,
+    "last": 581,
+    "hook": false,
+    "box": [
+      74,
+      1445,
+      1006,
+      1539
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 932,
+    "width_fraction": 0.863,
+    "rows": 1
+  },
+  {
+    "id": 12,
+    "text": "做自己的牌子",
+    "first": 581,
+    "last": 612,
+    "hook": false,
+    "box": [
+      260,
+      1445,
+      820,
+      1538
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 560,
+    "width_fraction": 0.5185,
+    "rows": 1
+  },
+  {
+    "id": 13,
+    "text": "如果对方连配方也想独家用",
+    "first": 612,
+    "last": 676,
+    "hook": false,
+    "box": [
+      71,
+      1458,
+      1009,
+      1536
+    ],
+    "font_px": 78,
+    "nominal_px": 78,
+    "ink_width": 938,
+    "width_fraction": 0.8685,
+    "rows": 1
+  },
+  {
+    "id": 14,
+    "text": "这件事得跟我们另外谈",
+    "first": 676,
+    "last": 736,
+    "hook": false,
+    "box": [
+      74,
+      1445,
+      1006,
+      1539
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 932,
+    "width_fraction": 0.863,
+    "rows": 1
+  },
+  {
+    "id": 15,
+    "text": "他看中的就是礼盒？",
+    "first": 736,
+    "last": 777,
+    "hook": false,
+    "box": [
+      120,
+      1445,
+      959,
+      1538
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 839,
+    "width_fraction": 0.7769,
+    "rows": 1
+  },
+  {
+    "id": 16,
+    "text": "那下一句就好问了",
+    "first": 777,
+    "last": 813,
+    "hook": false,
+    "box": [
+      167,
+      1445,
+      913,
+      1538
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 746,
+    "width_fraction": 0.6907,
+    "rows": 1
+  },
+  {
+    "id": 17,
+    "text": "“这个双瓶装",
+    "first": 813,
+    "last": 836,
+    "hook": false,
+    "box": [
+      260,
+      1445,
+      820,
+      1538
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 560,
+    "width_fraction": 0.5185,
+    "rows": 1
+  },
+  {
+    "id": 18,
+    "text": "你想在哪个平台独家卖",
+    "first": 836,
+    "last": 878,
+    "hook": false,
+    "box": [
+      74,
+      1445,
+      1006,
+      1538
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 932,
+    "width_fraction": 0.863,
+    "rows": 1
+  },
+  {
+    "id": 19,
+    "text": "卖到几月？”",
+    "first": 878,
+    "last": 910,
+    "hook": false,
+    "box": [
+      260,
+      1445,
+      820,
+      1538
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 560,
+    "width_fraction": 0.5185,
+    "rows": 1
+  }
+]

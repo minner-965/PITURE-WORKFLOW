@@ -1,0 +1,25 @@
+{
+  "file": "F:\\codex\\WHFactory\\project\\outputs\\万物荟跨境口播三条-企业宣传配乐版\\01-第一款粉包，为什么先试一杯.mp4",
+  "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\剪映音乐\\42effb2137245851f6124ad5e9a9bb3f.m4a",
+  "previous_track": "bdf5178fde9fb686e0fa1347374aa8f0.m4a",
+  "source_start": 30.568,
+  "bpm": 100.2,
+  "duration": 48,
+  "frames": 1200,
+  "encoded_video_hash": "SHA256=996e20e22814fd66b0bdbd309fe2a7a3d973e94fbf38d9cee5cfdd7f6ced1cbd",
+  "loudness": {
+    "input_i": "-16.00",
+    "input_tp": "-2.49",
+    "input_lra": "3.20",
+    "input_thresh": "-26.32",
+    "output_i": "-15.91",
+    "output_tp": "-1.87",
+    "output_lra": "3.40",
+    "output_thresh": "-26.16",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.09"
+  },
+  "speech_over_bed_db": 13.47,
+  "aac_correlation": 0.999916,
+  "voice_sha256": "1072d114ab6bd45c4a32a9513a224901cff9cbf0c3360f40d4be20c057b93ad9"
+}

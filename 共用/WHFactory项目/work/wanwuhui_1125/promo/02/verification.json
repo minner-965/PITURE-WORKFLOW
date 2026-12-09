@@ -1,0 +1,25 @@
+{
+  "file": "F:\\codex\\WHFactory\\project\\outputs\\万物荟跨境口播三条-企业宣传配乐版\\02-香港仓发货，产地怎么填.mp4",
+  "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\剪映音乐\\922abfa29e4d93e91e77e1d3801084ac.m4a",
+  "previous_track": "134e54fca432ef03c877f96fb71909ac.m4a",
+  "source_start": 3.201,
+  "bpm": 90.0,
+  "duration": 47,
+  "frames": 1175,
+  "encoded_video_hash": "SHA256=5cdd712400aa8d70e95fb9fb6d39ebaece50ff17c5b97ca6de13d8f597be93a7",
+  "loudness": {
+    "input_i": "-16.00",
+    "input_tp": "-2.36",
+    "input_lra": "4.60",
+    "input_thresh": "-26.28",
+    "output_i": "-16.45",
+    "output_tp": "-2.28",
+    "output_lra": "4.00",
+    "output_thresh": "-26.73",
+    "normalization_type": "dynamic",
+    "target_offset": "0.45"
+  },
+  "speech_over_bed_db": 13.95,
+  "aac_correlation": 0.99985,
+  "voice_sha256": "1a8ead3526aeab349dff535f4b1c91784e55fc8d276b333a366627066c01e216"
+}

@@ -1,0 +1,32 @@
+{
+  "file": "F:\\codex\\WHFactory\\project\\outputs\\万物荟工厂推广-配音试片\\05-六十粒胶囊，要用多大的瓶-真真重录.mp4",
+  "bytes": 35951216,
+  "indexed_at": "2026-11-26T14:45:24+08:00",
+  "music": {
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\剪映音乐\\e21773ba536aa4f2fe11ee271005f6d5.m4a",
+    "start": 34.75,
+    "bpm": 109.9,
+    "speaking_margin_db": 21.5,
+    "fixed_master_gain_db": -5.85
+  },
+  "captions": 18,
+  "min_caption_match": 1.0,
+  "caption_width_range": [
+    0.8102,
+    0.875
+  ],
+  "frames": 1076,
+  "seconds": 43.04,
+  "unique_shots": 17,
+  "voice": "真真",
+  "profile": "5f44ffc0",
+  "studio": "VoiceStudio",
+  "engine": "moss-tts-nano",
+  "tempo": 1.1005,
+  "aac_correlation": 0.999953,
+  "voice_correlation": 0.999988,
+  "true_peak_dbtp": -2.02,
+  "integrated_lufs": -15.92,
+  "longest_internal_pause": 0.86,
+  "last_line_correlation": 0.999976
+}

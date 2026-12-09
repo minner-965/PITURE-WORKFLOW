@@ -1,0 +1,27 @@
+{
+  "file": "F:\\codex\\WHFactory\\project\\outputs\\万物荟工厂推广-04至06\\05-六十粒胶囊，要用多大的瓶.mp4",
+  "bytes": 34921164,
+  "indexed_at": "2026-11-26T10:58:44+08:00",
+  "music": {
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\剪映音乐\\e21773ba536aa4f2fe11ee271005f6d5.m4a",
+    "start": 34.75,
+    "bpm": 109.9,
+    "speaking_margin_db": 21.5
+  },
+  "captions": 18,
+  "min_caption_match": 1.0,
+  "caption_width_range": [
+    0.8102,
+    0.875
+  ],
+  "frames": 1076,
+  "seconds": 43.04,
+  "unique_shots": 17,
+  "voice": "杨平",
+  "tempo": 1.10054,
+  "aac_correlation": 0.99995,
+  "voice_correlation": 0.999991,
+  "true_peak_dbtp": -1.48,
+  "integrated_lufs": -11.46,
+  "longest_internal_pause": 0.84
+}

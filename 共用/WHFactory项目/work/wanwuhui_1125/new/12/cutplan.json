@@ -1,0 +1,513 @@
+[
+  {
+    "id": 0,
+    "key": "9ca5801e01ddd752c72cf46f4fd5d535bac952d364b70acabb6d8fefb228d6ba",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\横屏剪辑素材\\26.10.30\\2026-05-28 141831.mp4",
+    "first": 0,
+    "last": 48,
+    "frames": 48,
+    "trim": 0.42,
+    "motion": 1.92,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1280,
+      720
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.52,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        0,
+        48
+      ]
+    ],
+    "content": "2026-05-28 141831"
+  },
+  {
+    "id": 1,
+    "key": "5411e667155dccae8eb4f6db5061af24972352039015f4deb17c75c51c6aa0a3",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\开头\\药罐产品短视频制作需求.mp4",
+    "first": 48,
+    "last": 98,
+    "frames": 50,
+    "trim": 2.15,
+    "motion": 2.0,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      720,
+      1280
+    ],
+    "transfer": "",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        1,
+        50
+      ]
+    ],
+    "content": "药罐产品短视频制作需求"
+  },
+  {
+    "id": 2,
+    "key": "56fd4939fe3bf7956348257f637676e9904ad44c583dd44f2949dc73a708ea74",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\横屏剪辑素材\\26.10.30\\2026-05-28 141836_20261030_172047.mp4",
+    "first": 98,
+    "last": 167,
+    "frames": 69,
+    "trim": 2.65,
+    "motion": 2.76,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1280,
+      720
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.42,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        2,
+        69
+      ]
+    ],
+    "content": "2026-05-28 141836_20261030_172047"
+  },
+  {
+    "id": 3,
+    "key": "73164080b07963986d26140109f8ec85c05f8bbd19fe984cf785142fa9568958",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.10.30\\已完成灌装扣合瓶盖、流水线移动3.mp4",
+    "first": 167,
+    "last": 200,
+    "frames": 33,
+    "trim": 0.05,
+    "motion": 1.32,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      540,
+      960
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        3,
+        33
+      ]
+    ],
+    "content": "已完成灌装扣合瓶盖、流水线移动3"
+  },
+  {
+    "id": 4,
+    "key": "66e518f548165208a6715ffed59cc953b2e5fa987b1de32b6491b9887487c7b7",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.10.30\\已完成灌装扣合瓶盖、流水线移动2.mp4",
+    "first": 200,
+    "last": 241,
+    "frames": 41,
+    "trim": 0.05,
+    "motion": 1.64,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      540,
+      960
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        4,
+        41
+      ]
+    ],
+    "content": "已完成灌装扣合瓶盖、流水线移动2"
+  },
+  {
+    "id": 5,
+    "key": "4583acb6fbd565b26859127bd06d6aaf0e4b9b5b351dcc362f8df5580e4e2674",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\合作画面（剪辑\\16.mp4",
+    "first": 241,
+    "last": 340,
+    "frames": 99,
+    "trim": 14.3,
+    "motion": 3.96,
+    "stretch": 1.0,
+    "area": [
+      0,
+      304,
+      720,
+      672
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.55,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        5,
+        48
+      ],
+      [
+        6,
+        51
+      ]
+    ],
+    "content": "16"
+  },
+  {
+    "id": 6,
+    "key": "ad10cf68b664a4a9b5c1dd8e4abf7f498b315c0d2c8ae54ab842eae3d1e193ab",
+    "source": "F:\\codex\\WHFactory\\media\\openings\\开头素材1\\豆包生成视频-去水印版.mp4",
+    "first": 340,
+    "last": 385,
+    "frames": 45,
+    "trim": 0.36,
+    "motion": 1.8,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      720,
+      1280
+    ],
+    "transfer": "",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        7,
+        45
+      ]
+    ],
+    "content": "豆包生成视频-去水印版"
+  },
+  {
+    "id": 7,
+    "key": "410e3e3a2f03f1043dd3dc9bf3c5be2476da0673b30d88dadc3d9de5f81f3b0e",
+    "source": "F:\\codex\\WHFactory\\media\\openings\\从瓶群里挑选补充剂-去水印版.mp4",
+    "first": 385,
+    "last": 445,
+    "frames": 60,
+    "trim": 0.19,
+    "motion": 2.4,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      720,
+      1280
+    ],
+    "transfer": "",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        8,
+        60
+      ]
+    ],
+    "content": "从瓶群里挑选补充剂-去水印版"
+  },
+  {
+    "id": 8,
+    "key": "56fd4939fe3bf7956348257f637676e9904ad44c583dd44f2949dc73a708ea74",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\横屏剪辑素材\\26.10.30\\2026-05-28 141836_20261030_172047.mp4",
+    "first": 445,
+    "last": 528,
+    "frames": 83,
+    "trim": 0.07,
+    "motion": 3.32,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1280,
+      720
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.46,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        9,
+        47
+      ],
+      [
+        10,
+        36
+      ]
+    ],
+    "content": "2026-05-28 141836_20261030_172047"
+  },
+  {
+    "id": 9,
+    "key": "0eb7f521e48cf674480639e27155f303e7d42096ba598cab4382c6d0e15f02fd",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\横屏剪辑素材\\26.10.30\\2026-10-08 170546_20261030_172050.mp4",
+    "first": 528,
+    "last": 581,
+    "frames": 53,
+    "trim": 6.9,
+    "motion": 2.12,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      3840,
+      2160
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.54,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        11,
+        53
+      ]
+    ],
+    "content": "2026-10-08 170546_20261030_172050"
+  },
+  {
+    "id": 10,
+    "key": "2b8e39be1e0b4bb233af166c9fae0e92346f16ead1d6112b1c64acabfe893202",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.11.2\\祛湿黑瓶贴瓶标（竖屏）.mp4",
+    "first": 581,
+    "last": 612,
+    "frames": 31,
+    "trim": 9.3,
+    "motion": 1.24,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "transfer": "arib-std-b67",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        12,
+        31
+      ]
+    ],
+    "content": "祛湿黑瓶贴瓶标（竖屏）",
+    "hlg_highlight_peak": 40
+  },
+  {
+    "id": 11,
+    "key": "7f83f72a5c87ce65f1acf7bc56474092b97747e6e68080cc7b4d4ec77805bb57",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\横屏剪辑素材\\26.10.30\\2026-10-08 164444.mp4",
+    "first": 612,
+    "last": 676,
+    "frames": 64,
+    "trim": 6.0,
+    "motion": 2.56,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      3840,
+      2160
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.54,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        13,
+        64
+      ]
+    ],
+    "content": "2026-10-08 164444"
+  },
+  {
+    "id": 12,
+    "key": "4583acb6fbd565b26859127bd06d6aaf0e4b9b5b351dcc362f8df5580e4e2674",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\合作画面（剪辑\\16.mp4",
+    "first": 676,
+    "last": 736,
+    "frames": 60,
+    "trim": 20.2,
+    "motion": 2.4,
+    "stretch": 1.0,
+    "area": [
+      0,
+      304,
+      720,
+      672
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.42,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        14,
+        60
+      ]
+    ],
+    "content": "16"
+  },
+  {
+    "id": 13,
+    "key": "5411e667155dccae8eb4f6db5061af24972352039015f4deb17c75c51c6aa0a3",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\开头\\药罐产品短视频制作需求.mp4",
+    "first": 736,
+    "last": 777,
+    "frames": 41,
+    "trim": 0.05,
+    "motion": 1.64,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      720,
+      1280
+    ],
+    "transfer": "",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        15,
+        41
+      ]
+    ],
+    "content": "药罐产品短视频制作需求"
+  },
+  {
+    "id": 14,
+    "key": "476fa6194833a90c91d65f9a469f5051db4547b3b4a52260137089df6d9b153d",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\合作画面（剪辑\\1.mp4",
+    "first": 777,
+    "last": 813,
+    "frames": 36,
+    "trim": 1.7,
+    "motion": 1.44,
+    "stretch": 1.0,
+    "area": [
+      0,
+      324,
+      720,
+      632
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.56,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        16,
+        36
+      ]
+    ],
+    "content": "1"
+  },
+  {
+    "id": 15,
+    "key": "603f5c39845c2b566d611702277682ad17771b858836f8e5820323c61b909c3d",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\横屏剪辑素材\\26.10.30\\2026-05-28 141839_20261030_172047.mp4",
+    "first": 813,
+    "last": 842,
+    "frames": 29,
+    "trim": 0.25,
+    "motion": 1.16,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1280,
+      720
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.61,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        17,
+        23
+      ],
+      [
+        18,
+        6
+      ]
+    ],
+    "content": "2026-05-28 141839_20261030_172047"
+  },
+  {
+    "id": 16,
+    "key": "2b8e39be1e0b4bb233af166c9fae0e92346f16ead1d6112b1c64acabfe893202",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.11.2\\祛湿黑瓶贴瓶标（竖屏）.mp4",
+    "first": 842,
+    "last": 910,
+    "frames": 68,
+    "trim": 17.4,
+    "motion": 2.72,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "transfer": "arib-std-b67",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        18,
+        36
+      ],
+      [
+        19,
+        32
+      ]
+    ],
+    "content": "祛湿黑瓶贴瓶标（竖屏）",
+    "hlg_highlight_peak": 40
+  }
+]

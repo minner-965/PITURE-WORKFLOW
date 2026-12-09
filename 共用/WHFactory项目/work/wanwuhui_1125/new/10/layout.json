@@ -1,0 +1,398 @@
+[
+  {
+    "id": 0,
+    "text": "都写五百毫克",
+    "first": 0,
+    "last": 34,
+    "hook": true,
+    "box": [
+      344,
+      1468,
+      736,
+      1534
+    ],
+    "font_px": 65,
+    "nominal_px": 65,
+    "ink_width": 392,
+    "width_fraction": 0.363,
+    "rows": 1
+  },
+  {
+    "id": 1,
+    "text": "怎么差了一半？",
+    "first": 34,
+    "last": 68,
+    "hook": false,
+    "box": [
+      311,
+      1468,
+      768,
+      1533
+    ],
+    "font_px": 65,
+    "nominal_px": 65,
+    "ink_width": 457,
+    "width_fraction": 0.4231,
+    "rows": 1
+  },
+  {
+    "id": 2,
+    "text": "你给跨境店选蓝莓粉胶囊",
+    "first": 68,
+    "last": 127,
+    "hook": false,
+    "box": [
+      71,
+      1452,
+      1008,
+      1537
+    ],
+    "font_px": 85,
+    "nominal_px": 85,
+    "ink_width": 937,
+    "width_fraction": 0.8676,
+    "rows": 1
+  },
+  {
+    "id": 3,
+    "text": "两家都报六十粒一瓶",
+    "first": 127,
+    "last": 175,
+    "hook": false,
+    "box": [
+      120,
+      1445,
+      959,
+      1538
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 839,
+    "width_fraction": 0.7769,
+    "rows": 1
+  },
+  {
+    "id": 4,
+    "text": "蓝莓粉那一栏",
+    "first": 175,
+    "last": 208,
+    "hook": false,
+    "box": [
+      260,
+      1445,
+      820,
+      1538
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 560,
+    "width_fraction": 0.5185,
+    "rows": 1
+  },
+  {
+    "id": 5,
+    "text": "也都写着五百毫克",
+    "first": 208,
+    "last": 247,
+    "hook": false,
+    "box": [
+      167,
+      1444,
+      913,
+      1538
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 746,
+    "width_fraction": 0.6907,
+    "rows": 1
+  },
+  {
+    "id": 6,
+    "text": "往旁边看两个字",
+    "first": 247,
+    "last": 290,
+    "hook": false,
+    "box": [
+      213,
+      1444,
+      866,
+      1539
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 653,
+    "width_fraction": 0.6046,
+    "rows": 1
+  },
+  {
+    "id": 7,
+    "text": "一家写“每粒”",
+    "first": 290,
+    "last": 327,
+    "hook": false,
+    "box": [
+      213,
+      1445,
+      866,
+      1538
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 653,
+    "width_fraction": 0.6046,
+    "rows": 1
+  },
+  {
+    "id": 8,
+    "text": "另一家写“每份”",
+    "first": 327,
+    "last": 364,
+    "hook": false,
+    "box": [
+      167,
+      1445,
+      913,
+      1538
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 746,
+    "width_fraction": 0.6907,
+    "rows": 1
+  },
+  {
+    "id": 9,
+    "text": "再往下看",
+    "first": 364,
+    "last": 389,
+    "hook": false,
+    "box": [
+      353,
+      1445,
+      727,
+      1537
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 374,
+    "width_fraction": 0.3463,
+    "rows": 1
+  },
+  {
+    "id": 10,
+    "text": "两粒才算一份",
+    "first": 389,
+    "last": 429,
+    "hook": false,
+    "box": [
+      260,
+      1445,
+      820,
+      1538
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 560,
+    "width_fraction": 0.5185,
+    "rows": 1
+  },
+  {
+    "id": 11,
+    "text": "算到一粒",
+    "first": 429,
+    "last": 447,
+    "hook": false,
+    "box": [
+      353,
+      1445,
+      727,
+      1538
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 374,
+    "width_fraction": 0.3463,
+    "rows": 1
+  },
+  {
+    "id": 12,
+    "text": "后一家放的蓝莓粉",
+    "first": 447,
+    "last": 483,
+    "hook": false,
+    "box": [
+      167,
+      1445,
+      913,
+      1538
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 746,
+    "width_fraction": 0.6907,
+    "rows": 1
+  },
+  {
+    "id": 13,
+    "text": "就只有二百五十毫克",
+    "first": 483,
+    "last": 540,
+    "hook": false,
+    "box": [
+      120,
+      1445,
+      959,
+      1538
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 839,
+    "width_fraction": 0.7769,
+    "rows": 1
+  },
+  {
+    "id": 14,
+    "text": "在万物荟谈打样",
+    "first": 540,
+    "last": 584,
+    "hook": false,
+    "box": [
+      213,
+      1445,
+      866,
+      1539
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 653,
+    "width_fraction": 0.6046,
+    "rows": 1
+  },
+  {
+    "id": 15,
+    "text": "我会跟你先定",
+    "first": 584,
+    "last": 614,
+    "hook": false,
+    "box": [
+      260,
+      1445,
+      820,
+      1539
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 560,
+    "width_fraction": 0.5185,
+    "rows": 1
+  },
+  {
+    "id": 16,
+    "text": "每粒要放多少",
+    "first": 614,
+    "last": 652,
+    "hook": false,
+    "box": [
+      260,
+      1445,
+      820,
+      1539
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 560,
+    "width_fraction": 0.5185,
+    "rows": 1
+  },
+  {
+    "id": 17,
+    "text": "下次询价，你可以直接说",
+    "first": 652,
+    "last": 709,
+    "hook": false,
+    "box": [
+      71,
+      1452,
+      1008,
+      1537
+    ],
+    "font_px": 85,
+    "nominal_px": 85,
+    "ink_width": 937,
+    "width_fraction": 0.8676,
+    "rows": 1
+  },
+  {
+    "id": 18,
+    "text": "“每粒蓝莓粉五百毫克",
+    "first": 709,
+    "last": 761,
+    "hook": false,
+    "box": [
+      74,
+      1445,
+      1006,
+      1538
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 932,
+    "width_fraction": 0.863,
+    "rows": 1
+  },
+  {
+    "id": 19,
+    "text": "六十粒装一瓶，按这个报。”",
+    "first": 761,
+    "last": 837,
+    "hook": false,
+    "box": [
+      71,
+      1463,
+      1009,
+      1536
+    ],
+    "font_px": 72,
+    "nominal_px": 72,
+    "ink_width": 938,
+    "width_fraction": 0.8685,
+    "rows": 1
+  },
+  {
+    "id": 20,
+    "text": "同一句话发给两家",
+    "first": 837,
+    "last": 876,
+    "hook": false,
+    "box": [
+      167,
+      1445,
+      913,
+      1538
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 746,
+    "width_fraction": 0.6907,
+    "rows": 1
+  },
+  {
+    "id": 21,
+    "text": "这回再比一瓶差多少钱",
+    "first": 876,
+    "last": 939,
+    "hook": false,
+    "box": [
+      74,
+      1445,
+      1006,
+      1539
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 932,
+    "width_fraction": 0.863,
+    "rows": 1
+  }
+]

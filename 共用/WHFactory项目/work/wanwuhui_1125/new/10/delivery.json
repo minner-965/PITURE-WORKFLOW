@@ -1,0 +1,49 @@
+{
+  "file": "F:\\codex\\WHFactory\\project\\outputs\\万物荟工厂推广-10至12-真真\\10-报价单上那两个字.mp4",
+  "bytes": 35093275,
+  "indexed_at": "2026-11-27T05:07:45-05:00",
+  "music": {
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\剪映音乐\\42effb2137245851f6124ad5e9a9bb3f.m4a",
+    "start": 69.6,
+    "bpm": 100.2,
+    "speaking_margin_db": 21.5,
+    "fixed_master_gain_db": -4.64
+  },
+  "captions": 22,
+  "min_caption_match": 1.0,
+  "caption_width_range": [
+    0.3463,
+    0.8685
+  ],
+  "frames": 939,
+  "seconds": 37.56,
+  "outro_seconds": 0,
+  "unique_shots": 13,
+  "studio": "VoiceStudio",
+  "voice": "真真",
+  "profile": "5f44ffc0",
+  "engine": "cosyvoice-gguf",
+  "narration_sha256": "0e9eefcd9c819c96e7b9a0499c58c5e1a89311c5c21a224a8224f9fddd59ae82",
+  "tempo": 1.10054,
+  "aac_correlation": 0.999958,
+  "voice_correlation": 0.999983,
+  "last_line_correlation": 0.999985,
+  "true_peak_dbtp": -1.98,
+  "integrated_lufs": -14.71,
+  "logo_box": [
+    56,
+    83,
+    299,
+    160
+  ],
+  "title_box": [
+    56,
+    206,
+    596,
+    493
+  ],
+  "title": "报价单上那两个字",
+  "title_end_frame": 68,
+  "title_seconds": 2.72,
+  "brand_asset": "F:\\codex\\WHFactory\\media\\shared\\素材库\\公司商标\\萬物薈-香港製造-组合商标-透明.png"
+}

@@ -1,0 +1,115 @@
+{
+  "episodes": [
+    {
+      "episode": "08",
+      "shots": 15,
+      "same_sha_sequence": true,
+      "same_source_times": true,
+      "archived_shots": 1
+    },
+    {
+      "episode": "10",
+      "shots": 16,
+      "same_sha_sequence": true,
+      "same_source_times": true,
+      "archived_shots": 5
+    },
+    {
+      "episode": "11",
+      "shots": 14,
+      "same_sha_sequence": true,
+      "same_source_times": true,
+      "archived_shots": 8
+    },
+    {
+      "episode": "12",
+      "shots": 17,
+      "same_sha_sequence": true,
+      "same_source_times": true,
+      "archived_shots": 8
+    }
+  ],
+  "archived_sources": [
+    {
+      "episode": "08",
+      "sha256": "9f867ef1f9d52a028bee8607f9ff89d1a0651ca42ee72add55b61a7c56141f8d",
+      "archive": "E:\\MixCut-素材移除备份\\20261130-包装类\\files\\9f867ef1f9d52a028bee8607f9ff89d1a0651ca42ee72add55b61a7c56141f8d-白色片剂玻璃瓶.mp4"
+    },
+    {
+      "episode": "10",
+      "sha256": "5a3d1f3e0a07501f9e079c3a583a5ec06182d259015a80c826d75a08f68124a0",
+      "archive": "E:\\MixCut-素材移除备份\\20261130-包装类\\files\\5a3d1f3e0a07501f9e079c3a583a5ec06182d259015a80c826d75a08f68124a0-磨砂玻璃瓶灌装粒子2.mov"
+    },
+    {
+      "episode": "10",
+      "sha256": "a497b2aa9b756fc65b7cef533d4f01acea1404510f2f375b7c15a5ce5f1e5bd9",
+      "archive": "E:\\MixCut-素材移除备份\\20261130\\剂型补核\\共享\\胶囊-用途待核.mp4"
+    },
+    {
+      "episode": "10",
+      "sha256": "316f76a863fbf5347c4a2267490ec92df43bb10f40b68032a51fcaabfd852f22",
+      "archive": "E:\\MixCut-素材移除备份\\20261130-包装类\\files\\316f76a863fbf5347c4a2267490ec92df43bb10f40b68032a51fcaabfd852f22-2026-10-09 163708_20261030_172150.mp4"
+    },
+    {
+      "episode": "10",
+      "sha256": "75446a75fa320ff0355f15d771bb461f59b277cd10684beb29b6a4567dbec670",
+      "archive": "E:\\MixCut-素材移除备份\\20261130-包装类\\files\\75446a75fa320ff0355f15d771bb461f59b277cd10684beb29b6a4567dbec670-棕色玻璃瓶流水线移动.mp4"
+    },
+    {
+      "episode": "11",
+      "sha256": "67cf9521d60b6d90e161e81130138b866fe872546aacb67eaf1cd6306d794037",
+      "archive": "E:\\MixCut-素材移除备份\\20261130-包装类\\files\\67cf9521d60b6d90e161e81130138b866fe872546aacb67eaf1cd6306d794037-磨砂玻璃瓶流水线.mov"
+    },
+    {
+      "episode": "11",
+      "sha256": "a62fd6ea38bffcce2e1c18f30ebf4271f50a752a9ac2441d07c879e477206dd2",
+      "archive": "E:\\MixCut-素材移除备份\\20261130-包装类\\files\\a62fd6ea38bffcce2e1c18f30ebf4271f50a752a9ac2441d07c879e477206dd2-磨砂玻璃瓶成品3.mp4"
+    },
+    {
+      "episode": "11",
+      "sha256": "1a7166bd89483b2097ed32f5d2763ceef526a21ca34a7f44d98c2f81c6772809",
+      "archive": "E:\\MixCut-素材移除备份\\20261130-包装类\\files\\1a7166bd89483b2097ed32f5d2763ceef526a21ca34a7f44d98c2f81c6772809-瓶子在流水线上移动.mp4"
+    },
+    {
+      "episode": "11",
+      "sha256": "df4252a986684b96f409f6837f73dbd77bce4186db88f5358ecb1e55c624673c",
+      "archive": "E:\\MixCut-素材移除备份\\20261130-包装类\\files\\df4252a986684b96f409f6837f73dbd77bce4186db88f5358ecb1e55c624673c-2026-10-09 163854_20261030_172048.mov"
+    },
+    {
+      "episode": "11",
+      "sha256": "679c4e62dafbbbcccf45e5ca6816ca4995788cf9a28aa3b34a38d6d2d7940b0a",
+      "archive": "E:\\MixCut-素材移除备份\\20261130-包装类\\files\\679c4e62dafbbbcccf45e5ca6816ca4995788cf9a28aa3b34a38d6d2d7940b0a-已完成灌装扣合瓶盖、流水线移动.mp4"
+    },
+    {
+      "episode": "12",
+      "sha256": "9ca5801e01ddd752c72cf46f4fd5d535bac952d364b70acabb6d8fefb228d6ba",
+      "archive": "E:\\MixCut-素材移除备份\\20261130-包装类\\files\\9ca5801e01ddd752c72cf46f4fd5d535bac952d364b70acabb6d8fefb228d6ba-2026-05-28 141831.mp4"
+    },
+    {
+      "episode": "12",
+      "sha256": "56fd4939fe3bf7956348257f637676e9904ad44c583dd44f2949dc73a708ea74",
+      "archive": "E:\\MixCut-素材移除备份\\20261130-包装类\\files\\56fd4939fe3bf7956348257f637676e9904ad44c583dd44f2949dc73a708ea74-2026-05-28 141836_20261030_172047.mp4"
+    },
+    {
+      "episode": "12",
+      "sha256": "73164080b07963986d26140109f8ec85c05f8bbd19fe984cf785142fa9568958",
+      "archive": "E:\\MixCut-素材移除备份\\20261130-包装类\\files\\73164080b07963986d26140109f8ec85c05f8bbd19fe984cf785142fa9568958-已完成灌装扣合瓶盖、流水线移动3.mp4"
+    },
+    {
+      "episode": "12",
+      "sha256": "66e518f548165208a6715ffed59cc953b2e5fa987b1de32b6491b9887487c7b7",
+      "archive": "E:\\MixCut-素材移除备份\\20261130-包装类\\files\\66e518f548165208a6715ffed59cc953b2e5fa987b1de32b6491b9887487c7b7-已完成灌装扣合瓶盖、流水线移动2.mp4"
+    },
+    {
+      "episode": "12",
+      "sha256": "2b8e39be1e0b4bb233af166c9fae0e92346f16ead1d6112b1c64acabfe893202",
+      "archive": "E:\\MixCut-素材移除备份\\20261130-包装类\\files\\2b8e39be1e0b4bb233af166c9fae0e92346f16ead1d6112b1c64acabfe893202-祛湿黑瓶贴瓶标（竖屏）.mp4"
+    },
+    {
+      "episode": "12",
+      "sha256": "603f5c39845c2b566d611702277682ad17771b858836f8e5820323c61b909c3d",
+      "archive": "E:\\MixCut-素材移除备份\\20261130-包装类\\files\\603f5c39845c2b566d611702277682ad17771b858836f8e5820323c61b909c3d-2026-05-28 141839_20261030_172047.mp4"
+    }
+  ],
+  "scope": "仅历史原片，未加入活动索引、未出片、未交付"
+}

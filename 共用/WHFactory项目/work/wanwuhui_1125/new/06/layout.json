@@ -1,0 +1,356 @@
+[
+  {
+    "id": 0,
+    "text": "两家都说“一站式”",
+    "first": 0,
+    "last": 53,
+    "hook": true,
+    "box": [
+      67,
+      1220,
+      1012,
+      1338
+    ],
+    "nominal_px": 116,
+    "font_px": 116,
+    "ink_width": 945,
+    "width_fraction": 0.875,
+    "rows": 1
+  },
+  {
+    "id": 1,
+    "text": "让他们各填三行",
+    "first": 53,
+    "last": 105,
+    "hook": false,
+    "box": [
+      102,
+      1467,
+      977,
+      1575
+    ],
+    "nominal_px": 93,
+    "font_px": 107,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 2,
+    "text": "第一行，打样",
+    "first": 105,
+    "last": 153,
+    "hook": false,
+    "box": [
+      102,
+      1456,
+      977,
+      1587
+    ],
+    "nominal_px": 93,
+    "font_px": 130,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 3,
+    "text": "要改样，找谁？",
+    "first": 153,
+    "last": 215,
+    "hook": false,
+    "box": [
+      88,
+      1456,
+      991,
+      1586
+    ],
+    "nominal_px": 93,
+    "font_px": 129,
+    "ink_width": 903,
+    "width_fraction": 0.8361,
+    "rows": 1
+  },
+  {
+    "id": 4,
+    "text": "下一版由谁寄给你确认？",
+    "first": 215,
+    "last": 277,
+    "hook": false,
+    "box": [
+      67,
+      1474,
+      1012,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 945,
+    "width_fraction": 0.875,
+    "rows": 1
+  },
+  {
+    "id": 5,
+    "text": "第二行，包装",
+    "first": 277,
+    "last": 336,
+    "hook": false,
+    "box": [
+      102,
+      1456,
+      977,
+      1587
+    ],
+    "nominal_px": 93,
+    "font_px": 130,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 6,
+    "text": "标签改过两次",
+    "first": 336,
+    "last": 379,
+    "hook": false,
+    "box": [
+      102,
+      1467,
+      977,
+      1576
+    ],
+    "nominal_px": 93,
+    "font_px": 107,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 7,
+    "text": "谁确认最后的印稿？",
+    "first": 379,
+    "last": 442,
+    "hook": false,
+    "box": [
+      84,
+      1474,
+      995,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 911,
+    "width_fraction": 0.8435,
+    "rows": 1
+  },
+  {
+    "id": 8,
+    "text": "工厂拿哪一版去印？",
+    "first": 442,
+    "last": 494,
+    "hook": false,
+    "box": [
+      85,
+      1474,
+      995,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 910,
+    "width_fraction": 0.8426,
+    "rows": 1
+  },
+  {
+    "id": 9,
+    "text": "第三行，交货",
+    "first": 494,
+    "last": 559,
+    "hook": false,
+    "box": [
+      102,
+      1456,
+      977,
+      1587
+    ],
+    "nominal_px": 93,
+    "font_px": 130,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 10,
+    "text": "万物荟做香港生产",
+    "first": 559,
+    "last": 604,
+    "hook": false,
+    "box": [
+      88,
+      1471,
+      991,
+      1571
+    ],
+    "nominal_px": 93,
+    "font_px": 99,
+    "ink_width": 903,
+    "width_fraction": 0.8361,
+    "rows": 1
+  },
+  {
+    "id": 11,
+    "text": "发内地的订单",
+    "first": 604,
+    "last": 647,
+    "hook": false,
+    "box": [
+      102,
+      1467,
+      977,
+      1575
+    ],
+    "nominal_px": 93,
+    "font_px": 107,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 12,
+    "text": "香港这边的出货资料我们跟进",
+    "first": 647,
+    "last": 718,
+    "hook": false,
+    "box": [
+      67,
+      1474,
+      1012,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 945,
+    "width_fraction": 0.875,
+    "rows": 1
+  },
+  {
+    "id": 13,
+    "text": "交货地点也要写清",
+    "first": 718,
+    "last": 757,
+    "hook": false,
+    "box": [
+      87,
+      1471,
+      992,
+      1572
+    ],
+    "nominal_px": 93,
+    "font_px": 99,
+    "ink_width": 905,
+    "width_fraction": 0.838,
+    "rows": 1
+  },
+  {
+    "id": 14,
+    "text": "是交给你的货代",
+    "first": 757,
+    "last": 787,
+    "hook": false,
+    "box": [
+      102,
+      1467,
+      977,
+      1576
+    ],
+    "nominal_px": 93,
+    "font_px": 107,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 15,
+    "text": "还是送到指定仓？",
+    "first": 787,
+    "last": 835,
+    "hook": false,
+    "box": [
+      91,
+      1469,
+      989,
+      1574
+    ],
+    "nominal_px": 93,
+    "font_px": 104,
+    "ink_width": 898,
+    "width_fraction": 0.8315,
+    "rows": 1
+  },
+  {
+    "id": 16,
+    "text": "两家填完，要是交货地点不同",
+    "first": 835,
+    "last": 915,
+    "hook": false,
+    "box": [
+      67,
+      1473,
+      1012,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 945,
+    "width_fraction": 0.875,
+    "rows": 1
+  },
+  {
+    "id": 17,
+    "text": "中间那段谁安排、谁付钱？",
+    "first": 915,
+    "last": 983,
+    "hook": false,
+    "box": [
+      67,
+      1474,
+      1012,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 945,
+    "width_fraction": 0.875,
+    "rows": 1
+  },
+  {
+    "id": 18,
+    "text": "问清了再比总价",
+    "first": 983,
+    "last": 1039,
+    "hook": false,
+    "box": [
+      102,
+      1467,
+      977,
+      1576
+    ],
+    "nominal_px": 93,
+    "font_px": 107,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 19,
+    "first": 1039,
+    "last": 1102,
+    "closing": 1
+  },
+  {
+    "id": 20,
+    "first": 1102,
+    "last": 1214,
+    "closing": 2
+  }
+]

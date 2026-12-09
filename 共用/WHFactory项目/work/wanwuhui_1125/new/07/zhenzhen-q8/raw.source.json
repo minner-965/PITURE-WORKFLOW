@@ -1,0 +1,119 @@
+{
+  "studio": "VoiceStudio",
+  "profile": "5f44ffc0",
+  "name": "真真",
+  "engine": "cosyvoice-gguf",
+  "model": "CosyVoice3-2512_Q8_0",
+  "reference_sha256": "f2dabdcb3a7bf42b4fa1598f61b204c2f988b3184136c8f8de6e39a13c63e31f",
+  "original_speed": 1,
+  "sample_rate": 24000,
+  "sha256": "fc8b9b513bea867226817e23380fd8d8fd8b821796eb31761b5e31d9bce4a2b7",
+  "seconds": 37.3728,
+  "script": "验厂碰上机器停了？要是正在换单，你来得正好。比如你给跨境店做两款产品，都是黑瓶、黑盖，品名就差一个字。上一款做完，贴标机上还剩半卷旧标。这半卷怎么收？下一卷又照着哪张生产单换？来万物荟聊这样的瓶装订单，我会建议你把两张标签定稿并排摆好，圈出最容易看错的那个字。等机器重新开起来，请师傅拿新贴好的第一瓶，对着定稿，把瓶上的品名念一遍。",
+  "parts": [
+    {
+      "file": "takes\\part1-42.wav",
+      "sha256": "379d2c818abec6df8409af93996ed9d32ac3a4abc1032b9c62ee27478cbd50cc",
+      "seed": 42,
+      "first_sample": 0,
+      "last_sample": 134231,
+      "trim": [
+        0,
+        134231
+      ],
+      "script": "验厂碰上机器停了？要是正在换单，你来得正好。",
+      "readback": {
+        "score": 0.94737,
+        "differences": [
+          [
+            "得",
+            "了"
+          ]
+        ],
+        "heard": "验场碰上机器停了要是正在换单你来了正好"
+      }
+    },
+    {
+      "file": "takes\\part2-42.wav",
+      "sha256": "b450dd88cbc9af163f47bfe9bf19cf1a4b18db234a193f12d8a301ed103018d3",
+      "seed": 42,
+      "first_sample": 139031,
+      "last_sample": 301766,
+      "trim": [
+        0,
+        162735
+      ],
+      "script": "比如你给跨境店做两款产品，都是黑瓶、黑盖，品名就差一个字。",
+      "readback": {
+        "score": 1.0,
+        "differences": [],
+        "heard": "比如你给跨境店做两款产品都是黑屏黑盖品名就差一个字"
+      }
+    },
+    {
+      "file": "takes\\part3-42.wav",
+      "sha256": "5f4bf25da288cf1a9ab1abf37de73440bd1b1b224f87cccaf03ac4ae5a3ff469",
+      "seed": 42,
+      "first_sample": 306566,
+      "last_sample": 490193,
+      "trim": [
+        0,
+        183627
+      ],
+      "script": "上一款做完，贴标机上还剩半卷旧标。这半卷怎么收？下一卷又照着哪张生产单换？",
+      "readback": {
+        "score": 1.0,
+        "differences": [],
+        "heard": "上一款做完贴标机上还剩半卷就标这半卷怎么收下一卷又照着哪张生产单换"
+      }
+    },
+    {
+      "file": "takes\\part4-42.wav",
+      "sha256": "dc69aaeface1de96a07682a01614d3d27dcf8e6aa4c8635b9b42bdf2c1efc351",
+      "seed": 42,
+      "first_sample": 494993,
+      "last_sample": 688378,
+      "trim": [
+        0,
+        193385
+      ],
+      "script": "来万物荟聊这样的瓶装订单，我会建议你把两张标签定稿并排摆好，圈出最容易看错的那个字。",
+      "readback": {
+        "score": 1.0,
+        "differences": [],
+        "heard": "来万物会聊这样的瓶装订单我会建议你把两张标签定稿并排摆好圈出最容易看错的那个字"
+      }
+    },
+    {
+      "file": "takes\\part5-42.wav",
+      "sha256": "94ea8a55162fa8a2a96ba72da18a149bad0b647fde7e3449b7640ccaf10cb807",
+      "seed": 42,
+      "first_sample": 693178,
+      "last_sample": 896948,
+      "trim": [
+        0,
+        203770
+      ],
+      "script": "等机器重新开起来，请师傅拿新贴好的第一瓶，对着定稿，把瓶上的品名念一遍。",
+      "readback": {
+        "score": 1.0,
+        "differences": [],
+        "heard": "等机器重新开起来请师傅拿新贴好的第一屏对着定稿把屏上的品名念一遍"
+      }
+    }
+  ],
+  "readback": {
+    "score": 0.98649,
+    "differences": [
+      [
+        "验",
+        "现"
+      ],
+      [
+        "得",
+        "了"
+      ]
+    ],
+    "heard": "现场碰上机器停了要是正在换单你来了正好比如你给跨境店做两款产品都是黑屏黑盖品名就差一个字上一款做完贴标机上还剩半卷就标这半卷怎么收下一卷又照着哪张生产单换来万物会聊这样的瓶装订单我会建议你把两张标签定稿并排摆好圈出最容易看错的那个字等机器重新开起来请师傅拿新贴好的第一瓶对着定稿把屏上的品名念一遍"
+  }
+}

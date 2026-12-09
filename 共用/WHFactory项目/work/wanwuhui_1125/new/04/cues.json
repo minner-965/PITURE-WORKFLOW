@@ -1,0 +1,128 @@
+[
+  {
+    "id": 0,
+    "text": "没有配方，能做自己的牌子吗？",
+    "first": 0,
+    "last": 83,
+    "hook": true
+  },
+  {
+    "id": 1,
+    "text": "能。比如你开跨境店",
+    "first": 83,
+    "last": 139,
+    "hook": false
+  },
+  {
+    "id": 2,
+    "text": "想上一款软胶囊",
+    "first": 139,
+    "last": 189,
+    "hook": false
+  },
+  {
+    "id": 3,
+    "text": "来万物荟香港工厂",
+    "first": 189,
+    "last": 235,
+    "hook": false
+  },
+  {
+    "id": 4,
+    "text": "可以先看成熟配方的原料清单",
+    "first": 235,
+    "last": 305,
+    "hook": false
+  },
+  {
+    "id": 5,
+    "text": "再拿样品看看一粒有多大",
+    "first": 305,
+    "last": 380,
+    "hook": false
+  },
+  {
+    "id": 6,
+    "text": "你认可这一款",
+    "first": 380,
+    "last": 420,
+    "hook": false
+  },
+  {
+    "id": 7,
+    "text": "就接着定自己的品牌包装",
+    "first": 420,
+    "last": 486,
+    "hook": false
+  },
+  {
+    "id": 8,
+    "text": "如果你手里已经有样品",
+    "first": 486,
+    "last": 536,
+    "hook": false
+  },
+  {
+    "id": 9,
+    "text": "还想换掉一种原料",
+    "first": 536,
+    "last": 581,
+    "hook": false
+  },
+  {
+    "id": 10,
+    "text": "那就把样品和想改的地方",
+    "first": 581,
+    "last": 626,
+    "hook": false
+  },
+  {
+    "id": 11,
+    "text": "一起给我们",
+    "first": 626,
+    "last": 668,
+    "hook": false
+  },
+  {
+    "id": 12,
+    "text": "先评估这个改动",
+    "first": 668,
+    "last": 709,
+    "hook": false
+  },
+  {
+    "id": 13,
+    "text": "再按确认的要求打样",
+    "first": 709,
+    "last": 780,
+    "hook": false
+  },
+  {
+    "id": 14,
+    "text": "只有选品方向",
+    "first": 780,
+    "last": 814,
+    "hook": false
+  },
+  {
+    "id": 15,
+    "text": "咱们就从选样聊起",
+    "first": 814,
+    "last": 866,
+    "hook": false
+  },
+  {
+    "id": 16,
+    "text": "有一处非改不可",
+    "first": 866,
+    "last": 902,
+    "hook": false
+  },
+  {
+    "id": 17,
+    "text": "就从那一处聊起",
+    "first": 902,
+    "last": 951,
+    "hook": false
+  }
+]

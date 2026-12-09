@@ -1,0 +1,392 @@
+[
+  {
+    "key": "0705381a4e2d9f83c6c809b4fe10da72",
+    "duration": 60.0,
+    "bpm": 74,
+    "pulse": 0.62,
+    "harmonic": 0.81,
+    "bass": 0.46,
+    "brightness": 1211,
+    "dynamic": 4.3
+  },
+  {
+    "key": "0c41e80919dca7a69d316ce185f2be36",
+    "duration": 40.0,
+    "bpm": 96,
+    "pulse": 0.63,
+    "harmonic": 0.66,
+    "bass": 0.35,
+    "brightness": 1406,
+    "dynamic": 5.7
+  },
+  {
+    "key": "0dbe34349374a15b8033fc356d4f710e",
+    "duration": 130.7,
+    "bpm": 83,
+    "pulse": 0.68,
+    "harmonic": 0.54,
+    "bass": 0.65,
+    "brightness": 1025,
+    "dynamic": 8.5
+  },
+  {
+    "key": "109a072047ccb6a27ac598d607ede3ed",
+    "duration": 60.0,
+    "bpm": 117,
+    "pulse": 0.64,
+    "harmonic": 0.85,
+    "bass": 0.21,
+    "brightness": 662,
+    "dynamic": 8.6
+  },
+  {
+    "key": "1c30c77feabbe2ecf377a07abb0a397c",
+    "duration": 122.9,
+    "bpm": 129,
+    "pulse": 0.55,
+    "harmonic": 0.62,
+    "bass": 0.46,
+    "brightness": 1069,
+    "dynamic": 11.0
+  },
+  {
+    "key": "21499f4cec79d2cd604ec5d2d1da51a5",
+    "duration": 170.6,
+    "bpm": 76,
+    "pulse": 0.65,
+    "harmonic": 0.68,
+    "bass": 0.66,
+    "brightness": 1522,
+    "dynamic": 8.3
+  },
+  {
+    "key": "284190cd5576c0f56a535db8cc7d6a7b",
+    "duration": 114.0,
+    "bpm": 81,
+    "pulse": 0.58,
+    "harmonic": 0.74,
+    "bass": 0.64,
+    "brightness": 1731,
+    "dynamic": 9.1
+  },
+  {
+    "key": "2ba797639421d288f28ab6a2b2ce6595",
+    "duration": 102.5,
+    "bpm": 117,
+    "pulse": 0.57,
+    "harmonic": 0.76,
+    "bass": 0.69,
+    "brightness": 1470,
+    "dynamic": 11.7
+  },
+  {
+    "key": "2fb591ef08ed074e49f3f49149a345c5",
+    "duration": 165.1,
+    "bpm": 123,
+    "pulse": 0.8,
+    "harmonic": 0.68,
+    "bass": 0.35,
+    "brightness": 1152,
+    "dynamic": 5.1
+  },
+  {
+    "key": "31242049c3848a21cef63b6ef8c99106",
+    "duration": 130.8,
+    "bpm": 117,
+    "pulse": 0.66,
+    "harmonic": 0.78,
+    "bass": 0.65,
+    "brightness": 1123,
+    "dynamic": 6.8
+  },
+  {
+    "key": "3cc229f9f2bf8cba612793c4e0a83ab7",
+    "duration": 116.2,
+    "bpm": 81,
+    "pulse": 0.59,
+    "harmonic": 0.86,
+    "bass": 0.18,
+    "brightness": 989,
+    "dynamic": 7.5
+  },
+  {
+    "key": "3e7f9daa7afed2b855424551906eb6cc",
+    "duration": 45.6,
+    "bpm": 99,
+    "pulse": 0.75,
+    "harmonic": 0.82,
+    "bass": 0.07,
+    "brightness": 1066,
+    "dynamic": 9.8
+  },
+  {
+    "key": "471f14bfc7b4893950ee9e2e04b827e7",
+    "duration": 172.7,
+    "bpm": 81,
+    "pulse": 0.72,
+    "harmonic": 0.71,
+    "bass": 0.47,
+    "brightness": 1160,
+    "dynamic": 4.0
+  },
+  {
+    "key": "573ab3677b5f78232114600aeacd644d",
+    "duration": 138.3,
+    "bpm": 117,
+    "pulse": 0.74,
+    "harmonic": 0.74,
+    "bass": 0.44,
+    "brightness": 962,
+    "dynamic": 6.9
+  },
+  {
+    "key": "57ef5b62bd3ec45d6d52cfada68718d1",
+    "duration": 165.8,
+    "bpm": 74,
+    "pulse": 0.73,
+    "harmonic": 0.54,
+    "bass": 0.48,
+    "brightness": 548,
+    "dynamic": 9.4
+  },
+  {
+    "key": "5d13ea29980e0976407901eb507b3e8e",
+    "duration": 150.0,
+    "bpm": 129,
+    "pulse": 0.84,
+    "harmonic": 0.74,
+    "bass": 0.61,
+    "brightness": 1177,
+    "dynamic": 5.3
+  },
+  {
+    "key": "6bf821b23ad79b3b7f20488aca67aaa3",
+    "duration": 228.8,
+    "bpm": 129,
+    "pulse": 0.67,
+    "harmonic": 0.74,
+    "bass": 0.57,
+    "brightness": 1580,
+    "dynamic": 4.0
+  },
+  {
+    "key": "6d20d8f93af544d7cbef75eb0fdd7284",
+    "duration": 192.0,
+    "bpm": 81,
+    "pulse": 0.66,
+    "harmonic": 0.71,
+    "bass": 0.55,
+    "brightness": 702,
+    "dynamic": 9.1
+  },
+  {
+    "key": "7c5f01806b0468ae7f526618e471e111",
+    "duration": 128.7,
+    "bpm": 129,
+    "pulse": 0.75,
+    "harmonic": 0.71,
+    "bass": 0.38,
+    "brightness": 1088,
+    "dynamic": 8.6
+  },
+  {
+    "key": "89914942e40282d928e7f913c9357bc0",
+    "duration": 75.2,
+    "bpm": 99,
+    "pulse": 0.84,
+    "harmonic": 0.89,
+    "bass": 0.69,
+    "brightness": 558,
+    "dynamic": 4.3
+  },
+  {
+    "key": "8a2f063d82ee6c559601f4753f4025a5",
+    "duration": 146.6,
+    "bpm": 117,
+    "pulse": 0.7,
+    "harmonic": 0.88,
+    "bass": 0.4,
+    "brightness": 865,
+    "dynamic": 4.7
+  },
+  {
+    "key": "8c92f79e1774014b1d217d5edd0c5784",
+    "duration": 194.0,
+    "bpm": 83,
+    "pulse": 0.64,
+    "harmonic": 0.76,
+    "bass": 0.72,
+    "brightness": 1473,
+    "dynamic": 9.6
+  },
+  {
+    "key": "b23b1b4cfe2fdea20dbf9e19bf9d7142",
+    "duration": 60.0,
+    "bpm": 81,
+    "pulse": 0.67,
+    "harmonic": 0.78,
+    "bass": 0.27,
+    "brightness": 1317,
+    "dynamic": 6.0
+  },
+  {
+    "key": "b798bf93455fe006e0f97702c465a736",
+    "duration": 128.5,
+    "bpm": 129,
+    "pulse": 0.73,
+    "harmonic": 0.86,
+    "bass": 0.79,
+    "brightness": 1089,
+    "dynamic": 3.3
+  },
+  {
+    "key": "bcb38a61a84f6964ffc0b19b17e3bf41",
+    "duration": 60.0,
+    "bpm": 103,
+    "pulse": 0.73,
+    "harmonic": 0.46,
+    "bass": 0.34,
+    "brightness": 1619,
+    "dynamic": 10.6
+  },
+  {
+    "key": "c2bc684b832145d8bb88b0a69b6f3680",
+    "duration": 60.0,
+    "bpm": 108,
+    "pulse": 0.65,
+    "harmonic": 0.65,
+    "bass": 0.27,
+    "brightness": 1153,
+    "dynamic": 8.9
+  },
+  {
+    "key": "cc575fabe8ad48296dfb9ab1cff85108",
+    "duration": 100.6,
+    "bpm": 81,
+    "pulse": 0.8,
+    "harmonic": 0.68,
+    "bass": 0.86,
+    "brightness": 783,
+    "dynamic": 8.3
+  },
+  {
+    "key": "d1168a5d971a2a695a4d74eb828e6517",
+    "duration": 99.1,
+    "bpm": 117,
+    "pulse": 0.64,
+    "harmonic": 0.61,
+    "bass": 0.53,
+    "brightness": 1636,
+    "dynamic": 8.2
+  },
+  {
+    "key": "d139feecc0fd8d9a38e69f47612bb0ea",
+    "duration": 168.0,
+    "bpm": 117,
+    "pulse": 0.71,
+    "harmonic": 0.6,
+    "bass": 0.42,
+    "brightness": 681,
+    "dynamic": 7.0
+  },
+  {
+    "key": "d72dae391d21c2773cd532a95ef8ea22",
+    "duration": 98.9,
+    "bpm": 129,
+    "pulse": 0.82,
+    "harmonic": 0.8,
+    "bass": 0.74,
+    "brightness": 1182,
+    "dynamic": 5.7
+  },
+  {
+    "key": "e21773ba536aa4f2fe11ee271005f6d5",
+    "duration": 135.3,
+    "bpm": 112,
+    "pulse": 0.65,
+    "harmonic": 0.64,
+    "bass": 0.43,
+    "brightness": 919,
+    "dynamic": 8.6
+  },
+  {
+    "key": "e2f0946212df6672f5eb28148593be75",
+    "duration": 165.1,
+    "bpm": 81,
+    "pulse": 0.46,
+    "harmonic": 0.73,
+    "bass": 0.45,
+    "brightness": 964,
+    "dynamic": 12.4
+  },
+  {
+    "key": "e44833e0dc1bfb1bde2490492e9933f4",
+    "duration": 135.0,
+    "bpm": 117,
+    "pulse": 0.56,
+    "harmonic": 0.79,
+    "bass": 0.73,
+    "brightness": 523,
+    "dynamic": 6.0
+  },
+  {
+    "key": "e7642053cb7708054980c8861c43dfc1",
+    "duration": 199.6,
+    "bpm": 129,
+    "pulse": 0.63,
+    "harmonic": 0.61,
+    "bass": 0.71,
+    "brightness": 1123,
+    "dynamic": 8.7
+  },
+  {
+    "key": "e93f3aca0e34df7ec7caf339a228afec",
+    "duration": 99.6,
+    "bpm": 89,
+    "pulse": 0.65,
+    "harmonic": 0.71,
+    "bass": 0.54,
+    "brightness": 1047,
+    "dynamic": 6.3
+  },
+  {
+    "key": "eeaf8c29c4a29fc8c593202441c2fb5c",
+    "duration": 60.0,
+    "bpm": 129,
+    "pulse": 0.67,
+    "harmonic": 0.55,
+    "bass": 0.67,
+    "brightness": 1866,
+    "dynamic": 10.2
+  },
+  {
+    "key": "f4a3ce204dadace6dbcb9517f8f17468",
+    "duration": 60.0,
+    "bpm": 89,
+    "pulse": 0.64,
+    "harmonic": 0.47,
+    "bass": 0.47,
+    "brightness": 1808,
+    "dynamic": 8.2
+  },
+  {
+    "key": "f8e570b8a2f9ef1c2ea4cc3690fd46e8",
+    "duration": 60.0,
+    "bpm": 108,
+    "pulse": 0.56,
+    "harmonic": 0.46,
+    "bass": 0.25,
+    "brightness": 1279,
+    "dynamic": 13.6
+  },
+  {
+    "key": "fa5f723f3400f902ed845f57d9d7537d",
+    "duration": 144.0,
+    "bpm": 117,
+    "pulse": 0.58,
+    "harmonic": 0.67,
+    "bass": 0.63,
+    "brightness": 1002,
+    "dynamic": 4.7
+  }
+]

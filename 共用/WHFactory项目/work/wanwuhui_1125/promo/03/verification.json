@@ -1,0 +1,25 @@
+{
+  "file": "F:\\codex\\WHFactory\\project\\outputs\\万物荟跨境口播三条-企业宣传配乐版\\03-首单的钱，可能压在哪儿.mp4",
+  "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\剪映音乐\\e21773ba536aa4f2fe11ee271005f6d5.m4a",
+  "previous_track": "c1725fc83fef2620309fad13d1491c96.m4a",
+  "source_start": 17.418,
+  "bpm": 109.9,
+  "duration": 46,
+  "frames": 1150,
+  "encoded_video_hash": "SHA256=6224395123f6cfbe3a66aa99a4416fc7a0dacbaf0e3880f13fd60b9ae82accfd",
+  "loudness": {
+    "input_i": "-16.02",
+    "input_tp": "-3.00",
+    "input_lra": "3.20",
+    "input_thresh": "-26.39",
+    "output_i": "-15.73",
+    "output_tp": "-1.77",
+    "output_lra": "3.50",
+    "output_thresh": "-26.15",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.27"
+  },
+  "speech_over_bed_db": 13.65,
+  "aac_correlation": 0.999936,
+  "voice_sha256": "67c645d0085f4eda29951a889e77b60c96a5d5259b3189a7a6b1e250c2c4c317"
+}

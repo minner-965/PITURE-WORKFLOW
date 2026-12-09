@@ -1,0 +1,27 @@
+{
+  "file": "F:\\codex\\WHFactory\\project\\outputs\\万物荟工厂推广-04至06\\06-两家都说包到出货，怎么比.mp4",
+  "bytes": 36473493,
+  "indexed_at": "2026-11-26T10:58:44+08:00",
+  "music": {
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\剪映音乐\\922abfa29e4d93e91e77e1d3801084ac.m4a",
+    "start": 11.8,
+    "bpm": 89.0,
+    "speaking_margin_db": 21.51
+  },
+  "captions": 19,
+  "min_caption_match": 1.0,
+  "caption_width_range": [
+    0.8102,
+    0.875
+  ],
+  "frames": 1214,
+  "seconds": 48.56,
+  "unique_shots": 19,
+  "voice": "杨平",
+  "tempo": 1.10047,
+  "aac_correlation": 0.999935,
+  "voice_correlation": 0.999977,
+  "true_peak_dbtp": -1.47,
+  "integrated_lufs": -11.61,
+  "longest_internal_pause": 0.86
+}

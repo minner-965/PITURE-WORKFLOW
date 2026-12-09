@@ -1,0 +1,27 @@
+{
+  "file": "F:\\codex\\WHFactory\\project\\outputs\\万物荟工厂推广-04至06\\04-没配方，第一款怎么做.mp4",
+  "bytes": 38937745,
+  "indexed_at": "2026-11-26T11:03:25+08:00",
+  "music": {
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\剪映音乐\\42effb2137245851f6124ad5e9a9bb3f.m4a",
+    "start": 31.2,
+    "bpm": 100.2,
+    "speaking_margin_db": 21.5
+  },
+  "captions": 18,
+  "min_caption_match": 1.0,
+  "caption_width_range": [
+    0.8102,
+    0.875
+  ],
+  "frames": 1126,
+  "seconds": 45.04,
+  "unique_shots": 17,
+  "voice": "杨平",
+  "tempo": 1.10055,
+  "aac_correlation": 0.999947,
+  "voice_correlation": 0.999984,
+  "true_peak_dbtp": -1.44,
+  "integrated_lufs": -11.5,
+  "longest_internal_pause": 0.86
+}

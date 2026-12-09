@@ -1,0 +1,28 @@
+{
+  "duration": 48.0,
+  "seconds": 48,
+  "captions": 15,
+  "shots": 13,
+  "bytes": 44333955,
+  "aac_correlation": 0.99997,
+  "caption_pixels": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.999,
+    1.0,
+    0.999,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "lufs": "-15.99",
+  "bgm_file": "bdf5178fde9fb686e0fa1347374aa8f0.m4a",
+  "reference_profile": "ce105936"
+}

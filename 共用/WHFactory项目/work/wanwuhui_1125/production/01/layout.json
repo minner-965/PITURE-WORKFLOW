@@ -1,0 +1,401 @@
+[
+  {
+    "id": 0,
+    "first": 0,
+    "last": 56,
+    "parent": 0,
+    "phrase": 0,
+    "text": "第一款粉包，我为什么",
+    "box": [
+      67,
+      1221,
+      1012,
+      1338
+    ],
+    "nominal_px": 116,
+    "font_px": 116,
+    "ink_width": 945,
+    "width_fraction": 0.875,
+    "rows": 1
+  },
+  {
+    "id": 1,
+    "first": 56,
+    "last": 114,
+    "parent": 0,
+    "phrase": 1,
+    "text": "让你先冲一杯？",
+    "box": [
+      89,
+      1218,
+      991,
+      1340
+    ],
+    "nominal_px": 116,
+    "font_px": 121,
+    "ink_width": 902,
+    "width_fraction": 0.8352,
+    "rows": 1
+  },
+  {
+    "id": 2,
+    "first": 114,
+    "last": 156,
+    "parent": 1,
+    "phrase": 2,
+    "text": "你想给跨境店",
+    "box": [
+      102,
+      1466,
+      977,
+      1576
+    ],
+    "nominal_px": 93,
+    "font_px": 107,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 3,
+    "first": 156,
+    "last": 194,
+    "parent": 1,
+    "phrase": 3,
+    "text": "做一款自己的粉包",
+    "box": [
+      87,
+      1471,
+      992,
+      1572
+    ],
+    "nominal_px": 93,
+    "font_px": 99,
+    "ink_width": 905,
+    "width_fraction": 0.838,
+    "rows": 1
+  },
+  {
+    "id": 4,
+    "first": 194,
+    "last": 272,
+    "parent": 2,
+    "phrase": 4,
+    "text": "说味道要淡一点",
+    "box": [
+      102,
+      1467,
+      977,
+      1576
+    ],
+    "nominal_px": 93,
+    "font_px": 107,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 5,
+    "first": 272,
+    "last": 360,
+    "parent": 3,
+    "phrase": 5,
+    "text": "我先问两件事",
+    "box": [
+      102,
+      1467,
+      977,
+      1575
+    ],
+    "nominal_px": 93,
+    "font_px": 107,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 6,
+    "first": 360,
+    "last": 422,
+    "parent": 4,
+    "phrase": 6,
+    "text": "第一，是入口太甜",
+    "box": [
+      88,
+      1469,
+      991,
+      1574
+    ],
+    "nominal_px": 93,
+    "font_px": 104,
+    "ink_width": 903,
+    "width_fraction": 0.8361,
+    "rows": 1
+  },
+  {
+    "id": 7,
+    "first": 422,
+    "last": 486,
+    "parent": 5,
+    "phrase": 7,
+    "text": "还是喝完嘴里还甜？",
+    "box": [
+      84,
+      1474,
+      995,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 911,
+    "width_fraction": 0.8435,
+    "rows": 1
+  },
+  {
+    "id": 8,
+    "first": 486,
+    "last": 515,
+    "parent": 6,
+    "phrase": 8,
+    "text": "咱俩试同一杯",
+    "box": [
+      102,
+      1467,
+      977,
+      1576
+    ],
+    "nominal_px": 93,
+    "font_px": 107,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 9,
+    "first": 515,
+    "last": 575,
+    "parent": 6,
+    "phrase": 9,
+    "text": "你一说我就懂",
+    "box": [
+      102,
+      1467,
+      977,
+      1576
+    ],
+    "nominal_px": 93,
+    "font_px": 107,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 10,
+    "first": 575,
+    "last": 613,
+    "parent": 7,
+    "phrase": 10,
+    "text": "第二，你的顾客",
+    "box": [
+      102,
+      1467,
+      977,
+      1576
+    ],
+    "nominal_px": 93,
+    "font_px": 107,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 11,
+    "first": 613,
+    "last": 678,
+    "parent": 7,
+    "phrase": 11,
+    "text": "平时用什么杯子？",
+    "box": [
+      91,
+      1469,
+      988,
+      1574
+    ],
+    "nominal_px": 93,
+    "font_px": 104,
+    "ink_width": 897,
+    "width_fraction": 0.8306,
+    "rows": 1
+  },
+  {
+    "id": 12,
+    "first": 678,
+    "last": 713,
+    "parent": 8,
+    "phrase": 12,
+    "text": "同样一条粉",
+    "box": [
+      102,
+      1456,
+      977,
+      1587
+    ],
+    "nominal_px": 93,
+    "font_px": 130,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 13,
+    "first": 713,
+    "last": 771,
+    "parent": 8,
+    "phrase": 13,
+    "text": "小杯冲着刚好",
+    "box": [
+      102,
+      1467,
+      977,
+      1575
+    ],
+    "nominal_px": 93,
+    "font_px": 107,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 14,
+    "first": 771,
+    "last": 814,
+    "parent": 9,
+    "phrase": 14,
+    "text": "换成办公室的大杯",
+    "box": [
+      87,
+      1471,
+      993,
+      1571
+    ],
+    "nominal_px": 93,
+    "font_px": 99,
+    "ink_width": 906,
+    "width_fraction": 0.8389,
+    "rows": 1
+  },
+  {
+    "id": 15,
+    "first": 814,
+    "last": 876,
+    "parent": 10,
+    "phrase": 15,
+    "text": "味道可能就淡了",
+    "box": [
+      102,
+      1467,
+      977,
+      1576
+    ],
+    "nominal_px": 93,
+    "font_px": 107,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 16,
+    "first": 876,
+    "last": 935,
+    "parent": 11,
+    "phrase": 16,
+    "text": "在万物荟，我会先挑一款",
+    "box": [
+      67,
+      1473,
+      1012,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 945,
+    "width_fraction": 0.875,
+    "rows": 1
+  },
+  {
+    "id": 17,
+    "first": 935,
+    "last": 1013,
+    "parent": 11,
+    "phrase": 17,
+    "text": "合适的成熟配方跟你试",
+    "box": [
+      67,
+      1473,
+      1012,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 945,
+    "width_fraction": 0.875,
+    "rows": 1
+  },
+  {
+    "id": 18,
+    "first": 1013,
+    "last": 1079,
+    "parent": 12,
+    "phrase": 18,
+    "text": "喝完这一杯，我们再定",
+    "box": [
+      68,
+      1474,
+      1012,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 944,
+    "width_fraction": 0.8741,
+    "rows": 1
+  },
+  {
+    "id": 19,
+    "first": 1079,
+    "last": 1120,
+    "parent": 13,
+    "phrase": 19,
+    "text": "下一版该调甜味",
+    "box": [
+      102,
+      1467,
+      977,
+      1576
+    ],
+    "nominal_px": 93,
+    "font_px": 107,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 20,
+    "first": 1120,
+    "last": 1200,
+    "parent": 14,
+    "phrase": 20,
+    "text": "还是该改每条装多少",
+    "box": [
+      67,
+      1473,
+      1012,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 945,
+    "width_fraction": 0.875,
+    "rows": 1
+  }
+]

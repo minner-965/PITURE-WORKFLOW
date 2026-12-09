@@ -1,0 +1,23 @@
+{
+  "voice": "杨平",
+  "source_voice_sha256": "1a8ead3526aeab349dff535f4b1c91784e55fc8d276b333a366627066c01e216",
+  "music": "F:\\codex\\WHFactory\\media\\shared\\素材库\\剪映音乐\\922abfa29e4d93e91e77e1d3801084ac.m4a",
+  "music_start": 3.201,
+  "bpm": 90.0,
+  "voice_delta_db": 2.12,
+  "bgm_delta_db": -5.62,
+  "old_margin_db": 13.73,
+  "new_margin_db": 21.47,
+  "wav_loudness": {
+    "input_i": "-12.60",
+    "input_tp": "-1.56",
+    "input_lra": "5.00",
+    "input_thresh": "-24.53",
+    "output_i": "-16.38",
+    "output_tp": "-5.03",
+    "output_lra": "4.60",
+    "output_thresh": "-28.14",
+    "normalization_type": "dynamic",
+    "target_offset": "0.38"
+  }
+}

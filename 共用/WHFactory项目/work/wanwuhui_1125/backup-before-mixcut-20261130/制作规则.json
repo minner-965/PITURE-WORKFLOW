@@ -1,0 +1,237 @@
+{
+  "scope": "万物荟工厂宣传与推广混剪",
+  "branding": {
+    "logo_file": "E:/共享文件夹/素材库/公司商标/萬物薈-香港製造-组合商标-透明.png",
+    "logo_width_fraction": 0.225,
+    "logo_left_fraction": 0.052,
+    "logo_top_fraction": 0.043,
+    "title_policy": "首帧即完整呈现当条视频的主题标题。根据片型安排开场后是否延续标题。公司商标作为一个整体，按画幅等比缩放置于左上角。",
+    "preview_episodes": [
+      "08"
+    ],
+    "production_episodes": [
+      "10",
+      "11",
+      "12"
+    ],
+    "intro_title_end_cue": {
+      "08": 2,
+      "10": 2,
+      "11": 2,
+      "12": 2
+    },
+    "layout": {
+      "08": {
+        "title_lines": [
+          "值不值得",
+          "为一个圆角开模"
+        ],
+        "accent_word": "圆角",
+        "title_font": "new/branding-fonts/NotoSerifSC-Black-08.ttf",
+        "title_px": 135,
+        "intro_caption_px": 65,
+        "body_caption_px": 93,
+        "caption_baseline": 1524
+      },
+      "10": {
+        "title_lines": [
+          "报价单上",
+          "那两个字"
+        ],
+        "accent_word": "两个字",
+        "title_font": "new/branding-fonts/NotoSerifSC-Black-10-12.ttf",
+        "title_px": 135,
+        "intro_caption_px": 65,
+        "body_caption_px": 93,
+        "caption_baseline": 1524
+      },
+      "11": {
+        "title_lines": [
+          "碎瓶之后，",
+          "先看纸箱"
+        ],
+        "accent_word": "纸箱",
+        "title_font": "new/branding-fonts/NotoSerifSC-Black-10-12.ttf",
+        "title_px": 135,
+        "intro_caption_px": 65,
+        "body_caption_px": 93,
+        "caption_baseline": 1524
+      },
+      "12": {
+        "title_lines": [
+          "渠道开口",
+          "要独家"
+        ],
+        "accent_word": "独家",
+        "title_font": "new/branding-fonts/NotoSerifSC-Black-10-12.ttf",
+        "title_px": 135,
+        "intro_caption_px": 65,
+        "body_caption_px": 93,
+        "caption_baseline": 1524
+      }
+    }
+  },
+  "current_episodes": [
+    "10",
+    "11",
+    "12"
+  ],
+  "zhenzhen_production": {
+    "episodes": [
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12"
+    ],
+    "voice": "真真",
+    "engine": "cosyvoice-gguf",
+    "tempo": 1.1,
+    "series": [
+      {
+        "episodes": [
+          "10",
+          "11",
+          "12"
+        ],
+        "scripts": "new/10-12口播.json",
+        "recipes": "new/10-12镜头.json",
+        "output_folder": "万物荟工厂推广-10至12-真真"
+      }
+    ],
+    "scripts": "new/07-09口播.json",
+    "recipes": "new/07-09镜头.json",
+    "output_folder": "万物荟工厂推广-07至09-真真",
+    "pacing": {
+      "duration_basis": "实际口播、自然换气和收音结束决定成片总帧数。文案所标秒数仅作原稿记录。行动提示与末句同时出现。",
+      "lead_seconds": 0.12,
+      "tail_seconds": 0.22,
+      "pause_review": {
+        "extend_to_target": false,
+        "inspect_from_seconds": 0.26,
+        "limits": {
+          "sentence": 0.5,
+          "clause": 0.37,
+          "within_phrase": 0.31
+        },
+        "targets": {
+          "sentence": 0.38,
+          "clause": 0.26,
+          "within_phrase": 0.19
+        }
+      }
+    }
+  },
+  "media_roots": [
+    "E:/共享文件夹",
+    "F:\\codex\\WHFactory\\media\\openings"
+  ],
+  "recut_recipes": {
+    "03": "recut/03/剪辑清单.json"
+  },
+  "new_production": {
+    "episodes": [
+      "04",
+      "05",
+      "06"
+    ],
+    "recipes": "new/剪辑清单.json",
+    "output_folder": "万物荟工厂推广-04至06",
+    "voice_preview_folder": "万物荟工厂推广-配音试片",
+    "voice_preview_episodes": {
+      "真真": [
+        "05"
+      ]
+    }
+  },
+  "voice": {
+    "studio": "VoiceStudio",
+    "profile_name": "杨平",
+    "project_profile_id": "9524645c",
+    "desktop_profile_id": "4e06f14f",
+    "engine": "cosyvoice-gguf",
+    "q8_url": "http://127.0.0.1:43917",
+    "approved_sample": "outputs/杨平新旧配音试听/新版杨平-1.0倍速.mp3",
+    "cadence_profile_id": "9524645c",
+    "cadence_transcript": "../voicestudio/yangping_dual11/final-realline.asr.json",
+    "clone_model_selection": {
+      "criterion": "优先下载最能还原本人声音的高质量模型，以同角色同稿对听的音色、韵律和尾音为准",
+      "new_clone_engine": "cosyvoice-gguf",
+      "zhenzhen_trial_engines": [
+        "cosyvoice-gguf",
+        "cosyvoice"
+      ],
+      "zhenzhen_trial_seeds": {
+        "cosyvoice-gguf": 42,
+        "cosyvoice": 5631
+      }
+    },
+    "additional_profiles": {
+      "真真": {
+        "id": "5f44ffc0",
+        "engine": "cosyvoice-gguf",
+        "tempo": 1.1,
+        "export_label": "真真重录",
+        "reference_sha256": "f2dabdcb3a7bf42b4fa1598f61b204c2f988b3184136c8f8de6e39a13c63e31f"
+      }
+    },
+    "example_is_timbre_only": true,
+    "reference": "F:\\codex\\WHFactory\\voice-assets\\references\\双11保健品双渠道冠军分化.mp3",
+    "delivery": "新版杨平按原稿以 1.0 倍原速朗读，保持原音高，问句和数字留出自然停顿。",
+    "tempo": 1.0,
+    "tempo_reference": "原始 VoiceStudio 人声分轨",
+    "approved_pace_episode": "03",
+    "keep_pitch": true,
+    "music_tempo": 1.0,
+    "pause_review": {
+      "instruction": "每条成片逐句检查开场、句中、段间、数字和收尾的停顿。保留自然换气，修复卡顿、词中断开和明显过长的空白，再核对成片。",
+      "extend_to_target": false,
+      "inspect_from_seconds": 0.38,
+      "limits": {
+        "sentence": 1.05,
+        "clause": 0.83,
+        "within_phrase": 0.49
+      },
+      "targets": {
+        "sentence": 0.78,
+        "clause": 0.55,
+        "within_phrase": 0.3
+      }
+    }
+  },
+  "music": {
+    "palette": "来自素材库、明亮稳健、与工厂宣传主题及节奏相衬的配乐",
+    "avoid": [
+      "诡异",
+      "悬疑"
+    ],
+    "duck_under_voice": true,
+    "approved_library_tracks": {
+      "01": "42effb2137245851f6124ad5e9a9bb3f.m4a",
+      "02": "922abfa29e4d93e91e77e1d3801084ac.m4a",
+      "03": "e21773ba536aa4f2fe11ee271005f6d5.m4a"
+    },
+    "baseline": "企业宣传配乐版的原始分轨与混音",
+    "voice_delta_db": 2.5,
+    "bgm_delta_db": -5.5,
+    "speaking_margin_target_db": 21.5,
+    "speaking_margin_tolerance_db": 1.5,
+    "limiter_ceiling_dbfs": -1.6,
+    "mix_peak_ceiling_dbfs": -2.0
+  },
+  "captions": {
+    "reference_width": 1080,
+    "reference_body_px": 62,
+    "reference_hook_px": 77,
+    "font_multiplier": 1.5,
+    "max_lines": 1,
+    "simultaneous_segments": 1,
+    "side_margin_fraction": 0.06,
+    "preferred_ink_width_fraction": 0.875,
+    "short_phrase_min_width_fraction": 0.81,
+    "timing": "按原文语义分段，对齐实际口播，短句居中"
+  },
+  "future_changes": "用户给出的每一项剪辑修改，同步写入制作执行入口或它实际加载的参数、项目规则和长期记忆。",
+  "matrix_delivery_script": "../矩阵制片/delivery.py"
+}

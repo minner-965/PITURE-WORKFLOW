@@ -1,0 +1,45 @@
+{
+  "file": "F:\\codex\\WHFactory\\project\\outputs\\万物荟跨境口播三条-人声增强单行大字幕版\\01-第一款粉包，为什么先试一杯.mp4",
+  "bytes": 52007788,
+  "seconds": 48,
+  "frames": 1200,
+  "captions": 21,
+  "width_fraction": [
+    0.8102,
+    0.875
+  ],
+  "single_line": true,
+  "nominal_font_px": [
+    93,
+    116
+  ],
+  "min_caption_match": 1.0,
+  "max_picture_pixel_error": 1.205,
+  "integrated_lufs": -12.52,
+  "true_peak_dbtp": -1.52,
+  "aac_correlation": 0.999949,
+  "mix": {
+    "voice": "杨平",
+    "source_voice_sha256": "1072d114ab6bd45c4a32a9513a224901cff9cbf0c3360f40d4be20c057b93ad9",
+    "music": "F:\\codex\\WHFactory\\media\\shared\\素材库\\剪映音乐\\42effb2137245851f6124ad5e9a9bb3f.m4a",
+    "music_start": 30.568,
+    "bpm": 100.2,
+    "voice_delta_db": 2.23,
+    "bgm_delta_db": -5.58,
+    "old_margin_db": 13.35,
+    "new_margin_db": 21.16,
+    "wav_loudness": {
+      "input_i": "-12.52",
+      "input_tp": "-1.57",
+      "input_lra": "3.80",
+      "input_thresh": "-24.47",
+      "output_i": "-16.00",
+      "output_tp": "-4.24",
+      "output_lra": "3.80",
+      "output_thresh": "-27.80",
+      "normalization_type": "dynamic",
+      "target_offset": "0.00"
+    }
+  },
+  "checked_subtitle_starts_and_ends": true
+}

@@ -1,0 +1,32 @@
+{
+  "file": "F:\\codex\\WHFactory\\project\\outputs\\万物荟工厂推广-07至09-真真\\09-今晚开播，到底能卖多少瓶.mp4",
+  "bytes": 27084475,
+  "indexed_at": "2026-11-26T15:27:48+08:00",
+  "music": {
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\剪映音乐\\e21773ba536aa4f2fe11ee271005f6d5.m4a",
+    "start": 22.8,
+    "bpm": 109.9,
+    "speaking_margin_db": 21.5,
+    "fixed_master_gain_db": -4.83
+  },
+  "captions": 19,
+  "min_caption_match": 1.0,
+  "caption_width_range": [
+    0.6231,
+    0.875
+  ],
+  "frames": 784,
+  "seconds": 31.36,
+  "outro_seconds": 0,
+  "unique_shots": 16,
+  "studio": "VoiceStudio",
+  "voice": "真真",
+  "profile": "5f44ffc0",
+  "engine": "cosyvoice-gguf",
+  "tempo": 1.10064,
+  "aac_correlation": 0.999958,
+  "voice_correlation": 0.999987,
+  "last_line_correlation": 0.999976,
+  "true_peak_dbtp": -2.01,
+  "integrated_lufs": -14.91
+}

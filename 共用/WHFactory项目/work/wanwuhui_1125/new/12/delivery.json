@@ -1,0 +1,49 @@
+{
+  "file": "F:\\codex\\WHFactory\\project\\outputs\\万物荟工厂推广-10至12-真真\\12-渠道开口要独家.mp4",
+  "bytes": 26345130,
+  "indexed_at": "2026-11-26T17:24:43+08:00",
+  "music": {
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\剪映音乐\\e21773ba536aa4f2fe11ee271005f6d5.m4a",
+    "start": 41.5,
+    "bpm": 109.9,
+    "speaking_margin_db": 21.5,
+    "fixed_master_gain_db": -4.9
+  },
+  "captions": 20,
+  "min_caption_match": 1.0,
+  "caption_width_range": [
+    0.4833,
+    0.8685
+  ],
+  "frames": 910,
+  "seconds": 36.4,
+  "outro_seconds": 0,
+  "unique_shots": 13,
+  "studio": "VoiceStudio",
+  "voice": "真真",
+  "profile": "5f44ffc0",
+  "engine": "cosyvoice-gguf",
+  "narration_sha256": "3041391ddd1274f2391bf82bf9c05fd3ee729f5a033b444a4899e4ef208e7661",
+  "tempo": 1.10058,
+  "aac_correlation": 0.999959,
+  "voice_correlation": 0.999989,
+  "last_line_correlation": 0.999994,
+  "true_peak_dbtp": -2.02,
+  "integrated_lufs": -14.96,
+  "logo_box": [
+    56,
+    83,
+    299,
+    160
+  ],
+  "title_box": [
+    56,
+    206,
+    596,
+    490
+  ],
+  "title": "渠道开口要独家",
+  "title_end_frame": 98,
+  "title_seconds": 3.92,
+  "brand_asset": "F:\\codex\\WHFactory\\media\\shared\\素材库\\公司商标\\萬物薈-香港製造-组合商标-透明.png"
+}

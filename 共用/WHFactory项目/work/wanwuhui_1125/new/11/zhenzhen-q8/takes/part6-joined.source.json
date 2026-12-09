@@ -1,0 +1,25 @@
+{
+  "text": "拿同款样瓶按新装法试寄一趟，拆箱时再拍一张，看看这回瓶子还在不在原位。",
+  "profile": "5f44ffc0",
+  "studio": "VoiceStudio",
+  "engine": "cosyvoice-gguf",
+  "parts": [
+    {
+      "file": "part6-5631.wav",
+      "sha256": "d95e8517c55c04d4356a179f39d9cd96833cd60e97b8089f9e6a337acfe069c6",
+      "samples": [
+        0,
+        69000
+      ]
+    },
+    {
+      "file": "part6-8723.wav",
+      "sha256": "465c77a883d8516b64d761839a9d2e13eac4b5287050698cb0503ec113b12ee1",
+      "samples": [
+        85422,
+        200960
+      ]
+    }
+  ],
+  "crossfade_samples": 432
+}

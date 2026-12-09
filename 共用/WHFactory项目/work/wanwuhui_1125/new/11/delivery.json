@@ -1,0 +1,49 @@
+{
+  "file": "F:\\codex\\WHFactory\\project\\outputs\\万物荟工厂推广-10至12-真真\\11-碎瓶之后，先看纸箱.mp4",
+  "bytes": 28936454,
+  "indexed_at": "2026-11-27T05:51:37-05:00",
+  "music": {
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\剪映音乐\\922abfa29e4d93e91e77e1d3801084ac.m4a",
+    "start": 32.7,
+    "bpm": 89.0,
+    "speaking_margin_db": 21.5,
+    "fixed_master_gain_db": -4.57
+  },
+  "captions": 20,
+  "min_caption_match": 1.0,
+  "caption_width_range": [
+    0.3028,
+    0.8685
+  ],
+  "frames": 910,
+  "seconds": 36.4,
+  "outro_seconds": 0,
+  "unique_shots": 11,
+  "studio": "VoiceStudio",
+  "voice": "真真",
+  "profile": "5f44ffc0",
+  "engine": "cosyvoice-gguf",
+  "narration_sha256": "559c5d16240acef24ee7685bdf6b242721c33ec5982d7f38c78b93fecd0eacd0",
+  "tempo": 1.10058,
+  "aac_correlation": 0.999936,
+  "voice_correlation": 0.999977,
+  "last_line_correlation": 0.999978,
+  "true_peak_dbtp": -1.98,
+  "integrated_lufs": -14.63,
+  "logo_box": [
+    56,
+    83,
+    299,
+    160
+  ],
+  "title_box": [
+    56,
+    206,
+    731,
+    489
+  ],
+  "title": "碎瓶之后，先看纸箱",
+  "title_end_frame": 74,
+  "title_seconds": 2.96,
+  "brand_asset": "F:\\codex\\WHFactory\\media\\shared\\素材库\\公司商标\\萬物薈-香港製造-组合商标-透明.png"
+}

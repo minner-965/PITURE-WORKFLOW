@@ -1,0 +1,10 @@
+{
+  "profile": "ce105936",
+  "engine": "moss-tts-nano",
+  "name": "杨平",
+  "takes": [
+    "p0c.wav",
+    "p0b.wav"
+  ],
+  "text": "明明从香港发货，产地还得再问。你给跨境店上新，顾客问这瓶东西在哪儿生产。"
+}

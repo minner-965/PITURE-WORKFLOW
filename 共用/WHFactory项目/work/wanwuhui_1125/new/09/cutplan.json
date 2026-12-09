@@ -1,0 +1,483 @@
+[
+  {
+    "id": 0,
+    "key": "3d54df1f8a29ed0077f3323cbf62c40d714805da8651931e78a0ab487146a873",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.10.30\\混剪.mov",
+    "first": 0,
+    "last": 95,
+    "frames": 95,
+    "trim": 19.2,
+    "motion": 3.8,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        0,
+        26
+      ],
+      [
+        1,
+        69
+      ]
+    ],
+    "content": "混剪"
+  },
+  {
+    "id": 1,
+    "key": "f4aafafaaf7d997883eedb1ca29b9c08f8febd44adb2ec160a242dadebfafcba",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\合作画面（剪辑\\10.mp4",
+    "first": 95,
+    "last": 137,
+    "frames": 42,
+    "trim": 0.18,
+    "motion": 1.68,
+    "stretch": 1.0,
+    "area": [
+      0,
+      324,
+      720,
+      632
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.49,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        2,
+        42
+      ]
+    ],
+    "content": "10"
+  },
+  {
+    "id": 2,
+    "key": "1a7166bd89483b2097ed32f5d2763ceef526a21ca34a7f44d98c2f81c6772809",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.10.30\\瓶子在流水线上移动.mp4",
+    "first": 137,
+    "last": 191,
+    "frames": 54,
+    "trim": 0.35,
+    "motion": 2.16,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "transfer": "arib-std-b67",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        3,
+        54
+      ]
+    ],
+    "content": "瓶子在流水线上移动",
+    "hlg_highlight_peak": 40
+  },
+  {
+    "id": 3,
+    "key": "09b9d0cf4c3a4223af0216ae94b00a9fdd03870f40845859d6ae70fbc5bc25fa",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.10.30\\添加原材料.mp4",
+    "first": 191,
+    "last": 242,
+    "frames": 51,
+    "trim": 0.22,
+    "motion": 2.04,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1728,
+      3072
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        4,
+        51
+      ]
+    ],
+    "content": "添加原材料"
+  },
+  {
+    "id": 4,
+    "key": "316f76a863fbf5347c4a2267490ec92df43bb10f40b68032a51fcaabfd852f22",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\横屏剪辑素材\\26.10.30\\2026-10-09 163708_20261030_172150.mp4",
+    "first": 242,
+    "last": 277,
+    "frames": 35,
+    "trim": 6.4,
+    "motion": 1.4,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      3840,
+      2160
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.52,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        5,
+        35
+      ]
+    ],
+    "content": "2026-10-09 163708_20261030_172150"
+  },
+  {
+    "id": 5,
+    "key": "5a3d1f3e0a07501f9e079c3a583a5ec06182d259015a80c826d75a08f68124a0",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.10.30\\磨砂玻璃瓶灌装粒子2.mov",
+    "first": 277,
+    "last": 327,
+    "frames": 50,
+    "trim": 4.9,
+    "motion": 2.0,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1728,
+      3072
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        6,
+        50
+      ]
+    ],
+    "content": "磨砂玻璃瓶灌装粒子2"
+  },
+  {
+    "id": 6,
+    "key": "df4252a986684b96f409f6837f73dbd77bce4186db88f5358ecb1e55c624673c",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.10.30\\磨砂玻璃瓶成品.mov",
+    "first": 327,
+    "last": 359,
+    "frames": 32,
+    "trim": 2.5,
+    "motion": 1.28,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      3840,
+      2160
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.68,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        7,
+        32
+      ]
+    ],
+    "content": "磨砂玻璃瓶成品"
+  },
+  {
+    "id": 7,
+    "key": "410e3e3a2f03f1043dd3dc9bf3c5be2476da0673b30d88dadc3d9de5f81f3b0e",
+    "source": "F:\\codex\\WHFactory\\media\\openings\\从瓶群里挑选补充剂-去水印版.mp4",
+    "first": 359,
+    "last": 423,
+    "frames": 64,
+    "trim": 0.22,
+    "motion": 2.56,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      720,
+      1280
+    ],
+    "transfer": "",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        8,
+        64
+      ]
+    ],
+    "content": "从瓶群里挑选补充剂-去水印版"
+  },
+  {
+    "id": 8,
+    "key": "511720be1bc1ceac3d1c3498159301b5807e2c118744fa48866c374e1485169c",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\合作画面（剪辑\\17.mp4",
+    "first": 423,
+    "last": 476,
+    "frames": 53,
+    "trim": 6.2,
+    "motion": 2.12,
+    "stretch": 1.0,
+    "area": [
+      0,
+      304,
+      720,
+      672
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.52,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        9,
+        30
+      ],
+      [
+        10,
+        23
+      ]
+    ],
+    "content": "17"
+  },
+  {
+    "id": 9,
+    "key": "5411e667155dccae8eb4f6db5061af24972352039015f4deb17c75c51c6aa0a3",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\开头\\药罐产品短视频制作需求.mp4",
+    "first": 476,
+    "last": 526,
+    "frames": 50,
+    "trim": 1.0,
+    "motion": 2.0,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      720,
+      1280
+    ],
+    "transfer": "",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        10,
+        10
+      ],
+      [
+        11,
+        40
+      ]
+    ],
+    "content": "药罐产品短视频制作需求"
+  },
+  {
+    "id": 10,
+    "key": "8ce0cf9caf0a2018b1a3ecf267b7cd14b2304e62196690770d59d2097317834a",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\海运港口（剪辑\\9.mp4",
+    "first": 526,
+    "last": 555,
+    "frames": 29,
+    "trim": 0.25,
+    "motion": 1.16,
+    "stretch": 1.0,
+    "area": [
+      0,
+      248,
+      720,
+      780
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.53,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        12,
+        29
+      ]
+    ],
+    "content": "9"
+  },
+  {
+    "id": 11,
+    "key": "a62fd6ea38bffcce2e1c18f30ebf4271f50a752a9ac2441d07c879e477206dd2",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.10.30\\磨砂玻璃瓶成品3.mp4",
+    "first": 555,
+    "last": 602,
+    "frames": 47,
+    "trim": 0.18,
+    "motion": 1.88,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      496,
+      864
+    ],
+    "transfer": "",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        13,
+        47
+      ]
+    ],
+    "content": "磨砂玻璃瓶成品3"
+  },
+  {
+    "id": 12,
+    "key": "679c4e62dafbbbcccf45e5ca6816ca4995788cf9a28aa3b34a38d6d2d7940b0a",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.10.30\\已完成灌装扣合瓶盖、流水线移动.mp4",
+    "first": 602,
+    "last": 630,
+    "frames": 28,
+    "trim": 1.1,
+    "motion": 1.12,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      720,
+      1280
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        14,
+        28
+      ]
+    ],
+    "content": "已完成灌装扣合瓶盖、流水线移动"
+  },
+  {
+    "id": 13,
+    "key": "4583acb6fbd565b26859127bd06d6aaf0e4b9b5b351dcc362f8df5580e4e2674",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\合作画面（剪辑\\16.mp4",
+    "first": 630,
+    "last": 668,
+    "frames": 38,
+    "trim": 18.3,
+    "motion": 1.52,
+    "stretch": 1.0,
+    "area": [
+      0,
+      304,
+      720,
+      672
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        15,
+        38
+      ]
+    ],
+    "content": "16"
+  },
+  {
+    "id": 14,
+    "key": "5119fd9cad5e80e021ebc53b5f15afd511d2868a45e2ec692bfb3d097679bfb6",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.10.30\\磨砂玻璃瓶灌装粒子.mov",
+    "first": 668,
+    "last": 706,
+    "frames": 38,
+    "trim": 0.3,
+    "motion": 1.52,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1728,
+      3072
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        16,
+        38
+      ]
+    ],
+    "content": "磨砂玻璃瓶灌装粒子"
+  },
+  {
+    "id": 15,
+    "key": "75318c76ff60750e5b398930c38ecadb41ba568e9da5bf7c85563aa64a266821",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.10.30\\磨砂玻璃瓶成品2.mp4",
+    "first": 706,
+    "last": 784,
+    "frames": 78,
+    "trim": 0.1,
+    "motion": 3.12,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1728,
+      3072
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.58,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        17,
+        32
+      ],
+      [
+        18,
+        46
+      ]
+    ],
+    "content": "磨砂玻璃瓶成品2"
+  }
+]

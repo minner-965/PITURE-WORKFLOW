@@ -1,0 +1,25 @@
+{
+  "text": "我在万物荟帮你看包装，最想看的是刚开箱那一眼，瓶子在盒里什么位置。",
+  "profile": "5f44ffc0",
+  "studio": "VoiceStudio",
+  "engine": "cosyvoice-gguf",
+  "parts": [
+    {
+      "file": "part3-42.wav",
+      "sha256": "7f5a9612f549c3ceff994317a5e3a5bb088eb1f38720f25176077da0e3428e0b",
+      "samples": [
+        0,
+        53280
+      ]
+    },
+    {
+      "file": "part3-5631.wav",
+      "sha256": "c1b130e197b7a14907125232af4330b746e6d01156defffd50b1098040c4aada",
+      "samples": [
+        46560,
+        162493
+      ]
+    }
+  ],
+  "crossfade_samples": 432
+}

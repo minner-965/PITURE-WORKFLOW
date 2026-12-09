@@ -1,0 +1,362 @@
+[
+  {
+    "id": 0,
+    "text": "玻璃瓶碎了",
+    "first": 0,
+    "last": 26,
+    "hook": true,
+    "box": [
+      376,
+      1468,
+      703,
+      1534
+    ],
+    "font_px": 65,
+    "nominal_px": 65,
+    "ink_width": 327,
+    "width_fraction": 0.3028,
+    "rows": 1
+  },
+  {
+    "id": 1,
+    "text": "麻烦把纸箱也拍进去",
+    "first": 26,
+    "last": 74,
+    "hook": false,
+    "box": [
+      246,
+      1468,
+      833,
+      1534
+    ],
+    "font_px": 65,
+    "nominal_px": 65,
+    "ink_width": 587,
+    "width_fraction": 0.5435,
+    "rows": 1
+  },
+  {
+    "id": 2,
+    "text": "你的跨境店收到一张碎瓶照片",
+    "first": 74,
+    "last": 138,
+    "hook": false,
+    "box": [
+      71,
+      1462,
+      1009,
+      1536
+    ],
+    "font_px": 72,
+    "nominal_px": 72,
+    "ink_width": 938,
+    "width_fraction": 0.8685,
+    "rows": 1
+  },
+  {
+    "id": 3,
+    "text": "客服在安排补发",
+    "first": 138,
+    "last": 180,
+    "hook": false,
+    "box": [
+      213,
+      1444,
+      866,
+      1538
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 653,
+    "width_fraction": 0.6046,
+    "rows": 1
+  },
+  {
+    "id": 4,
+    "text": "你这边还得决定",
+    "first": 180,
+    "last": 211,
+    "hook": false,
+    "box": [
+      213,
+      1445,
+      866,
+      1538
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 653,
+    "width_fraction": 0.6046,
+    "rows": 1
+  },
+  {
+    "id": 5,
+    "text": "下一单要怎么包？",
+    "first": 211,
+    "last": 260,
+    "hook": false,
+    "box": [
+      167,
+      1445,
+      913,
+      1538
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 746,
+    "width_fraction": 0.6907,
+    "rows": 1
+  },
+  {
+    "id": 6,
+    "text": "我在万物荟帮你看包装",
+    "first": 260,
+    "last": 313,
+    "hook": false,
+    "box": [
+      74,
+      1445,
+      1006,
+      1538
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 932,
+    "width_fraction": 0.863,
+    "rows": 1
+  },
+  {
+    "id": 7,
+    "text": "最想看的是刚开箱那一眼",
+    "first": 313,
+    "last": 370,
+    "hook": false,
+    "box": [
+      71,
+      1452,
+      1008,
+      1537
+    ],
+    "font_px": 85,
+    "nominal_px": 85,
+    "ink_width": 937,
+    "width_fraction": 0.8676,
+    "rows": 1
+  },
+  {
+    "id": 8,
+    "text": "瓶子在盒里什么位置",
+    "first": 370,
+    "last": 429,
+    "hook": false,
+    "box": [
+      120,
+      1445,
+      959,
+      1538
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 839,
+    "width_fraction": 0.7769,
+    "rows": 1
+  },
+  {
+    "id": 9,
+    "text": "要是箱角凹进来",
+    "first": 429,
+    "last": 464,
+    "hook": false,
+    "box": [
+      213,
+      1445,
+      866,
+      1538
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 653,
+    "width_fraction": 0.6046,
+    "rows": 1
+  },
+  {
+    "id": 10,
+    "text": "刚好顶着瓶底",
+    "first": 464,
+    "last": 501,
+    "hook": false,
+    "box": [
+      260,
+      1444,
+      820,
+      1538
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 560,
+    "width_fraction": 0.5185,
+    "rows": 1
+  },
+  {
+    "id": 11,
+    "text": "就试试给那一角多留点缓冲",
+    "first": 501,
+    "last": 569,
+    "hook": false,
+    "box": [
+      71,
+      1458,
+      1009,
+      1536
+    ],
+    "font_px": 78,
+    "nominal_px": 78,
+    "ink_width": 938,
+    "width_fraction": 0.8685,
+    "rows": 1
+  },
+  {
+    "id": 12,
+    "text": "要是外箱还好好的",
+    "first": 569,
+    "last": 611,
+    "hook": false,
+    "box": [
+      167,
+      1445,
+      913,
+      1538
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 746,
+    "width_fraction": 0.6907,
+    "rows": 1
+  },
+  {
+    "id": 13,
+    "text": "瓶子却从纸托里滑出来了",
+    "first": 611,
+    "last": 666,
+    "hook": false,
+    "box": [
+      71,
+      1452,
+      1008,
+      1537
+    ],
+    "font_px": 85,
+    "nominal_px": 85,
+    "ink_width": 937,
+    "width_fraction": 0.8676,
+    "rows": 1
+  },
+  {
+    "id": 14,
+    "text": "那就先改纸托",
+    "first": 666,
+    "last": 698,
+    "hook": false,
+    "box": [
+      260,
+      1445,
+      820,
+      1538
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 560,
+    "width_fraction": 0.5185,
+    "rows": 1
+  },
+  {
+    "id": 15,
+    "text": "让它卡稳瓶身",
+    "first": 698,
+    "last": 733,
+    "hook": false,
+    "box": [
+      260,
+      1445,
+      820,
+      1538
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 560,
+    "width_fraction": 0.5185,
+    "rows": 1
+  },
+  {
+    "id": 16,
+    "text": "拿同款样瓶按新装法试寄一趟",
+    "first": 733,
+    "last": 804,
+    "hook": false,
+    "box": [
+      71,
+      1463,
+      1009,
+      1536
+    ],
+    "font_px": 72,
+    "nominal_px": 72,
+    "ink_width": 938,
+    "width_fraction": 0.8685,
+    "rows": 1
+  },
+  {
+    "id": 17,
+    "text": "拆箱时再拍一张",
+    "first": 804,
+    "last": 842,
+    "hook": false,
+    "box": [
+      213,
+      1445,
+      866,
+      1538
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 653,
+    "width_fraction": 0.6046,
+    "rows": 1
+  },
+  {
+    "id": 18,
+    "text": "看看这回瓶子",
+    "first": 842,
+    "last": 878,
+    "hook": false,
+    "box": [
+      260,
+      1445,
+      820,
+      1538
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 560,
+    "width_fraction": 0.5185,
+    "rows": 1
+  },
+  {
+    "id": 19,
+    "text": "还在不在原位",
+    "first": 878,
+    "last": 910,
+    "hook": false,
+    "box": [
+      260,
+      1445,
+      820,
+      1538
+    ],
+    "font_px": 93,
+    "nominal_px": 93,
+    "ink_width": 560,
+    "width_fraction": 0.5185,
+    "rows": 1
+  }
+]

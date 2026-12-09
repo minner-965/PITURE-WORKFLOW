@@ -1,0 +1,182 @@
+[
+  {
+    "text": "首单就得压几千瓶吗？",
+    "first": 0,
+    "hook": true,
+    "onset": 0.36,
+    "last": 61,
+    "asr_onset": 0.36,
+    "predicted_onset": 0.4
+  },
+  {
+    "text": "先问工厂一句",
+    "first": 61,
+    "hook": false,
+    "onset": 2.52,
+    "last": 96,
+    "asr_onset": 2.52,
+    "predicted_onset": 2.52
+  },
+  {
+    "text": "你说的起订量",
+    "first": 96,
+    "hook": false,
+    "onset": 3.9,
+    "last": 136,
+    "asr_onset": 3.9,
+    "predicted_onset": 3.884
+  },
+  {
+    "text": "指装好的成品",
+    "first": 136,
+    "hook": false,
+    "onset": 5.52,
+    "last": 177,
+    "asr_onset": 5.52,
+    "predicted_onset": 5.503
+  },
+  {
+    "text": "还是印着我品牌名的彩盒？",
+    "first": 177,
+    "hook": false,
+    "onset": 7.14,
+    "last": 249,
+    "asr_onset": 7.14,
+    "predicted_onset": 7.145
+  },
+  {
+    "text": "比如你的跨境店",
+    "first": 249,
+    "hook": false,
+    "onset": 10.018,
+    "last": 277,
+    "asr_onset": 10.018,
+    "predicted_onset": 10.053
+  },
+  {
+    "text": "想先试三百瓶",
+    "first": 277,
+    "hook": false,
+    "onset": 11.158,
+    "last": 319,
+    "asr_onset": 11.158,
+    "predicted_onset": 11.144
+  },
+  {
+    "text": "一瓶配一个盒",
+    "first": 319,
+    "hook": false,
+    "onset": 12.838,
+    "last": 358,
+    "asr_onset": 12.838,
+    "predicted_onset": 12.887
+  },
+  {
+    "text": "这次只用得上三百个",
+    "first": 358,
+    "hook": false,
+    "onset": 14.398,
+    "last": 424,
+    "asr_onset": 14.398,
+    "predicted_onset": 14.397
+  },
+  {
+    "text": "要是彩盒得多印",
+    "first": 424,
+    "hook": false,
+    "onset": 17.018,
+    "last": 469,
+    "asr_onset": 17.018,
+    "predicted_onset": 16.993
+  },
+  {
+    "text": "可能货已经卖完了",
+    "first": 469,
+    "hook": false,
+    "onset": 18.818,
+    "last": 514,
+    "asr_onset": 18.818,
+    "predicted_onset": 18.875
+  },
+  {
+    "text": "钱还压在一摞空盒子上",
+    "first": 514,
+    "hook": false,
+    "onset": 20.618,
+    "last": 583,
+    "asr_onset": 20.618,
+    "predicted_onset": 20.664
+  },
+  {
+    "text": "在万物荟聊首单",
+    "first": 583,
+    "hook": false,
+    "onset": 23.373,
+    "last": 617,
+    "asr_onset": 23.373,
+    "predicted_onset": 23.458
+  },
+  {
+    "text": "我会跟你分开核",
+    "first": 617,
+    "hook": false,
+    "onset": 24.753,
+    "last": 659,
+    "asr_onset": 24.753,
+    "predicted_onset": 24.767
+  },
+  {
+    "text": "成品最少做多少瓶",
+    "first": 659,
+    "hook": false,
+    "onset": 26.433,
+    "last": 710,
+    "asr_onset": 26.433,
+    "predicted_onset": 26.456
+  },
+  {
+    "text": "彩盒最少印多少个",
+    "first": 710,
+    "hook": false,
+    "onset": 28.473,
+    "last": 757,
+    "asr_onset": 28.473,
+    "predicted_onset": 28.523
+  },
+  {
+    "text": "多出来的盒子要花多少钱",
+    "first": 757,
+    "hook": false,
+    "onset": 30.343,
+    "last": 802,
+    "asr_onset": 30.343,
+    "predicted_onset": 30.377
+  },
+  {
+    "text": "下次补货还能不能用？",
+    "first": 802,
+    "hook": false,
+    "onset": 32.143,
+    "last": 854,
+    "asr_onset": 32.143,
+    "predicted_onset": 32.175
+  },
+  {
+    "text": "两笔账算完",
+    "first": 854,
+    "hook": false,
+    "onset": 34.243,
+    "last": 887,
+    "asr_onset": 34.243,
+    "predicted_onset": 34.215
+  },
+  {
+    "text": "再定第一批做多少",
+    "first": 887,
+    "hook": false,
+    "onset": 35.563,
+    "last": 957,
+    "asr_onset": 35.563,
+    "predicted_onset": 35.578
+  }
+]

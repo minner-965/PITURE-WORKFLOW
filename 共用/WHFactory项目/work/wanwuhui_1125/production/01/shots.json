@@ -1,0 +1,394 @@
+[
+  {
+    "id": 0,
+    "key": "8e0097425609",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\开头\\药罐产品短视频制作需求 (3).mp4",
+    "frames": 114,
+    "first": 0,
+    "last": 114,
+    "trim": 0,
+    "motion": 3.9717,
+    "stretch": 1.1481325,
+    "area": [
+      0,
+      0,
+      720,
+      1280
+    ],
+    "transfer": "",
+    "mode": "fill",
+    "fx": 0.12,
+    "fy": 0.561,
+    "zoom": 2.4,
+    "cards": [
+      [
+        0,
+        41
+      ],
+      [
+        1,
+        73
+      ]
+    ]
+  },
+  {
+    "id": 1,
+    "key": "factory:16",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟素材库\\10.12工厂视频素材\\2026-10-08 144538.mov",
+    "frames": 80,
+    "first": 114,
+    "last": 194,
+    "trim": 0,
+    "motion": 3.15,
+    "stretch": 1.015873,
+    "area": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.56,
+    "fy": 0.49,
+    "zoom": 1,
+    "cards": [
+      [
+        2,
+        42
+      ],
+      [
+        3,
+        38
+      ]
+    ]
+  },
+  {
+    "id": 2,
+    "key": "factory:34",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟素材库\\10.12工厂视频素材\\2026-10-08 171302.mov",
+    "frames": 78,
+    "first": 194,
+    "last": 272,
+    "trim": 2.2,
+    "motion": 3.12,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1728,
+      3072
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.54,
+    "fy": 0.53,
+    "zoom": 1.04,
+    "cards": [
+      [
+        4,
+        78
+      ]
+    ]
+  },
+  {
+    "id": 3,
+    "key": "factory:24",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟素材库\\10.12工厂视频素材\\2026-10-08 170124.mov",
+    "frames": 88,
+    "first": 272,
+    "last": 360,
+    "trim": 3.1,
+    "motion": 3.52,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      3840,
+      2160
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.44,
+    "fy": 0.52,
+    "zoom": 1,
+    "cards": [
+      [
+        5,
+        88
+      ]
+    ]
+  },
+  {
+    "id": 4,
+    "key": "factory:35",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟素材库\\10.12工厂视频素材\\2026-10-08 171330.mov",
+    "frames": 126,
+    "first": 360,
+    "last": 486,
+    "trim": 3.25,
+    "motion": 5.04,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1728,
+      3072
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.47,
+    "fy": 0.57,
+    "zoom": 1.15,
+    "cards": [
+      [
+        6,
+        62
+      ],
+      [
+        7,
+        64
+      ]
+    ]
+  },
+  {
+    "id": 5,
+    "key": "factory:33",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟素材库\\10.12工厂视频素材\\2026-10-08 171230.mov",
+    "frames": 89,
+    "first": 486,
+    "last": 575,
+    "trim": 0.0135,
+    "motion": 3.4532,
+    "stretch": 1.0309278,
+    "area": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.57,
+    "fy": 0.54,
+    "zoom": 1,
+    "cards": [
+      [
+        8,
+        89
+      ]
+    ]
+  },
+  {
+    "id": 6,
+    "key": "business:8",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\合作画面（剪辑\\17.mp4",
+    "frames": 103,
+    "first": 575,
+    "last": 678,
+    "trim": 0.25,
+    "motion": 4.12,
+    "stretch": 1.0,
+    "area": [
+      0,
+      304,
+      720,
+      672
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.55,
+    "fy": 0.5,
+    "zoom": 1,
+    "cards": [
+      [
+        9,
+        38
+      ],
+      [
+        10,
+        65
+      ]
+    ]
+  },
+  {
+    "id": 7,
+    "key": "8e0097425609",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\开头\\药罐产品短视频制作需求 (3).mp4",
+    "frames": 93,
+    "first": 678,
+    "last": 771,
+    "trim": 0.22,
+    "motion": 3.72,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      720,
+      1280
+    ],
+    "transfer": "",
+    "mode": "fill",
+    "fx": 0.105,
+    "fy": 0.595,
+    "zoom": 2.28,
+    "cards": [
+      [
+        11,
+        93
+      ]
+    ]
+  },
+  {
+    "id": 8,
+    "key": "factory:36",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟素材库\\10.12工厂视频素材\\2026-10-08 171408.mov",
+    "frames": 105,
+    "first": 771,
+    "last": 876,
+    "trim": 1.7,
+    "motion": 4.2,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1728,
+      3072
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.54,
+    "fy": 0.53,
+    "zoom": 1.04,
+    "cards": [
+      [
+        12,
+        43
+      ],
+      [
+        13,
+        62
+      ]
+    ]
+  },
+  {
+    "id": 9,
+    "key": "expo:10",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟素材库\\北京展会10.21\\2026-10-21 092348.mp4",
+    "frames": 56,
+    "first": 876,
+    "last": 932,
+    "trim": 0.45,
+    "motion": 2.24,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1728,
+      3072
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.36,
+    "zoom": 1,
+    "cards": [
+      [
+        14,
+        56
+      ]
+    ]
+  },
+  {
+    "id": 10,
+    "key": "vertical:9",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟素材库\\工厂竖屏素材\\26.10.30\\混料.mp4",
+    "frames": 81,
+    "first": 932,
+    "last": 1013,
+    "trim": 4.5,
+    "motion": 3.24,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      846,
+      1502
+    ],
+    "transfer": "arib-std-b67",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.53,
+    "zoom": 1,
+    "cards": [
+      [
+        14,
+        3
+      ],
+      [
+        15,
+        78
+      ]
+    ]
+  },
+  {
+    "id": 11,
+    "key": "vertical:10",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟素材库\\工厂竖屏素材\\26.10.30\\添加原材料.mp4",
+    "frames": 66,
+    "first": 1013,
+    "last": 1079,
+    "trim": 1.35,
+    "motion": 2.64,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1728,
+      3072
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.57,
+    "fy": 0.56,
+    "zoom": 1,
+    "cards": [
+      [
+        16,
+        66
+      ]
+    ]
+  },
+  {
+    "id": 12,
+    "key": "factory:21",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟素材库\\10.12工厂视频素材\\2026-10-08 164444.mov",
+    "frames": 121,
+    "first": 1079,
+    "last": 1200,
+    "trim": 8.8,
+    "motion": 4.84,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      3840,
+      2160
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.46,
+    "zoom": 1,
+    "cards": [
+      [
+        17,
+        41
+      ],
+      [
+        18,
+        80
+      ]
+    ]
+  }
+]

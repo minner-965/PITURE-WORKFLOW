@@ -1,0 +1,135 @@
+[
+  {
+    "id": 0,
+    "text": "验厂碰上机器停了？",
+    "first": 0,
+    "last": 60,
+    "hook": true
+  },
+  {
+    "id": 1,
+    "text": "要是正在换单",
+    "first": 60,
+    "last": 92,
+    "hook": false
+  },
+  {
+    "id": 2,
+    "text": "你来得正好",
+    "first": 92,
+    "last": 129,
+    "hook": false
+  },
+  {
+    "id": 3,
+    "text": "比如你给跨境店做两款产品",
+    "first": 129,
+    "last": 194,
+    "hook": false
+  },
+  {
+    "id": 4,
+    "text": "都是黑瓶、黑盖",
+    "first": 194,
+    "last": 230,
+    "hook": false
+  },
+  {
+    "id": 5,
+    "text": "品名就差一个字",
+    "first": 230,
+    "last": 273,
+    "hook": false
+  },
+  {
+    "id": 6,
+    "text": "上一款做完",
+    "first": 273,
+    "last": 296,
+    "hook": false
+  },
+  {
+    "id": 7,
+    "text": "贴标机上还剩半卷旧标",
+    "first": 296,
+    "last": 353,
+    "hook": false
+  },
+  {
+    "id": 8,
+    "text": "这半卷怎么收？",
+    "first": 353,
+    "last": 383,
+    "hook": false
+  },
+  {
+    "id": 9,
+    "text": "下一卷又照着",
+    "first": 383,
+    "last": 410,
+    "hook": false
+  },
+  {
+    "id": 10,
+    "text": "哪张生产单换？",
+    "first": 410,
+    "last": 452,
+    "hook": false
+  },
+  {
+    "id": 11,
+    "text": "来万物荟聊这样的瓶装订单",
+    "first": 452,
+    "last": 505,
+    "hook": false
+  },
+  {
+    "id": 12,
+    "text": "我会建议你把两张标签定稿",
+    "first": 505,
+    "last": 555,
+    "hook": false
+  },
+  {
+    "id": 13,
+    "text": "并排摆好",
+    "first": 555,
+    "last": 581,
+    "hook": false
+  },
+  {
+    "id": 14,
+    "text": "圈出最容易看错的那个字",
+    "first": 581,
+    "last": 633,
+    "hook": false
+  },
+  {
+    "id": 15,
+    "text": "等机器重新开起来",
+    "first": 633,
+    "last": 670,
+    "hook": false
+  },
+  {
+    "id": 16,
+    "text": "请师傅拿新贴好的第一瓶",
+    "first": 670,
+    "last": 732,
+    "hook": false
+  },
+  {
+    "id": 17,
+    "text": "对着定稿",
+    "first": 732,
+    "last": 756,
+    "hook": false
+  },
+  {
+    "id": 18,
+    "text": "把瓶上的品名念一遍",
+    "first": 756,
+    "last": 811,
+    "hook": false
+  }
+]

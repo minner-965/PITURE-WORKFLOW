@@ -1,0 +1,89 @@
+{
+  "time": "2026-11-27T10:37:30+08:00",
+  "isolated_root": "D:\\工厂复现校验\\20261127-102421",
+  "setup": "real copies; 13 independently indexed source videos, actual soundtrack and logo, Q8 approved raw takes; no copied cuts, graphics, mixed/retimed master or final video",
+  "source_stage": "C:\\Users\\Administrator\\Documents\\Codex\\2026-11-23\\https-github-com-roshangh-mixcut-windows\\work\\wanwuhui_1125\\new\\10",
+  "tested_entry": "project/执行工厂混剪.cmd 10",
+  "final": "D:\\工厂复现校验\\20261127-102421\\project\\outputs\\万物荟工厂推广-10至12-真真\\10-报价单上那两个字.mp4",
+  "frames": 939,
+  "seconds": 37.56,
+  "captions": 22,
+  "encoded_shots": 16,
+  "selected_media_roots": [
+    "D:\\工厂复现校验\\20261127-102421\\media\\shared",
+    "D:\\工厂复现校验\\20261127-102421\\media\\openings"
+  ],
+  "verified_all_sources_in_bundle": true,
+  "narration_and_graphic_byte_checks": {
+    "narration.wav": true,
+    "cues.json": true,
+    "mix.wav": true,
+    "graphics/g00.png": true,
+    "graphics/g13.png": true
+  },
+  "source_sha256": "50df89fd8eeedc58eee50f4f2c1d5ccbf3fac0b27226afeeec37b6bf8f9fe5a1",
+  "isolated_sha256": "50df89fd8eeedc58eee50f4f2c1d5ccbf3fac0b27226afeeec37b6bf8f9fe5a1",
+  "encoded_stream_hashes_match": true,
+  "speaking_margin_db": 21.5,
+  "end_correlation": 0.999985,
+  "peak_dbtp": -1.98,
+  "old_picture_only": {
+    "01": {
+      "expected": "SHA256=996e20e22814fd66b0bdbd309fe2a7a3d973e94fbf38d9cee5cfdd7f6ced1cbd",
+      "actual": "SHA256=996e20e22814fd66b0bdbd309fe2a7a3d973e94fbf38d9cee5cfdd7f6ced1cbd",
+      "picture_matches": true
+    },
+    "02": {
+      "expected": "SHA256=5cdd712400aa8d70e95fb9fb6d39ebaece50ff17c5b97ca6de13d8f597be93a7",
+      "actual": "SHA256=5cdd712400aa8d70e95fb9fb6d39ebaece50ff17c5b97ca6de13d8f597be93a7",
+      "picture_matches": true
+    },
+    "03": {
+      "expected": "SHA256=6224395123f6cfbe3a66aa99a4416fc7a0dacbaf0e3880f13fd60b9ae82accfd",
+      "actual": "SHA256=6224395123f6cfbe3a66aa99a4416fc7a0dacbaf0e3880f13fd60b9ae82accfd",
+      "picture_matches": true
+    }
+  },
+  "08_branded_reference": {
+    "method": "new root, cloned input files, original camera shots and approved AAC; no original composite/cache",
+    "entry": "project/执行工厂混剪.cmd 08 --brand-preview; project/执行工厂混剪.cmd --verify 08",
+    "encoded_shots": 15,
+    "frames": 906,
+    "seconds": 36.24,
+    "title_seconds": 2.52,
+    "captions": 21,
+    "audio_hash": "SHA256=97220b6f2953c827b6b80158e9d05b3e21f36fa492c4bf2566a1f36193f6f152",
+    "source_sha256": "9ec1231e5d82a818b7365c948f5dfc5ec50d3d1d0b611547a9f4d6bbe2acd7fe",
+    "isolated_sha256": "9ec1231e5d82a818b7365c948f5dfc5ec50d3d1d0b611547a9f4d6bbe2acd7fe",
+    "bytes": 18771802,
+    "byte_identical": true
+  },
+  "optional_mixcut_audio_tools": {
+    "demucs": {
+      "tested": true,
+      "wav_stems": [
+        "drums",
+        "bass",
+        "other",
+        "vocals"
+      ],
+      "exit_code": 0
+    },
+    "whisper": {
+      "tested": true,
+      "entry": "project/执行工厂混剪.cmd --python work/migration_factory/runtime/whisper-project.py",
+      "model": "ggml-large-v3-turbo.bin",
+      "input_format": "16000 Hz PCM mono",
+      "unicode_output_prefix": "中文复核样例",
+      "output": [
+        "TXT",
+        "SRT"
+      ],
+      "transcript": [
+        "都写500毫克",
+        "怎么差了一半"
+      ],
+      "exit_code": 0
+    }
+  }
+}

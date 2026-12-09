@@ -1,0 +1,380 @@
+[
+  {
+    "id": 0,
+    "text": "给你三秒",
+    "first": 0,
+    "last": 33,
+    "hook": true,
+    "box": [
+      121,
+      1203,
+      959,
+      1355
+    ],
+    "nominal_px": 133,
+    "font_px": 153,
+    "ink_width": 838,
+    "width_fraction": 0.7759,
+    "rows": 1
+  },
+  {
+    "id": 1,
+    "text": "你记住的是圆片",
+    "first": 33,
+    "last": 63,
+    "hook": false,
+    "box": [
+      102,
+      1467,
+      977,
+      1576
+    ],
+    "nominal_px": 93,
+    "font_px": 107,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 2,
+    "text": "还是小三角？",
+    "first": 63,
+    "last": 93,
+    "hook": false,
+    "box": [
+      89,
+      1450,
+      990,
+      1593
+    ],
+    "nominal_px": 107,
+    "font_px": 143,
+    "ink_width": 901,
+    "width_fraction": 0.8343,
+    "rows": 1
+  },
+  {
+    "id": 3,
+    "text": "你给跨境店挑片形",
+    "first": 93,
+    "last": 140,
+    "hook": false,
+    "box": [
+      87,
+      1471,
+      992,
+      1572
+    ],
+    "nominal_px": 93,
+    "font_px": 99,
+    "ink_width": 905,
+    "width_fraction": 0.838,
+    "rows": 1
+  },
+  {
+    "id": 4,
+    "text": "可以做个小测试",
+    "first": 140,
+    "last": 177,
+    "hook": false,
+    "box": [
+      102,
+      1467,
+      977,
+      1575
+    ],
+    "nominal_px": 93,
+    "font_px": 107,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 5,
+    "text": "把两种样片各拍一张",
+    "first": 177,
+    "last": 227,
+    "hook": false,
+    "box": [
+      67,
+      1474,
+      1012,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 945,
+    "width_fraction": 0.875,
+    "rows": 1
+  },
+  {
+    "id": 6,
+    "text": "缩成手机店铺里的商品小图",
+    "first": 227,
+    "last": 297,
+    "hook": false,
+    "box": [
+      67,
+      1473,
+      1012,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 945,
+    "width_fraction": 0.875,
+    "rows": 1
+  },
+  {
+    "id": 7,
+    "text": "让同事扫一眼就收起手机",
+    "first": 297,
+    "last": 349,
+    "hook": false,
+    "box": [
+      67,
+      1474,
+      1012,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 945,
+    "width_fraction": 0.875,
+    "rows": 1
+  },
+  {
+    "id": 8,
+    "text": "听他怎么描述",
+    "first": 349,
+    "last": 390,
+    "hook": false,
+    "box": [
+      102,
+      1467,
+      977,
+      1575
+    ],
+    "nominal_px": 93,
+    "font_px": 107,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 9,
+    "text": "也许他脱口而出“小三角那个”",
+    "first": 390,
+    "last": 456,
+    "hook": false,
+    "box": [
+      67,
+      1474,
+      1012,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 945,
+    "width_fraction": 0.875,
+    "rows": 1
+  },
+  {
+    "id": 10,
+    "text": "压根没留意",
+    "first": 456,
+    "last": 478,
+    "hook": false,
+    "box": [
+      102,
+      1446,
+      977,
+      1597
+    ],
+    "nominal_px": 107,
+    "font_px": 150,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 11,
+    "text": "你来回改了几遍的圆角",
+    "first": 478,
+    "last": 530,
+    "hook": false,
+    "box": [
+      70,
+      1474,
+      1009,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 939,
+    "width_fraction": 0.8694,
+    "rows": 1
+  },
+  {
+    "id": 12,
+    "text": "在万物荟谈片剂打样",
+    "first": 530,
+    "last": 580,
+    "hook": false,
+    "box": [
+      67,
+      1473,
+      1012,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 945,
+    "width_fraction": 0.875,
+    "rows": 1
+  },
+  {
+    "id": 13,
+    "text": "这个回答就用得上",
+    "first": 580,
+    "last": 625,
+    "hook": false,
+    "box": [
+      88,
+      1471,
+      992,
+      1572
+    ],
+    "nominal_px": 93,
+    "font_px": 99,
+    "ink_width": 904,
+    "width_fraction": 0.837,
+    "rows": 1
+  },
+  {
+    "id": 14,
+    "text": "想留住三角的轮廓",
+    "first": 625,
+    "last": 663,
+    "hook": false,
+    "box": [
+      87,
+      1471,
+      992,
+      1572
+    ],
+    "nominal_px": 93,
+    "font_px": 99,
+    "ink_width": 905,
+    "width_fraction": 0.838,
+    "rows": 1
+  },
+  {
+    "id": 15,
+    "text": "我们先看看现有模具",
+    "first": 663,
+    "last": 712,
+    "hook": false,
+    "box": [
+      67,
+      1474,
+      1012,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 945,
+    "width_fraction": 0.875,
+    "rows": 1
+  },
+  {
+    "id": 16,
+    "text": "能不能做出你要的尺寸",
+    "first": 712,
+    "last": 767,
+    "hook": false,
+    "box": [
+      67,
+      1474,
+      1012,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 945,
+    "width_fraction": 0.875,
+    "rows": 1
+  },
+  {
+    "id": 17,
+    "text": "如果差别只在那个",
+    "first": 767,
+    "last": 797,
+    "hook": false,
+    "box": [
+      87,
+      1471,
+      992,
+      1572
+    ],
+    "nominal_px": 93,
+    "font_px": 99,
+    "ink_width": 905,
+    "width_fraction": 0.838,
+    "rows": 1
+  },
+  {
+    "id": 18,
+    "text": "放大才看得出的圆角",
+    "first": 797,
+    "last": 836,
+    "hook": false,
+    "box": [
+      70,
+      1474,
+      1009,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 939,
+    "width_fraction": 0.8694,
+    "rows": 1
+  },
+  {
+    "id": 19,
+    "text": "单独开模的钱",
+    "first": 836,
+    "last": 864,
+    "hook": false,
+    "box": [
+      102,
+      1467,
+      977,
+      1576
+    ],
+    "nominal_px": 93,
+    "font_px": 107,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 20,
+    "text": "我劝你先留着",
+    "first": 864,
+    "last": 906,
+    "hook": false,
+    "box": [
+      102,
+      1467,
+      977,
+      1576
+    ],
+    "nominal_px": 93,
+    "font_px": 107,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "track": "F:\\codex\\WHFactory\\media\\shared\\素材库\\剪映音乐\\134e54fca432ef03c877f96fb71909ac.m4a",
+  "start": 14.0,
+  "speech_music_delta_db": 16.39,
+  "loudness": {
+    "input_i": "-16.00",
+    "input_tp": "-2.63",
+    "input_lra": "4.50",
+    "input_thresh": "-26.57",
+    "output_i": "-16.47",
+    "output_tp": "-2.47",
+    "output_lra": "4.10",
+    "output_thresh": "-27.00",
+    "normalization_type": "dynamic",
+    "target_offset": "0.47"
+  }
+}

@@ -1,0 +1,156 @@
+[
+  {
+    "id": 0,
+    "text": "都写五百毫克",
+    "first": 0,
+    "last": 34,
+    "hook": true
+  },
+  {
+    "id": 1,
+    "text": "怎么差了一半？",
+    "first": 34,
+    "last": 68,
+    "hook": false
+  },
+  {
+    "id": 2,
+    "text": "你给跨境店选蓝莓粉胶囊",
+    "first": 68,
+    "last": 127,
+    "hook": false
+  },
+  {
+    "id": 3,
+    "text": "两家都报六十粒一瓶",
+    "first": 127,
+    "last": 175,
+    "hook": false
+  },
+  {
+    "id": 4,
+    "text": "蓝莓粉那一栏",
+    "first": 175,
+    "last": 208,
+    "hook": false
+  },
+  {
+    "id": 5,
+    "text": "也都写着五百毫克",
+    "first": 208,
+    "last": 247,
+    "hook": false
+  },
+  {
+    "id": 6,
+    "text": "往旁边看两个字",
+    "first": 247,
+    "last": 290,
+    "hook": false
+  },
+  {
+    "id": 7,
+    "text": "一家写“每粒”",
+    "first": 290,
+    "last": 327,
+    "hook": false
+  },
+  {
+    "id": 8,
+    "text": "另一家写“每份”",
+    "first": 327,
+    "last": 364,
+    "hook": false
+  },
+  {
+    "id": 9,
+    "text": "再往下看",
+    "first": 364,
+    "last": 389,
+    "hook": false
+  },
+  {
+    "id": 10,
+    "text": "两粒才算一份",
+    "first": 389,
+    "last": 429,
+    "hook": false
+  },
+  {
+    "id": 11,
+    "text": "算到一粒",
+    "first": 429,
+    "last": 447,
+    "hook": false
+  },
+  {
+    "id": 12,
+    "text": "后一家放的蓝莓粉",
+    "first": 447,
+    "last": 483,
+    "hook": false
+  },
+  {
+    "id": 13,
+    "text": "就只有二百五十毫克",
+    "first": 483,
+    "last": 540,
+    "hook": false
+  },
+  {
+    "id": 14,
+    "text": "在万物荟谈打样",
+    "first": 540,
+    "last": 584,
+    "hook": false
+  },
+  {
+    "id": 15,
+    "text": "我会跟你先定",
+    "first": 584,
+    "last": 614,
+    "hook": false
+  },
+  {
+    "id": 16,
+    "text": "每粒要放多少",
+    "first": 614,
+    "last": 652,
+    "hook": false
+  },
+  {
+    "id": 17,
+    "text": "下次询价，你可以直接说",
+    "first": 652,
+    "last": 709,
+    "hook": false
+  },
+  {
+    "id": 18,
+    "text": "“每粒蓝莓粉五百毫克",
+    "first": 709,
+    "last": 761,
+    "hook": false
+  },
+  {
+    "id": 19,
+    "text": "六十粒装一瓶，按这个报。”",
+    "first": 761,
+    "last": 837,
+    "hook": false
+  },
+  {
+    "id": 20,
+    "text": "同一句话发给两家",
+    "first": 837,
+    "last": 876,
+    "hook": false
+  },
+  {
+    "id": 21,
+    "text": "这回再比一瓶差多少钱",
+    "first": 876,
+    "last": 939,
+    "hook": false
+  }
+]

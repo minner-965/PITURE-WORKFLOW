@@ -1,0 +1,32 @@
+{
+  "file": "F:\\codex\\WHFactory\\project\\outputs\\万物荟工厂推广-07至09-真真\\08-值不值得为一个圆角开模.mp4",
+  "bytes": 18957724,
+  "indexed_at": "2026-11-26T15:27:48+08:00",
+  "music": {
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\剪映音乐\\42effb2137245851f6124ad5e9a9bb3f.m4a",
+    "start": 48.0,
+    "bpm": 100.2,
+    "speaking_margin_db": 21.5,
+    "fixed_master_gain_db": -4.99
+  },
+  "captions": 21,
+  "min_caption_match": 1.0,
+  "caption_width_range": [
+    0.7759,
+    0.875
+  ],
+  "frames": 906,
+  "seconds": 36.24,
+  "outro_seconds": 0,
+  "unique_shots": 10,
+  "studio": "VoiceStudio",
+  "voice": "真真",
+  "profile": "5f44ffc0",
+  "engine": "cosyvoice-gguf",
+  "tempo": 1.10056,
+  "aac_correlation": 0.999944,
+  "voice_correlation": 0.999979,
+  "last_line_correlation": 0.999986,
+  "true_peak_dbtp": -1.96,
+  "integrated_lufs": -15.09
+}

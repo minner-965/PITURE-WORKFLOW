@@ -1,0 +1,128 @@
+[
+  {
+    "id": 0,
+    "text": "先数六十粒，再挑胶囊瓶",
+    "first": 0,
+    "last": 86,
+    "hook": true
+  },
+  {
+    "id": 1,
+    "text": "比如你给跨境店",
+    "first": 86,
+    "last": 121,
+    "hook": false
+  },
+  {
+    "id": 2,
+    "text": "做一款硬胶囊",
+    "first": 121,
+    "last": 169,
+    "hook": false
+  },
+  {
+    "id": 3,
+    "text": "一瓶打算装六十粒",
+    "first": 169,
+    "last": 236,
+    "hook": false
+  },
+  {
+    "id": 4,
+    "text": "设计师看中一只瓶子",
+    "first": 236,
+    "last": 284,
+    "hook": false
+  },
+  {
+    "id": 5,
+    "text": "别家也是装六十粒",
+    "first": 284,
+    "last": 344,
+    "hook": false
+  },
+  {
+    "id": 6,
+    "text": "可胶囊换个大小",
+    "first": 344,
+    "last": 374,
+    "hook": false
+  },
+  {
+    "id": 7,
+    "text": "装进去就可能高出一截",
+    "first": 374,
+    "last": 433,
+    "hook": false
+  },
+  {
+    "id": 8,
+    "text": "在万物荟谈瓶装方案",
+    "first": 433,
+    "last": 495,
+    "hook": false
+  },
+  {
+    "id": 9,
+    "text": "我建议拿定好的胶囊样",
+    "first": 495,
+    "last": 564,
+    "hook": false
+  },
+  {
+    "id": 10,
+    "text": "照这个数实装",
+    "first": 564,
+    "last": 625,
+    "hook": false
+  },
+  {
+    "id": 11,
+    "text": "盖子合上会不会顶住？",
+    "first": 625,
+    "last": 678,
+    "hook": false
+  },
+  {
+    "id": 12,
+    "text": "往手心倒两粒",
+    "first": 678,
+    "last": 729,
+    "hook": false
+  },
+  {
+    "id": 13,
+    "text": "瓶口顺不顺手？",
+    "first": 729,
+    "last": 777,
+    "hook": false
+  },
+  {
+    "id": 14,
+    "text": "这两下试完",
+    "first": 777,
+    "last": 802,
+    "hook": false
+  },
+  {
+    "id": 15,
+    "text": "再把选中的瓶子交给设计师",
+    "first": 802,
+    "last": 872,
+    "hook": false
+  },
+  {
+    "id": 16,
+    "text": "标签该画多宽",
+    "first": 872,
+    "last": 914,
+    "hook": false
+  },
+  {
+    "id": 17,
+    "text": "量一下实物就有数了",
+    "first": 914,
+    "last": 970,
+    "hook": false
+  }
+]

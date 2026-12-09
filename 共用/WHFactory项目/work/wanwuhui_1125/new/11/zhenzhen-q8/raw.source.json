@@ -1,0 +1,127 @@
+{
+  "studio": "VoiceStudio",
+  "profile": "5f44ffc0",
+  "name": "真真",
+  "engine": "cosyvoice-gguf",
+  "model": "CosyVoice3-2512_Q8_0",
+  "reference_sha256": "f2dabdcb3a7bf42b4fa1598f61b204c2f988b3184136c8f8de6e39a13c63e31f",
+  "original_speed": 1,
+  "sample_rate": 24000,
+  "sha256": "f62f0372d84d5ec905697b299b5230ecea743e9e5e8d053e0fa44fb7983d152c",
+  "seconds": 40.7041,
+  "script": "玻璃瓶碎了，麻烦把纸箱也拍进去。你的跨境店收到一张碎瓶照片。客服在安排补发，你这边还得决定，下一单要怎么包？我在万物荟帮你看包装，最想看的是刚开箱那一眼，瓶子在盒里什么位置。要是箱角凹进来，刚好顶着瓶底，就试试给那一角多留点缓冲。要是外箱还好好的，瓶子却从纸托里滑出来了，那就先改纸托，让它卡稳瓶身。拿同款样瓶按新装法试寄一趟，拆箱时再拍一张，看看这回瓶子还在不在原位。",
+  "parts": [
+    {
+      "file": "takes\\part1-42.wav",
+      "sha256": "c8bb50c84c57650dfaacf2ca5bd847d60ed486ece09b0468bb4c2f1de7afda55",
+      "seed": 42,
+      "first_sample": 0,
+      "last_sample": 68390,
+      "trim": [
+        0,
+        68390
+      ],
+      "script": "玻璃瓶碎了，麻烦把纸箱也拍进去。",
+      "readback": {
+        "score": 1.0,
+        "differences": [],
+        "heard": "玻璃瓶碎了麻烦把纸箱也拍进去"
+      }
+    },
+    {
+      "file": "takes\\part2-42.wav",
+      "sha256": "522eeef9dc0d0b65ad9b58d94d9e6a82411f1f12477d77afb6f850d876aca35a",
+      "seed": 42,
+      "first_sample": 73190,
+      "last_sample": 264377,
+      "trim": [
+        0,
+        191187
+      ],
+      "script": "你的跨境店收到一张碎瓶照片。客服在安排补发，你这边还得决定，下一单要怎么包？",
+      "readback": {
+        "score": 1.0,
+        "differences": [],
+        "heard": "你的跨境店收到一张碎屏照片客服再安排补发你这边还得决定下一单要怎么包"
+      }
+    },
+    {
+      "file": "takes\\part3-joined.wav",
+      "sha256": "ab3b8bc59c361e01afaed5a95b79aaae8bd9a0685f005ca99bcf7a9fa0369274",
+      "seed": 5631,
+      "first_sample": 269177,
+      "last_sample": 437958,
+      "trim": [
+        0,
+        168781
+      ],
+      "script": "我在万物荟帮你看包装，最想看的是刚开箱那一眼，瓶子在盒里什么位置。",
+      "readback": {
+        "score": 1.0,
+        "differences": [],
+        "heard": "我在万物会帮你看包装最想看的是刚开箱那一眼瓶子在河里什么位置"
+      }
+    },
+    {
+      "file": "takes\\part4-42.wav",
+      "sha256": "7a6ef39037e46473e4e5682fec69856e1a388fb3b83b47b71ceb245da5814d18",
+      "seed": 42,
+      "first_sample": 442758,
+      "last_sample": 600491,
+      "trim": [
+        0,
+        157733
+      ],
+      "script": "要是箱角凹进来，刚好顶着瓶底，就试试给那一角多留点缓冲。",
+      "readback": {
+        "score": 1.0,
+        "differences": [],
+        "heard": "要使箱脚凹进来刚好顶着平底就试试给那一脚多留点缓冲"
+      }
+    },
+    {
+      "file": "takes\\part5-42.wav",
+      "sha256": "0919f68c79e5e2f4f7390e32ec9eb3c131f6bb370e1ebb48a4a9d14e82228547",
+      "seed": 42,
+      "first_sample": 605291,
+      "last_sample": 787993,
+      "trim": [
+        0,
+        182702
+      ],
+      "script": "要是外箱还好好的，瓶子却从纸托里滑出来了，那就先改纸托，让它卡稳瓶身。",
+      "readback": {
+        "score": 1.0,
+        "differences": [],
+        "heard": "要是外箱还好好的瓶子却从纸托里滑出来了那就先改纸托让它卡稳瓶身"
+      }
+    },
+    {
+      "file": "takes\\part6-joined.wav",
+      "sha256": "e5fb4a35037d04b01cae39e689c231c76db7f3435bb4bd2d2e7a75d83b12fa01",
+      "seed": 8723,
+      "first_sample": 792793,
+      "last_sample": 976899,
+      "trim": [
+        0,
+        184106
+      ],
+      "script": "拿同款样瓶按新装法试寄一趟，拆箱时再拍一张，看看这回瓶子还在不在原位。",
+      "readback": {
+        "score": 1.0,
+        "differences": [],
+        "heard": "拿同款样瓶按新装法试剂一趟拆箱时再拍一张看看这回瓶子还在不在原位"
+      }
+    }
+  ],
+  "readback": {
+    "score": 0.99398,
+    "differences": [
+      [
+        "眼",
+        "页"
+      ]
+    ],
+    "heard": "玻璃瓶碎了麻烦把纸箱也拍进去你的跨境店收到一张碎屏照片客服再安排补发你这边还得决定下一单要怎么包我在万物会帮你看包装最想看的是刚开箱那一页瓶子在盒里什么位置要是箱脚凹进来刚好顶着瓶底就试试给那一角多留点缓冲要是外箱还好好的瓶子却从纸托里划出来了那就先改纸托让他卡稳瓶身拿同款样瓶按新装法试剂一趟拆箱时再拍一张看看这回瓶子还在不在原位"
+  }
+}

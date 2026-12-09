@@ -1,0 +1,31 @@
+{
+  "episode": "03",
+  "approved_stage": "tempo/1.1x/03",
+  "approved_tempo": 1.1,
+  "approved_audio_sha256": "2229e728eb113c081edea72831b57cf3193ab7b61da6715c3ca6aea63d31f3a9",
+  "output_folder": "万物荟新素材混剪",
+  "output_suffix": "新素材混剪版",
+  "end_frame": 957,
+  "hlg_highlight_peak": 40,
+  "shots": [
+    {"frame": 0,   "asset": "410e3e3a2f03", "in": 0.36, "content": "俯视瓶群，手从中拿起一瓶，带出首单数量的问题"},
+    {"frame": 61,  "asset": "0cde94b22f46", "in": 0.06, "content": "切进洁净车间，工作人员在台边分料"},
+    {"frame": 136, "asset": "73164080b079", "in": 0.55, "content": "盖好的成品瓶沿流水线转弯"},
+    {"frame": 177, "asset": "46f0adbeae64", "in": 0.68, "content": "双手拿起样瓶，与上方品牌彩盒示意对照"},
+    {"frame": 249, "asset": "278083889c75", "in": 4.55, "padded": true, "focus": [0.54, 0.50], "content": "日间海港引出跨境店试单"},
+    {"frame": 277, "asset": "67cf9521d60b", "in": 0.64, "content": "俯看透明瓶转盘，把试单数量落到实物"},
+    {"frame": 343, "asset": "e115bf7bc97b", "in": 0.43, "content": "桌上拿起单瓶，同屏配比从一瓶一盒展开到三百盒"},
+    {"frame": 424, "asset": "2b8e39be1e0b", "in": 6.30, "content": "黑瓶经过贴标位置，用包材示意提示另核彩盒印数"},
+    {"frame": 469, "asset": "fb81bd57777f", "in": 1.29, "content": "手将最后一个样瓶从抽屉里取出"},
+    {"frame": 535, "asset": "f364129e1004", "in": 0.86, "content": "留在台面的单瓶轮廓，配未用彩盒的堆叠示意"},
+    {"frame": 583, "asset": "877a7ea3032a", "in": 0.06, "content": "操作员在厂内设备面板上核对设置"},
+    {"frame": 659, "asset": "5a3d1f3e0a07", "in": 3.16, "content": "灌装工位特写，对应成品最少做多少瓶"},
+    {"frame": 710, "asset": "619ae8bb630b", "in": 0.17, "content": "样瓶在自然光下，与彩盒起印和余盒成本的图示并置"},
+    {"frame": 802, "asset": "1a7166bd8948", "in": 4.36, "content": "由近及远看完整输送线，衔接下次补货和两笔账"},
+    {"frame": 887, "asset": "ede68be2e3f2", "in": 1.12, "content": "用桌面上的样瓶收束首单数量的决定"}
+  ],
+  "illustrations": {
+    "4": "carton", "7": "single", "8": "batch", "9": "print",
+    "11": "stock", "15": "print", "16": "cost"
+  }
+}

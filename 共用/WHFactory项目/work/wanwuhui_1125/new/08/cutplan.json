@@ -1,0 +1,469 @@
+[
+  {
+    "id": 0,
+    "key": "e306d632103bedb13d11307c0672c225200655ab4c36ac0f331901d4e45880e1",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\剂型（剪辑\\通用片剂.mp4",
+    "first": 0,
+    "last": 63,
+    "frames": 63,
+    "trim": 5.2,
+    "motion": 2.52,
+    "stretch": 1.0,
+    "area": [
+      0,
+      328,
+      720,
+      628
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.46,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        0,
+        33
+      ],
+      [
+        1,
+        30
+      ]
+    ],
+    "content": "通用片剂"
+  },
+  {
+    "id": 1,
+    "key": "e55fc83f82052b3b6c7bc3bfde5e2da0d085a7cd29585afad49c6facfa0430af",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\剂型（剪辑\\三角形片剂.mp4",
+    "first": 63,
+    "last": 93,
+    "frames": 30,
+    "trim": 0.35,
+    "motion": 1.2,
+    "stretch": 1.0,
+    "area": [
+      0,
+      328,
+      720,
+      628
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.56,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        2,
+        30
+      ]
+    ],
+    "content": "三角形片剂"
+  },
+  {
+    "id": 2,
+    "key": "bd754fad0322a41a6596c9bb2b11c4049e54463ae8bb7cffe9b783d73a6dbceb",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\剂型（剪辑\\白色片剂.mp4",
+    "first": 93,
+    "last": 177,
+    "frames": 84,
+    "trim": 5.2,
+    "motion": 3.36,
+    "stretch": 1.0,
+    "area": [
+      0,
+      328,
+      720,
+      628
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.53,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        3,
+        47
+      ],
+      [
+        4,
+        37
+      ]
+    ],
+    "content": "白色片剂"
+  },
+  {
+    "id": 3,
+    "key": "511720be1bc1ceac3d1c3498159301b5807e2c118744fa48866c374e1485169c",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\合作画面（剪辑\\17.mp4",
+    "first": 177,
+    "last": 297,
+    "frames": 120,
+    "trim": 0.2,
+    "motion": 4.8,
+    "stretch": 1.0,
+    "area": [
+      0,
+      304,
+      720,
+      672
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.57,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        5,
+        50
+      ],
+      [
+        6,
+        70
+      ]
+    ],
+    "content": "17"
+  },
+  {
+    "id": 4,
+    "key": "4583acb6fbd565b26859127bd06d6aaf0e4b9b5b351dcc362f8df5580e4e2674",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\合作画面（剪辑\\16.mp4",
+    "first": 297,
+    "last": 390,
+    "frames": 93,
+    "trim": 15.0,
+    "motion": 3.72,
+    "stretch": 1.0,
+    "area": [
+      0,
+      304,
+      720,
+      672
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        7,
+        52
+      ],
+      [
+        8,
+        41
+      ]
+    ],
+    "content": "16"
+  },
+  {
+    "id": 5,
+    "key": "e55fc83f82052b3b6c7bc3bfde5e2da0d085a7cd29585afad49c6facfa0430af",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\剂型（剪辑\\三角形片剂.mp4",
+    "first": 390,
+    "last": 469,
+    "frames": 79,
+    "trim": 2.15,
+    "motion": 3.16,
+    "stretch": 1.0,
+    "area": [
+      0,
+      328,
+      720,
+      628
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.52,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        9,
+        66
+      ],
+      [
+        10,
+        13
+      ]
+    ],
+    "content": "三角形片剂"
+  },
+  {
+    "id": 6,
+    "key": "e306d632103bedb13d11307c0672c225200655ab4c36ac0f331901d4e45880e1",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\剂型（剪辑\\通用片剂.mp4",
+    "first": 469,
+    "last": 530,
+    "frames": 61,
+    "trim": 11.8,
+    "motion": 2.44,
+    "stretch": 1.0,
+    "area": [
+      0,
+      328,
+      720,
+      628
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.44,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        10,
+        9
+      ],
+      [
+        11,
+        52
+      ]
+    ],
+    "content": "通用片剂"
+  },
+  {
+    "id": 7,
+    "key": "41bcd3c561daa0430ff74faab20ad7d01bfd79083be46c71c00eb2a8f56f499e",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\横屏剪辑素材\\26.10.30\\2026-10-08 170124.mp4",
+    "first": 530,
+    "last": 580,
+    "frames": 50,
+    "trim": 1.0,
+    "motion": 2.0,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      3840,
+      2160
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.39,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        12,
+        50
+      ]
+    ],
+    "content": "2026-10-08 170124"
+  },
+  {
+    "id": 8,
+    "key": "f14c44ae691cfe0dd8d05524817be12d8ec0c0e1fb8424ff8e903836332ac707",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\剂型（剪辑\\通用片剂2.mp4",
+    "first": 580,
+    "last": 625,
+    "frames": 45,
+    "trim": 4.1,
+    "motion": 1.8,
+    "stretch": 1.0,
+    "area": [
+      0,
+      328,
+      720,
+      628
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.44,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        13,
+        45
+      ]
+    ],
+    "content": "通用片剂2"
+  },
+  {
+    "id": 9,
+    "key": "e55fc83f82052b3b6c7bc3bfde5e2da0d085a7cd29585afad49c6facfa0430af",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\剂型（剪辑\\三角形片剂.mp4",
+    "first": 625,
+    "last": 663,
+    "frames": 38,
+    "trim": 6.35,
+    "motion": 1.52,
+    "stretch": 1.0,
+    "area": [
+      0,
+      328,
+      720,
+      628
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.59,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        14,
+        38
+      ]
+    ],
+    "content": "三角形片剂"
+  },
+  {
+    "id": 10,
+    "key": "00b8eaefac7e461101708adc523fea7c6d8fcec5229028e6341143850081ee10",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\横屏剪辑素材\\26.10.30\\2026-10-09 135248_20261030_172142.mp4",
+    "first": 663,
+    "last": 740,
+    "frames": 77,
+    "trim": 1.2,
+    "motion": 3.08,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      3840,
+      2160
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.51,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        15,
+        49
+      ],
+      [
+        16,
+        28
+      ]
+    ],
+    "content": "2026-10-09 135248_20261030_172142"
+  },
+  {
+    "id": 11,
+    "key": "9f867ef1f9d52a028bee8607f9ff89d1a0651ca42ee72add55b61a7c56141f8d",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\剂型（剪辑\\白色片剂玻璃瓶.mp4",
+    "first": 740,
+    "last": 797,
+    "frames": 57,
+    "trim": 9.2,
+    "motion": 2.28,
+    "stretch": 1.0,
+    "area": [
+      0,
+      328,
+      720,
+      628
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.52,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        16,
+        27
+      ],
+      [
+        17,
+        30
+      ]
+    ],
+    "content": "白色片剂玻璃瓶"
+  },
+  {
+    "id": 12,
+    "key": "e55fc83f82052b3b6c7bc3bfde5e2da0d085a7cd29585afad49c6facfa0430af",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\剂型（剪辑\\三角形片剂.mp4",
+    "first": 797,
+    "last": 836,
+    "frames": 39,
+    "trim": 4.55,
+    "motion": 1.56,
+    "stretch": 1.0,
+    "area": [
+      0,
+      328,
+      720,
+      628
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.58,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        18,
+        39
+      ]
+    ],
+    "content": "三角形片剂"
+  },
+  {
+    "id": 13,
+    "key": "928a369df1458eaa7de9151ec3395b7133479700a84fb7daa7264c35181d8f88",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\合作画面（剪辑\\9.mp4",
+    "first": 836,
+    "last": 864,
+    "frames": 28,
+    "trim": 1.0,
+    "motion": 1.12,
+    "stretch": 1.0,
+    "area": [
+      0,
+      324,
+      720,
+      632
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.51,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        19,
+        28
+      ]
+    ],
+    "content": "9"
+  },
+  {
+    "id": 14,
+    "key": "e55fc83f82052b3b6c7bc3bfde5e2da0d085a7cd29585afad49c6facfa0430af",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\剂型（剪辑\\三角形片剂.mp4",
+    "first": 864,
+    "last": 906,
+    "frames": 42,
+    "trim": 5.5,
+    "motion": 1.68,
+    "stretch": 1.0,
+    "area": [
+      0,
+      328,
+      720,
+      628
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.68,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        20,
+        42
+      ]
+    ],
+    "content": "三角形片剂"
+  }
+]

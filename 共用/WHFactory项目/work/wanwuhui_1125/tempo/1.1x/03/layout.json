@@ -1,0 +1,382 @@
+[
+  {
+    "id": 0,
+    "first": 0,
+    "last": 61,
+    "parent": 0,
+    "phrase": 0,
+    "text": "首单就得压几千瓶吗？",
+    "box": [
+      67,
+      1221,
+      1012,
+      1338
+    ],
+    "nominal_px": 116,
+    "font_px": 116,
+    "ink_width": 945,
+    "width_fraction": 0.875,
+    "rows": 1
+  },
+  {
+    "id": 1,
+    "first": 61,
+    "last": 96,
+    "parent": 1,
+    "phrase": 1,
+    "text": "先问工厂一句",
+    "box": [
+      102,
+      1467,
+      977,
+      1575
+    ],
+    "nominal_px": 93,
+    "font_px": 107,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 2,
+    "first": 96,
+    "last": 136,
+    "parent": 1,
+    "phrase": 2,
+    "text": "你说的起订量",
+    "box": [
+      102,
+      1467,
+      977,
+      1576
+    ],
+    "nominal_px": 93,
+    "font_px": 107,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 3,
+    "first": 136,
+    "last": 177,
+    "parent": 2,
+    "phrase": 3,
+    "text": "指装好的成品",
+    "box": [
+      102,
+      1467,
+      977,
+      1576
+    ],
+    "nominal_px": 93,
+    "font_px": 107,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 4,
+    "first": 177,
+    "last": 249,
+    "parent": 3,
+    "phrase": 4,
+    "text": "还是印着我品牌名的彩盒？",
+    "box": [
+      67,
+      1473,
+      1012,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 945,
+    "width_fraction": 0.875,
+    "rows": 1
+  },
+  {
+    "id": 5,
+    "first": 249,
+    "last": 277,
+    "parent": 4,
+    "phrase": 5,
+    "text": "比如你的跨境店",
+    "box": [
+      102,
+      1466,
+      977,
+      1576
+    ],
+    "nominal_px": 93,
+    "font_px": 107,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 6,
+    "first": 277,
+    "last": 319,
+    "parent": 4,
+    "phrase": 6,
+    "text": "想先试三百瓶",
+    "box": [
+      102,
+      1467,
+      977,
+      1575
+    ],
+    "nominal_px": 93,
+    "font_px": 107,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 7,
+    "first": 319,
+    "last": 358,
+    "parent": 5,
+    "phrase": 7,
+    "text": "一瓶配一个盒",
+    "box": [
+      102,
+      1468,
+      977,
+      1575
+    ],
+    "nominal_px": 93,
+    "font_px": 107,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 8,
+    "first": 358,
+    "last": 424,
+    "parent": 6,
+    "phrase": 8,
+    "text": "这次只用得上三百个",
+    "box": [
+      67,
+      1474,
+      1012,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 945,
+    "width_fraction": 0.875,
+    "rows": 1
+  },
+  {
+    "id": 9,
+    "first": 424,
+    "last": 469,
+    "parent": 7,
+    "phrase": 9,
+    "text": "要是彩盒得多印",
+    "box": [
+      102,
+      1466,
+      977,
+      1576
+    ],
+    "nominal_px": 93,
+    "font_px": 107,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 10,
+    "first": 469,
+    "last": 514,
+    "parent": 8,
+    "phrase": 10,
+    "text": "可能货已经卖完了",
+    "box": [
+      90,
+      1471,
+      990,
+      1572
+    ],
+    "nominal_px": 93,
+    "font_px": 99,
+    "ink_width": 900,
+    "width_fraction": 0.8333,
+    "rows": 1
+  },
+  {
+    "id": 11,
+    "first": 514,
+    "last": 583,
+    "parent": 9,
+    "phrase": 11,
+    "text": "钱还压在一摞空盒子上",
+    "box": [
+      67,
+      1474,
+      1012,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 945,
+    "width_fraction": 0.875,
+    "rows": 1
+  },
+  {
+    "id": 12,
+    "first": 583,
+    "last": 617,
+    "parent": 10,
+    "phrase": 12,
+    "text": "在万物荟聊首单",
+    "box": [
+      102,
+      1467,
+      977,
+      1576
+    ],
+    "nominal_px": 93,
+    "font_px": 107,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 13,
+    "first": 617,
+    "last": 659,
+    "parent": 10,
+    "phrase": 13,
+    "text": "我会跟你分开核",
+    "box": [
+      102,
+      1467,
+      977,
+      1576
+    ],
+    "nominal_px": 93,
+    "font_px": 107,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 14,
+    "first": 659,
+    "last": 710,
+    "parent": 11,
+    "phrase": 14,
+    "text": "成品最少做多少瓶",
+    "box": [
+      87,
+      1470,
+      992,
+      1572
+    ],
+    "nominal_px": 93,
+    "font_px": 99,
+    "ink_width": 905,
+    "width_fraction": 0.838,
+    "rows": 1
+  },
+  {
+    "id": 15,
+    "first": 710,
+    "last": 757,
+    "parent": 12,
+    "phrase": 15,
+    "text": "彩盒最少印多少个",
+    "box": [
+      87,
+      1470,
+      993,
+      1572
+    ],
+    "nominal_px": 93,
+    "font_px": 99,
+    "ink_width": 906,
+    "width_fraction": 0.8389,
+    "rows": 1
+  },
+  {
+    "id": 16,
+    "first": 757,
+    "last": 802,
+    "parent": 13,
+    "phrase": 16,
+    "text": "多出来的盒子要花多少钱",
+    "box": [
+      67,
+      1473,
+      1012,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 945,
+    "width_fraction": 0.875,
+    "rows": 1
+  },
+  {
+    "id": 17,
+    "first": 802,
+    "last": 854,
+    "parent": 14,
+    "phrase": 17,
+    "text": "下次补货还能不能用？",
+    "box": [
+      69,
+      1473,
+      1010,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 941,
+    "width_fraction": 0.8713,
+    "rows": 1
+  },
+  {
+    "id": 18,
+    "first": 854,
+    "last": 887,
+    "parent": 15,
+    "phrase": 18,
+    "text": "两笔账算完",
+    "box": [
+      102,
+      1455,
+      977,
+      1587
+    ],
+    "nominal_px": 93,
+    "font_px": 130,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 19,
+    "first": 887,
+    "last": 957,
+    "parent": 15,
+    "phrase": 19,
+    "text": "再定第一批做多少",
+    "box": [
+      87,
+      1470,
+      993,
+      1572
+    ],
+    "nominal_px": 93,
+    "font_px": 99,
+    "ink_width": 906,
+    "width_fraction": 0.8389,
+    "rows": 1
+  }
+]

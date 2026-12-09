@@ -1,0 +1,110 @@
+{
+  "studio": "VoiceStudio",
+  "profile": "5f44ffc0",
+  "name": "真真",
+  "engine": "cosyvoice-gguf",
+  "model": "CosyVoice3-2512_Q8_0",
+  "reference_sha256": "f2dabdcb3a7bf42b4fa1598f61b204c2f988b3184136c8f8de6e39a13c63e31f",
+  "original_speed": 1,
+  "sample_rate": 24000,
+  "sha256": "66eb6727e39fb0c21b8053e6b3162c4039555888034d4b7565396c405825df0f",
+  "seconds": 34.3437,
+  "script": "“有货。”“好，今晚那场能给我留多少瓶？”你给跨境店排直播，光听“有货”还报不了数。原料到了，后面还有生产。白瓶已经灌满了，你那版标签可能还没贴。就算成品摆了一排，分给你这张单的又有多少？跟万物荟对货，你可以直接问一句，“按我确认的这版包装，到约好的交货日，能给我留多少瓶成品？”确认能交的数，发给主播上库存。还在生产的那部分，记在补货表里，写上哪天再确认。",
+  "parts": [
+    {
+      "file": "takes\\part1-42.wav",
+      "sha256": "d52058bca117ca6744c8ae73569ce192410d1918e6b396e86380c773a99fb835",
+      "seed": 42,
+      "first_sample": 0,
+      "last_sample": 89723,
+      "trim": [
+        0,
+        89723
+      ],
+      "script": "“有货。”“好，今晚那场能给我留多少瓶？”",
+      "readback": {
+        "score": 1.0,
+        "differences": [],
+        "heard": "有货好今晚那场能给我留多少评"
+      }
+    },
+    {
+      "file": "takes\\part2-5631.wav",
+      "sha256": "44a18a7f35004b0d969e7cc142d7bf9e8a0a43ace661e038664ce96d9bbdd173",
+      "seed": 5631,
+      "first_sample": 94523,
+      "last_sample": 248367,
+      "trim": [
+        0,
+        153844
+      ],
+      "script": "你给跨境店排直播，光听“有货”还报不了数。原料到了，后面还有生产。",
+      "readback": {
+        "score": 1.0,
+        "differences": [],
+        "heard": "你给跨境店排直播光听有货还报不了数原料到了后面还有生产"
+      }
+    },
+    {
+      "file": "takes\\part3-42.wav",
+      "sha256": "596bdf9ef4051b6b066c37770dbb0b449a723d6f665f83c4a0d1348fd5c785be",
+      "seed": 42,
+      "first_sample": 253167,
+      "last_sample": 441627,
+      "trim": [
+        0,
+        188460
+      ],
+      "script": "白瓶已经灌满了，你那版标签可能还没贴。就算成品摆了一排，分给你这张单的又有多少？",
+      "readback": {
+        "score": 1.0,
+        "differences": [],
+        "heard": "白瓶已经灌满了你那版标签可能还没贴就算成品摆了一排分给你这张单的又有多少"
+      }
+    },
+    {
+      "file": "takes\\part4-42.wav",
+      "sha256": "8f4d7917db2e3487e6f22ef4e847040bdd240fb8ca76345a4b70ebdcf456e91d",
+      "seed": 42,
+      "first_sample": 446427,
+      "last_sample": 625282,
+      "trim": [
+        0,
+        178855
+      ],
+      "script": "跟万物荟对货，你可以直接问一句，“按我确认的这版包装，到约好的交货日，能给我留多少瓶成品？”",
+      "readback": {
+        "score": 1.0,
+        "differences": [],
+        "heard": "跟万物汇对货你可以直接问一句按我确认的这版包装到约好的交货日能给我留多少瓶成品"
+      }
+    },
+    {
+      "file": "takes\\part5-42.wav",
+      "sha256": "8bdfe42f27fe939a8eb6dde0adb21572693bbdedb6cc29a2c1fefdd5b262c17d",
+      "seed": 42,
+      "first_sample": 630082,
+      "last_sample": 824249,
+      "trim": [
+        0,
+        194167
+      ],
+      "script": "确认能交的数，发给主播上库存。还在生产的那部分，记在补货表里，写上哪天再确认。",
+      "readback": {
+        "score": 1.0,
+        "differences": [],
+        "heard": "确认能交的数发给主播上库存还在生产的那部分记在补货表里写上哪天再确认"
+      }
+    }
+  ],
+  "readback": {
+    "score": 0.99333,
+    "differences": [
+      [
+        "听",
+        "天"
+      ]
+    ],
+    "heard": "有货好今晚那场能给我留多少瓶你给跨境店排直播光天有货还报不了数原料到了后面还有生产白瓶已经灌满了你那版标签可能还没贴就算成品摆了一排分给你这张单的又有多少跟万物汇对货你可以直接问一句按我确认的这版包装到约好的交货日能给我留多少瓶成品确认能交的数发给主播上库存还在生产的那部分记在补货表里写上哪天再确认"
+  }
+}

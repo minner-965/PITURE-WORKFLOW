@@ -1,0 +1,172 @@
+[
+  {
+    "text": "明明从香港发货，产地还得再问。",
+    "lines": [
+      "明明从香港发货，",
+      "产地还得再问。"
+    ],
+    "voice_start": 0.44,
+    "voice_end": 2.95,
+    "start": 0,
+    "end": 3.748,
+    "added_pause": 0.748
+  },
+  {
+    "text": "你给跨境店上新，",
+    "lines": [
+      "你给跨境店上新，"
+    ],
+    "voice_start": 3.948,
+    "voice_end": 5.318,
+    "start": 3.748,
+    "end": 5.554,
+    "added_pause": 0.036
+  },
+  {
+    "text": "顾客问这瓶东西在哪儿生产。",
+    "lines": [
+      "顾客问这瓶东西",
+      "在哪儿生产。"
+    ],
+    "voice_start": 5.904,
+    "voice_end": 7.913,
+    "start": 5.554,
+    "end": 8.483,
+    "added_pause": 0.57
+  },
+  {
+    "text": "快递面单摊开，",
+    "lines": [
+      "快递面单摊开，"
+    ],
+    "voice_start": 8.543,
+    "voice_end": 9.606,
+    "start": 8.483,
+    "end": 9.766,
+    "added_pause": 0.16
+  },
+  {
+    "text": "上面写的是香港仓库的地址。",
+    "lines": [
+      "上面写的是",
+      "香港仓库的地址。"
+    ],
+    "voice_start": 9.903,
+    "voice_end": 12.413,
+    "start": 9.766,
+    "end": 13.958,
+    "added_pause": 0.748
+  },
+  {
+    "text": "三句话就能问明白。",
+    "lines": [
+      "三句话就能问明白。"
+    ],
+    "voice_start": 14.011,
+    "voice_end": 15.561,
+    "start": 13.958,
+    "end": 16.907,
+    "added_pause": 0.57
+  },
+  {
+    "text": "谁发货？看面单。",
+    "lines": [
+      "谁发货？看面单。"
+    ],
+    "voice_start": 17.821,
+    "voice_end": 19.911,
+    "start": 16.907,
+    "end": 20.794,
+    "added_pause": 0.713
+  },
+  {
+    "text": "谁生产？",
+    "lines": [
+      "谁生产？"
+    ],
+    "voice_start": 20.854,
+    "voice_end": 21.504,
+    "start": 20.794,
+    "end": 22.59,
+    "added_pause": 0.214
+  },
+  {
+    "text": "问清厂名和生产地址。",
+    "lines": [
+      "问清厂名和生产地址。"
+    ],
+    "voice_start": 22.688,
+    "voice_end": 24.478,
+    "start": 22.59,
+    "end": 27.273,
+    "added_pause": 0.561
+  },
+  {
+    "text": "有什么能说明是港产？",
+    "lines": [
+      "有什么能说明是港产？"
+    ],
+    "voice_start": 27.809,
+    "voice_end": 29.359,
+    "start": 27.273,
+    "end": 30.307,
+    "added_pause": 0.463
+  },
+  {
+    "text": "看这批货对应的产地文件。",
+    "lines": [
+      "看这批货对应的产地文件。"
+    ],
+    "voice_start": 30.732,
+    "voice_end": 32.642,
+    "start": 30.307,
+    "end": 33.598,
+    "added_pause": 0.926
+  },
+  {
+    "text": "我们万物荟做香港生产、发往内地的订单，",
+    "lines": [
+      "我们万物荟做香港生产、",
+      "发往内地的订单，"
+    ],
+    "voice_start": 33.658,
+    "voice_end": 36.828,
+    "start": 33.598,
+    "end": 36.875,
+    "added_pause": 0.027
+  },
+  {
+    "text": "会跟进香港产地来源证。",
+    "lines": [
+      "会跟进香港产地来源证。"
+    ],
+    "voice_start": 37.045,
+    "voice_end": 38.835,
+    "start": 36.875,
+    "end": 39.86,
+    "added_pause": 0.855
+  },
+  {
+    "text": "拿到证，把货物描述跟你订的那款对一遍，",
+    "lines": [
+      "拿到证，把货物描述",
+      "跟你订的那款对一遍，"
+    ],
+    "voice_start": 40.18,
+    "voice_end": 43.52,
+    "start": 39.86,
+    "end": 43.68,
+    "added_pause": 0.16
+  },
+  {
+    "text": "再给商品页填产地。",
+    "lines": [
+      "再给商品页填产地。"
+    ],
+    "voice_start": 43.82,
+    "voice_end": 45.55,
+    "start": 43.68,
+    "end": 47,
+    "added_pause": 0.0
+  }
+]

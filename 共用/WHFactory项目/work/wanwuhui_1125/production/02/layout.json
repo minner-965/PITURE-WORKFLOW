@@ -1,0 +1,401 @@
+[
+  {
+    "id": 0,
+    "first": 0,
+    "last": 46,
+    "parent": 0,
+    "phrase": 0,
+    "text": "明明从香港发货",
+    "box": [
+      80,
+      1220,
+      999,
+      1338
+    ],
+    "nominal_px": 116,
+    "font_px": 116,
+    "ink_width": 919,
+    "width_fraction": 0.8509,
+    "rows": 1
+  },
+  {
+    "id": 1,
+    "first": 46,
+    "last": 94,
+    "parent": 0,
+    "phrase": 1,
+    "text": "产地还得再问",
+    "box": [
+      90,
+      1212,
+      990,
+      1347
+    ],
+    "nominal_px": 116,
+    "font_px": 133,
+    "ink_width": 900,
+    "width_fraction": 0.8333,
+    "rows": 1
+  },
+  {
+    "id": 2,
+    "first": 94,
+    "last": 139,
+    "parent": 1,
+    "phrase": 2,
+    "text": "你给跨境店上新，顾客问",
+    "box": [
+      67,
+      1473,
+      1012,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 945,
+    "width_fraction": 0.875,
+    "rows": 1
+  },
+  {
+    "id": 3,
+    "first": 139,
+    "last": 158,
+    "parent": 2,
+    "phrase": 2,
+    "text": "你给跨境店上新，顾客问",
+    "box": [
+      67,
+      1473,
+      1012,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 945,
+    "width_fraction": 0.875,
+    "rows": 1
+  },
+  {
+    "id": 4,
+    "first": 158,
+    "last": 212,
+    "parent": 2,
+    "phrase": 3,
+    "text": "这瓶东西在哪儿生产",
+    "box": [
+      67,
+      1474,
+      1012,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 945,
+    "width_fraction": 0.875,
+    "rows": 1
+  },
+  {
+    "id": 5,
+    "first": 212,
+    "last": 244,
+    "parent": 3,
+    "phrase": 4,
+    "text": "快递面单摊开，上面写的是",
+    "box": [
+      67,
+      1474,
+      1012,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 945,
+    "width_fraction": 0.875,
+    "rows": 1
+  },
+  {
+    "id": 6,
+    "first": 244,
+    "last": 273,
+    "parent": 4,
+    "phrase": 4,
+    "text": "快递面单摊开，上面写的是",
+    "box": [
+      67,
+      1474,
+      1012,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 945,
+    "width_fraction": 0.875,
+    "rows": 1
+  },
+  {
+    "id": 7,
+    "first": 273,
+    "last": 349,
+    "parent": 4,
+    "phrase": 5,
+    "text": "香港仓库的地址",
+    "box": [
+      102,
+      1467,
+      977,
+      1575
+    ],
+    "nominal_px": 93,
+    "font_px": 107,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 8,
+    "first": 349,
+    "last": 423,
+    "parent": 5,
+    "phrase": 6,
+    "text": "三句话就能问明白",
+    "box": [
+      92,
+      1471,
+      988,
+      1572
+    ],
+    "nominal_px": 93,
+    "font_px": 99,
+    "ink_width": 896,
+    "width_fraction": 0.8296,
+    "rows": 1
+  },
+  {
+    "id": 9,
+    "first": 423,
+    "last": 520,
+    "parent": 6,
+    "phrase": 7,
+    "text": "谁发货？看面单",
+    "box": [
+      102,
+      1467,
+      977,
+      1576
+    ],
+    "nominal_px": 93,
+    "font_px": 107,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 10,
+    "first": 520,
+    "last": 565,
+    "parent": 7,
+    "phrase": 8,
+    "text": "谁生产？问清厂名",
+    "box": [
+      93,
+      1469,
+      987,
+      1574
+    ],
+    "nominal_px": 93,
+    "font_px": 104,
+    "ink_width": 894,
+    "width_fraction": 0.8278,
+    "rows": 1
+  },
+  {
+    "id": 11,
+    "first": 565,
+    "last": 588,
+    "parent": 8,
+    "phrase": 8,
+    "text": "谁生产？问清厂名",
+    "box": [
+      93,
+      1469,
+      987,
+      1574
+    ],
+    "nominal_px": 93,
+    "font_px": 104,
+    "ink_width": 894,
+    "width_fraction": 0.8278,
+    "rows": 1
+  },
+  {
+    "id": 12,
+    "first": 588,
+    "last": 682,
+    "parent": 8,
+    "phrase": 9,
+    "text": "和生产地址",
+    "box": [
+      102,
+      1456,
+      977,
+      1587
+    ],
+    "nominal_px": 93,
+    "font_px": 130,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 13,
+    "first": 682,
+    "last": 758,
+    "parent": 9,
+    "phrase": 10,
+    "text": "有什么能说明是港产？",
+    "box": [
+      69,
+      1473,
+      1011,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 942,
+    "width_fraction": 0.8722,
+    "rows": 1
+  },
+  {
+    "id": 14,
+    "first": 758,
+    "last": 840,
+    "parent": 10,
+    "phrase": 11,
+    "text": "看这批货对应的产地文件",
+    "box": [
+      67,
+      1474,
+      1012,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 945,
+    "width_fraction": 0.875,
+    "rows": 1
+  },
+  {
+    "id": 15,
+    "first": 840,
+    "last": 888,
+    "parent": 11,
+    "phrase": 12,
+    "text": "我们万物荟做香港生产",
+    "box": [
+      67,
+      1474,
+      1012,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 945,
+    "width_fraction": 0.875,
+    "rows": 1
+  },
+  {
+    "id": 16,
+    "first": 888,
+    "last": 922,
+    "parent": 11,
+    "phrase": 13,
+    "text": "发往内地的订单",
+    "box": [
+      102,
+      1467,
+      977,
+      1575
+    ],
+    "nominal_px": 93,
+    "font_px": 107,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 17,
+    "first": 922,
+    "last": 996,
+    "parent": 12,
+    "phrase": 14,
+    "text": "会跟进香港产地来源证",
+    "box": [
+      67,
+      1473,
+      1012,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 945,
+    "width_fraction": 0.875,
+    "rows": 1
+  },
+  {
+    "id": 18,
+    "first": 996,
+    "last": 1048,
+    "parent": 13,
+    "phrase": 15,
+    "text": "拿到证，把货物描述",
+    "box": [
+      82,
+      1474,
+      997,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 915,
+    "width_fraction": 0.8472,
+    "rows": 1
+  },
+  {
+    "id": 19,
+    "first": 1048,
+    "last": 1092,
+    "parent": 13,
+    "phrase": 16,
+    "text": "跟你订的那款对一遍",
+    "box": [
+      67,
+      1474,
+      1012,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 945,
+    "width_fraction": 0.875,
+    "rows": 1
+  },
+  {
+    "id": 20,
+    "first": 1092,
+    "last": 1175,
+    "parent": 14,
+    "phrase": 17,
+    "text": "再给商品页填产地",
+    "box": [
+      87,
+      1471,
+      992,
+      1572
+    ],
+    "nominal_px": 93,
+    "font_px": 99,
+    "ink_width": 905,
+    "width_fraction": 0.838,
+    "rows": 1
+  }
+]

@@ -1,0 +1,122 @@
+{
+  "studio": "VoiceStudio",
+  "profile": "5f44ffc0",
+  "name": "真真",
+  "engine": "cosyvoice-gguf",
+  "model": "CosyVoice3-2512_Q8_0",
+  "reference_sha256": "f2dabdcb3a7bf42b4fa1598f61b204c2f988b3184136c8f8de6e39a13c63e31f",
+  "original_speed": 1,
+  "sample_rate": 24000,
+  "sha256": "c87e4da2683fe944a66f30884b3f1a163b58407e3e36c37c4adfee484b8670ab",
+  "seconds": 40.0793,
+  "script": "渠道一开口要独家，我会先把礼盒拆开。比如你的跨境店卖单瓶软胶囊，这次给直播间配了个双瓶礼盒。对方说“这款只给我卖”，你以为他说的是礼盒。可要是他指的是里面那瓶，你自己店里那款还卖不卖？把单瓶和礼盒摆在一起，让他指给你看。你在万物荟选成熟配方做自己的牌子，如果对方连配方也想独家用，这件事得跟我们另外谈。他看中的就是礼盒？那下一句就好问了，“这个双瓶装，你想在哪个平台独家卖，卖到几月？”",
+  "parts": [
+    {
+      "file": "takes\\part1-42.wav",
+      "sha256": "f044e1c5fd27116ad061a1808d5457557a3b7af2e9977b146618aea4be4a8aac",
+      "seed": 42,
+      "first_sample": 0,
+      "last_sample": 91706,
+      "trim": [
+        0,
+        91706
+      ],
+      "script": "渠道一开口要独家，我会先把礼盒拆开。",
+      "readback": {
+        "score": 1.0,
+        "differences": [],
+        "heard": "渠道一开口要独家我会先把礼盒拆开"
+      }
+    },
+    {
+      "file": "takes\\part2-42.wav",
+      "sha256": "a7b20793837d4e011f81604ebb1e383d3a9d7aa65eb47ade3af11b12b9f8cd5e",
+      "seed": 42,
+      "first_sample": 96506,
+      "last_sample": 241699,
+      "trim": [
+        0,
+        145193
+      ],
+      "script": "比如你的跨境店卖单瓶软胶囊，这次给直播间配了个双瓶礼盒。",
+      "readback": {
+        "score": 1.0,
+        "differences": [],
+        "heard": "比如你的跨境店卖单瓶软胶囊这次给直播间配了个双瓶礼盒"
+      }
+    },
+    {
+      "file": "takes\\part3-42.wav",
+      "sha256": "01655fa78e24abddc84530460b35aad8c705661f8adffb8b468dae468a87c787",
+      "seed": 42,
+      "first_sample": 246499,
+      "last_sample": 457983,
+      "trim": [
+        0,
+        211484
+      ],
+      "script": "对方说“这款只给我卖”，你以为他说的是礼盒。可要是他指的是里面那瓶，你自己店里那款还卖不卖？",
+      "readback": {
+        "score": 1.0,
+        "differences": [],
+        "heard": "对方说这款只给我卖你以为他说的是礼盒可要是他指的是里面那瓶你自己店里那款还卖不卖"
+      }
+    },
+    {
+      "file": "takes\\part4-42.wav",
+      "sha256": "eb9e6e31f5a74bed54b339f3efcda2e818e520aae3b24f2663536c9edcb8ff40",
+      "seed": 42,
+      "first_sample": 462783,
+      "last_sample": 543836,
+      "trim": [
+        0,
+        81053
+      ],
+      "script": "把单瓶和礼盒摆在一起，让他指给你看。",
+      "readback": {
+        "score": 1.0,
+        "differences": [],
+        "heard": "把单瓶和礼盒摆在一起让它指给你看"
+      }
+    },
+    {
+      "file": "takes\\part5-42.wav",
+      "sha256": "1c5210ff77ef692dd65b9e1fc110ac87f52f33427908a4e8c52071b9c3e79222",
+      "seed": 42,
+      "first_sample": 548636,
+      "last_sample": 772546,
+      "trim": [
+        0,
+        223910
+      ],
+      "script": "你在万物荟选成熟配方做自己的牌子，如果对方连配方也想独家用，这件事得跟我们另外谈。",
+      "readback": {
+        "score": 1.0,
+        "differences": [],
+        "heard": "你在万屋会选成熟配方做自己的牌子如果对方连配方也想独家用这件事得跟我们另外谈"
+      }
+    },
+    {
+      "file": "takes\\part6-42.wav",
+      "sha256": "3a39a91d9347858a9e8fc6b8af62093e88745d03d4823c486a9279423502ad17",
+      "seed": 42,
+      "first_sample": 777346,
+      "last_sample": 961904,
+      "trim": [
+        0,
+        184558
+      ],
+      "script": "他看中的就是礼盒？那下一句就好问了，“这个双瓶装，你想在哪个平台独家卖，卖到几月？”",
+      "readback": {
+        "score": 1.0,
+        "differences": [],
+        "heard": "他看中的就是礼盒那下一句就好问了这个双瓶装你想在哪个平台独家卖卖到几月"
+      }
+    }
+  ],
+  "readback": {
+    "score": 1.0,
+    "differences": [],
+    "heard": "渠道一开口要独家我会先把礼盒拆开比如你的跨境店卖单瓶软胶囊这次给直播间配了个双瓶礼盒对方说这款只给我卖你以为他说的是礼盒可要是它指的是里面那瓶你自己店里那款还卖不卖把单瓶和礼盒摆在一起让他只给你看你在万物会选成熟配方做自己的牌子如果对方连配方也想独家用这件事得跟我们另外谈他看中的就是礼盒那下一句就好问了这个双瓶装你想在哪个平台独家卖卖到几月"
+  }
+}

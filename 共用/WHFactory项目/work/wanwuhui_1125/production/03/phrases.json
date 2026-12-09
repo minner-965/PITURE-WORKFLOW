@@ -1,0 +1,142 @@
+[
+  {
+    "text": "首单就得压几千瓶吗？",
+    "first": 0,
+    "hook": true,
+    "onset": 0.44,
+    "last": 94
+  },
+  {
+    "text": "先问工厂一句",
+    "first": 94,
+    "hook": false,
+    "onset": 4.874,
+    "last": 158
+  },
+  {
+    "text": "你说的起订量",
+    "first": 158,
+    "hook": false,
+    "onset": 6.374,
+    "last": 204
+  },
+  {
+    "text": "指装好的成品",
+    "first": 204,
+    "hook": false,
+    "onset": 8.53,
+    "last": 252
+  },
+  {
+    "text": "还是印着我品牌名的彩盒？",
+    "first": 252,
+    "hook": false,
+    "onset": 10.337,
+    "last": 337
+  },
+  {
+    "text": "比如你的跨境店",
+    "first": 337,
+    "hook": false,
+    "onset": 13.535,
+    "last": 367
+  },
+  {
+    "text": "想先试三百瓶",
+    "first": 367,
+    "hook": false,
+    "onset": 14.735,
+    "last": 409
+  },
+  {
+    "text": "一瓶配一个盒",
+    "first": 409,
+    "hook": false,
+    "onset": 16.653,
+    "last": 450
+  },
+  {
+    "text": "这次只用得上三百个",
+    "first": 450,
+    "hook": false,
+    "onset": 18.314,
+    "last": 528
+  },
+  {
+    "text": "要是彩盒得多印",
+    "first": 528,
+    "hook": false,
+    "onset": 21.169,
+    "last": 577
+  },
+  {
+    "text": "可能货已经卖完了",
+    "first": 577,
+    "hook": false,
+    "onset": 23.239,
+    "last": 624
+  },
+  {
+    "text": "钱还压在一摞空盒子上",
+    "first": 624,
+    "hook": false,
+    "onset": 25.207,
+    "last": 706
+  },
+  {
+    "text": "在万物荟聊首单",
+    "first": 706,
+    "hook": false,
+    "onset": 28.281,
+    "last": 742
+  },
+  {
+    "text": "我会跟你分开核",
+    "first": 742,
+    "hook": false,
+    "onset": 29.721,
+    "last": 790
+  },
+  {
+    "text": "成品最少做多少瓶",
+    "first": 790,
+    "hook": false,
+    "onset": 31.994,
+    "last": 849
+  },
+  {
+    "text": "彩盒最少印多少个",
+    "first": 849,
+    "hook": false,
+    "onset": 34.267,
+    "last": 906
+  },
+  {
+    "text": "多出来的盒子要花多少钱",
+    "first": 906,
+    "hook": false,
+    "onset": 36.307,
+    "last": 956
+  },
+  {
+    "text": "下次补货还能不能用？",
+    "first": 956,
+    "hook": false,
+    "onset": 38.285,
+    "last": 1024
+  },
+  {
+    "text": "两笔账算完",
+    "first": 1024,
+    "hook": false,
+    "onset": 41.53,
+    "last": 1074
+  },
+  {
+    "text": "再定第一批做多少",
+    "first": 1074,
+    "hook": false,
+    "onset": 43.03,
+    "last": 1150
+  }
+]

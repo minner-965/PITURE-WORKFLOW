@@ -1,0 +1,565 @@
+[
+  {
+    "id": 0,
+    "key": "511720be1bc1ceac3d1c3498159301b5807e2c118744fa48866c374e1485169c",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\合作画面（剪辑\\17.mp4",
+    "first": 0,
+    "last": 105,
+    "frames": 105,
+    "trim": 0.7,
+    "motion": 4.2,
+    "stretch": 1.0,
+    "area": [
+      0,
+      304,
+      720,
+      672
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.56,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        0,
+        53
+      ],
+      [
+        1,
+        52
+      ]
+    ],
+    "content": "17"
+  },
+  {
+    "id": 1,
+    "key": "9caae44f3b50e47c2f537ead1d34c8a6a0058b8316d73a210bcf8194500a75b0",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.10.30\\清洁机器.mp4",
+    "first": 105,
+    "last": 153,
+    "frames": 48,
+    "trim": 1.3,
+    "motion": 1.92,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "transfer": "arib-std-b67",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        2,
+        48
+      ]
+    ],
+    "content": "清洁机器",
+    "hlg_highlight_peak": 40
+  },
+  {
+    "id": 2,
+    "key": "5a47613c8d24ab4ad9a55b39e1e850a26a40eb05642094d6ffcdf695cc1b0ca5",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\横屏剪辑素材\\26.10.30\\2026-10-08 164444_20261030_172111.mp4",
+    "first": 153,
+    "last": 215,
+    "frames": 62,
+    "trim": 0.45,
+    "motion": 2.48,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      3840,
+      2160
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.51,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        3,
+        62
+      ]
+    ],
+    "content": "2026-10-08 164444_20261030_172111"
+  },
+  {
+    "id": 3,
+    "key": "5411e667155dccae8eb4f6db5061af24972352039015f4deb17c75c51c6aa0a3",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\开头\\药罐产品短视频制作需求.mp4",
+    "first": 215,
+    "last": 277,
+    "frames": 62,
+    "trim": 1.1,
+    "motion": 2.48,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      720,
+      1280
+    ],
+    "transfer": "",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        4,
+        62
+      ]
+    ],
+    "content": "药罐产品短视频制作需求"
+  },
+  {
+    "id": 4,
+    "key": "df4252a986684b96f409f6837f73dbd77bce4186db88f5358ecb1e55c624673c",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.10.30\\磨砂玻璃瓶成品.mov",
+    "first": 277,
+    "last": 336,
+    "frames": 59,
+    "trim": 0.65,
+    "motion": 2.36,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      3840,
+      2160
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.51,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        5,
+        59
+      ]
+    ],
+    "content": "磨砂玻璃瓶成品"
+  },
+  {
+    "id": 5,
+    "key": "2b8e39be1e0b4bb233af166c9fae0e92346f16ead1d6112b1c64acabfe893202",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.11.2\\祛湿黑瓶贴瓶标（竖屏）.mp4",
+    "first": 336,
+    "last": 379,
+    "frames": 43,
+    "trim": 20.8,
+    "motion": 1.72,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "transfer": "arib-std-b67",
+    "mode": "fill",
+    "fx": 0.49,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        6,
+        43
+      ]
+    ],
+    "content": "祛湿黑瓶贴瓶标（竖屏）",
+    "hlg_highlight_peak": 40
+  },
+  {
+    "id": 6,
+    "key": "f4aafafaaf7d997883eedb1ca29b9c08f8febd44adb2ec160a242dadebfafcba",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\合作画面（剪辑\\10.mp4",
+    "first": 379,
+    "last": 442,
+    "frames": 63,
+    "trim": 0.2,
+    "motion": 2.52,
+    "stretch": 1.0,
+    "area": [
+      0,
+      324,
+      720,
+      632
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.47,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        7,
+        63
+      ]
+    ],
+    "content": "10"
+  },
+  {
+    "id": 7,
+    "key": "566e747886e8d411a0036feea8322527123cf25b3ba00f973b1d5e73accaa910",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\横屏剪辑素材\\26.11.2\\祛湿黑瓶贴瓶标（横屏）.mp4",
+    "first": 442,
+    "last": 494,
+    "frames": 52,
+    "trim": 15.6,
+    "motion": 2.08,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1920,
+      1080
+    ],
+    "transfer": "arib-std-b67",
+    "mode": "fill",
+    "fx": 0.63,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        8,
+        52
+      ]
+    ],
+    "content": "祛湿黑瓶贴瓶标（横屏）",
+    "hlg_highlight_peak": 40
+  },
+  {
+    "id": 8,
+    "key": "4504dc3c82690bc7383cfa23afa1486776173b3b6cdce502adec19a8805128dc",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\海运港口（剪辑\\8.mp4",
+    "first": 494,
+    "last": 559,
+    "frames": 65,
+    "trim": 0.93,
+    "motion": 2.6,
+    "stretch": 1.0,
+    "area": [
+      0,
+      252,
+      720,
+      776
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        9,
+        65
+      ]
+    ],
+    "content": "8"
+  },
+  {
+    "id": 9,
+    "key": "f65c47e8f363375aef6f18c9f56db3e5c8d87bcd99e0dadbdf3bdca3f0f0b57f",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.10.30\\无菌消毒流程.mp4",
+    "first": 559,
+    "last": 604,
+    "frames": 45,
+    "trim": 0.1,
+    "motion": 1.8,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "transfer": "arib-std-b67",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        10,
+        45
+      ]
+    ],
+    "content": "无菌消毒流程",
+    "hlg_highlight_peak": 40
+  },
+  {
+    "id": 10,
+    "key": "ab3f03d091a5a6af344a56017c06442c5dd7bf466982d2062981b44b5fb9bfa9",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\海运港口（剪辑\\2.mp4",
+    "first": 604,
+    "last": 647,
+    "frames": 43,
+    "trim": 4.3,
+    "motion": 1.72,
+    "stretch": 1.0,
+    "area": [
+      0,
+      284,
+      720,
+      712
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.51,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        11,
+        43
+      ]
+    ],
+    "content": "2"
+  },
+  {
+    "id": 11,
+    "key": "0645e1821e7a72be11c7a4a5f5f8783ebaf73faeeefc31a07083ae64efe30925",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\合作画面（剪辑\\3.mp4",
+    "first": 647,
+    "last": 718,
+    "frames": 71,
+    "trim": 0.12,
+    "motion": 2.84,
+    "stretch": 1.0,
+    "area": [
+      0,
+      324,
+      720,
+      632
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.58,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        12,
+        71
+      ]
+    ],
+    "content": "3"
+  },
+  {
+    "id": 12,
+    "key": "1567b8216377ede7373c300f4eb6ddd74ed61710eda867968ab0ea1bd58e0861",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\海运港口（剪辑\\3.mp4",
+    "first": 718,
+    "last": 787,
+    "frames": 69,
+    "trim": 5.2,
+    "motion": 2.76,
+    "stretch": 1.0,
+    "area": [
+      0,
+      284,
+      720,
+      712
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.52,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        13,
+        39
+      ],
+      [
+        14,
+        30
+      ]
+    ],
+    "content": "3"
+  },
+  {
+    "id": 13,
+    "key": "8ce0cf9caf0a2018b1a3ecf267b7cd14b2304e62196690770d59d2097317834a",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\海运港口（剪辑\\9.mp4",
+    "first": 787,
+    "last": 835,
+    "frames": 48,
+    "trim": 1.3,
+    "motion": 1.92,
+    "stretch": 1.0,
+    "area": [
+      0,
+      248,
+      720,
+      780
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        15,
+        48
+      ]
+    ],
+    "content": "9"
+  },
+  {
+    "id": 14,
+    "key": "4583acb6fbd565b26859127bd06d6aaf0e4b9b5b351dcc362f8df5580e4e2674",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\合作画面（剪辑\\16.mp4",
+    "first": 835,
+    "last": 915,
+    "frames": 80,
+    "trim": 10.6,
+    "motion": 3.2,
+    "stretch": 1.0,
+    "area": [
+      0,
+      304,
+      720,
+      672
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.52,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        16,
+        80
+      ]
+    ],
+    "content": "16"
+  },
+  {
+    "id": 15,
+    "key": "ab8a6da152475b01d3b4037dcd07bc3e2209520857a163ff634f1f4961731116",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\海运港口（剪辑\\4.mp4",
+    "first": 915,
+    "last": 983,
+    "frames": 68,
+    "trim": 6.4,
+    "motion": 2.72,
+    "stretch": 1.0,
+    "area": [
+      0,
+      284,
+      720,
+      712
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.48,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        17,
+        68
+      ]
+    ],
+    "content": "4"
+  },
+  {
+    "id": 16,
+    "key": "d11c38f10c2782da8ab62da4a0198d71f4220026fe1de1889a0fd6bb9a669563",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\合作画面（剪辑\\12.mp4",
+    "first": 983,
+    "last": 1039,
+    "frames": 56,
+    "trim": 4.0,
+    "motion": 2.24,
+    "stretch": 1.0,
+    "area": [
+      0,
+      324,
+      720,
+      632
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.49,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        18,
+        56
+      ]
+    ],
+    "content": "12"
+  },
+  {
+    "id": 17,
+    "key": "b03864a00f62b2f6cd926250441fc3ef75f04008b89641755d83aaf7f423c712",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\海运港口（剪辑\\10.mp4",
+    "first": 1039,
+    "last": 1102,
+    "frames": 63,
+    "trim": 6.4,
+    "motion": 2.52,
+    "stretch": 1.0,
+    "area": [
+      0,
+      280,
+      720,
+      720
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        19,
+        63
+      ]
+    ],
+    "content": "10"
+  },
+  {
+    "id": 18,
+    "key": "eb8b0873e9a1f4eb116b34a22b081dd4896556bb1f44be0e23e3555182f719c0",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\海运港口（剪辑\\6.mp4",
+    "first": 1102,
+    "last": 1214,
+    "frames": 112,
+    "trim": 8.1,
+    "motion": 4.48,
+    "stretch": 1.0,
+    "area": [
+      0,
+      240,
+      720,
+      796
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        20,
+        112
+      ]
+    ],
+    "content": "6"
+  }
+]

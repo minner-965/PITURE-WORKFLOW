@@ -1,0 +1,32 @@
+{
+  "file": "F:\\codex\\WHFactory\\project\\outputs\\万物荟工厂推广-07至09-真真\\07-换单时剩下的半卷标签.mp4",
+  "bytes": 29056310,
+  "indexed_at": "2026-11-26T15:27:48+08:00",
+  "music": {
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\剪映音乐\\922abfa29e4d93e91e77e1d3801084ac.m4a",
+    "start": 20.7,
+    "bpm": 89.0,
+    "speaking_margin_db": 21.5,
+    "fixed_master_gain_db": -4.97
+  },
+  "captions": 19,
+  "min_caption_match": 1.0,
+  "caption_width_range": [
+    0.6231,
+    0.875
+  ],
+  "frames": 811,
+  "seconds": 32.44,
+  "outro_seconds": 0,
+  "unique_shots": 11,
+  "studio": "VoiceStudio",
+  "voice": "真真",
+  "profile": "5f44ffc0",
+  "engine": "cosyvoice-gguf",
+  "tempo": 1.10064,
+  "aac_correlation": 0.999931,
+  "voice_correlation": 0.999976,
+  "last_line_correlation": 0.999981,
+  "true_peak_dbtp": -1.87,
+  "integrated_lufs": -15.03
+}

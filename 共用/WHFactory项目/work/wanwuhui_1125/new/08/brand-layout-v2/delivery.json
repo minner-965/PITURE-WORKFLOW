@@ -1,0 +1,27 @@
+{
+  "file": "F:\\codex\\WHFactory\\project\\outputs\\万物荟工厂推广-07至09-真真\\08-值不值得为一个圆角开模-排版优化版.mp4",
+  "frames": 906,
+  "seconds": 36.24,
+  "brand_asset": "F:\\codex\\WHFactory\\media\\shared\\素材库\\公司商标\\萬物薈-香港製造-组合商标-透明.png",
+  "logo_box": [
+    56,
+    83,
+    299,
+    160
+  ],
+  "title": "值不值得为一个圆角开模",
+  "title_box": [
+    56,
+    206,
+    1001,
+    490
+  ],
+  "title_seconds": 2.52,
+  "audio_hash": "SHA256=97220b6f2953c827b6b80158e9d05b3e21f36fa492c4bf2566a1f36193f6f152",
+  "captions": 21,
+  "min_caption_match": 1.0,
+  "caption_width_range": [
+    0.2426,
+    0.8704
+  ]
+}

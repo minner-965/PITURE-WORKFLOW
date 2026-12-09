@@ -1,0 +1,473 @@
+[
+  {
+    "id": 0,
+    "key": "9caae44f3b50e47c2f537ead1d34c8a6a0058b8316d73a210bcf8194500a75b0",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.10.30\\清洁机器.mp4",
+    "first": 0,
+    "last": 81,
+    "frames": 81,
+    "trim": 1.0,
+    "motion": 3.24,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "transfer": "arib-std-b67",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        0,
+        60
+      ],
+      [
+        1,
+        21
+      ]
+    ],
+    "content": "清洁机器",
+    "hlg_highlight_peak": 40
+  },
+  {
+    "id": 1,
+    "key": "967279ed22e4cf455b4d359acb18b56f62877caaa10eeafc6388b7d648881ccc",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.11.2\\祛湿黑瓶理瓶生产线（竖屏）.mp4",
+    "first": 81,
+    "last": 129,
+    "frames": 48,
+    "trim": 1.5,
+    "motion": 1.92,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "transfer": "arib-std-b67",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        1,
+        11
+      ],
+      [
+        2,
+        37
+      ]
+    ],
+    "content": "祛湿黑瓶理瓶生产线（竖屏）",
+    "hlg_highlight_peak": 40
+  },
+  {
+    "id": 2,
+    "key": "ed65709f3dbf6ccf4940be699fad177bfc29688c04f103b21613897dccd5af0b",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\横屏剪辑素材\\26.11.2\\祛湿黑瓶罐装（横屏）.mp4",
+    "first": 129,
+    "last": 194,
+    "frames": 65,
+    "trim": 4.2,
+    "motion": 2.6,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1920,
+      1080
+    ],
+    "transfer": "arib-std-b67",
+    "mode": "fill",
+    "fx": 0.53,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        3,
+        65
+      ]
+    ],
+    "content": "祛湿黑瓶罐装（横屏）",
+    "hlg_highlight_peak": 40
+  },
+  {
+    "id": 3,
+    "key": "ea66d15312a0a89b477d55ca0d4a9624b4bc55cd55b9d8b121d4ba61cf031039",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\横屏剪辑素材\\26.11.2\\祛湿黑瓶旋盖（横屏）.mp4",
+    "first": 194,
+    "last": 230,
+    "frames": 36,
+    "trim": 13.2,
+    "motion": 1.44,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1920,
+      1080
+    ],
+    "transfer": "arib-std-b67",
+    "mode": "fill",
+    "fx": 0.59,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        4,
+        36
+      ]
+    ],
+    "content": "祛湿黑瓶旋盖（横屏）",
+    "hlg_highlight_peak": 40
+  },
+  {
+    "id": 4,
+    "key": "566e747886e8d411a0036feea8322527123cf25b3ba00f973b1d5e73accaa910",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\横屏剪辑素材\\26.11.2\\祛湿黑瓶贴瓶标（横屏）.mp4",
+    "first": 230,
+    "last": 273,
+    "frames": 43,
+    "trim": 21.4,
+    "motion": 1.72,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1920,
+      1080
+    ],
+    "transfer": "arib-std-b67",
+    "mode": "fill",
+    "fx": 0.53,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        5,
+        43
+      ]
+    ],
+    "content": "祛湿黑瓶贴瓶标（横屏）",
+    "hlg_highlight_peak": 40
+  },
+  {
+    "id": 5,
+    "key": "54a0a0da1680624493c3def4d0fa8c00e25f3197dd24e866d289448b16fab4e2",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.11.2\\祛湿黑瓶旋盖（竖屏）.mp4",
+    "first": 273,
+    "last": 296,
+    "frames": 23,
+    "trim": 7.0,
+    "motion": 0.92,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "transfer": "arib-std-b67",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        6,
+        23
+      ]
+    ],
+    "content": "祛湿黑瓶旋盖（竖屏）",
+    "hlg_highlight_peak": 40
+  },
+  {
+    "id": 6,
+    "key": "2b8e39be1e0b4bb233af166c9fae0e92346f16ead1d6112b1c64acabfe893202",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.11.2\\祛湿黑瓶贴瓶标（竖屏）.mp4",
+    "first": 296,
+    "last": 368,
+    "frames": 72,
+    "trim": 5.8,
+    "motion": 2.88,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "transfer": "arib-std-b67",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        7,
+        57
+      ],
+      [
+        8,
+        15
+      ]
+    ],
+    "content": "祛湿黑瓶贴瓶标（竖屏）",
+    "hlg_highlight_peak": 40
+  },
+  {
+    "id": 7,
+    "key": "566e747886e8d411a0036feea8322527123cf25b3ba00f973b1d5e73accaa910",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\横屏剪辑素材\\26.11.2\\祛湿黑瓶贴瓶标（横屏）.mp4",
+    "first": 368,
+    "last": 410,
+    "frames": 42,
+    "trim": 5.5,
+    "motion": 1.68,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1920,
+      1080
+    ],
+    "transfer": "arib-std-b67",
+    "mode": "fill",
+    "fx": 0.6,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        8,
+        15
+      ],
+      [
+        9,
+        27
+      ]
+    ],
+    "content": "祛湿黑瓶贴瓶标（横屏）",
+    "hlg_highlight_peak": 40
+  },
+  {
+    "id": 8,
+    "key": "511720be1bc1ceac3d1c3498159301b5807e2c118744fa48866c374e1485169c",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\合作画面（剪辑\\17.mp4",
+    "first": 410,
+    "last": 452,
+    "frames": 42,
+    "trim": 0.2,
+    "motion": 1.68,
+    "stretch": 1.0,
+    "area": [
+      0,
+      304,
+      720,
+      672
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.55,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        10,
+        42
+      ]
+    ],
+    "content": "17"
+  },
+  {
+    "id": 9,
+    "key": "c9f567e40c21e68b4ff0908d9aff2ef118fac3adc6dd79d4ac5cc8e5dd46bbe4",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.11.2\\祛湿黑瓶罐装（竖屏）.mp4",
+    "first": 452,
+    "last": 505,
+    "frames": 53,
+    "trim": 8.2,
+    "motion": 2.12,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "transfer": "arib-std-b67",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        11,
+        53
+      ]
+    ],
+    "content": "祛湿黑瓶罐装（竖屏）",
+    "hlg_highlight_peak": 40
+  },
+  {
+    "id": 10,
+    "key": "d11c38f10c2782da8ab62da4a0198d71f4220026fe1de1889a0fd6bb9a669563",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\合作画面（剪辑\\12.mp4",
+    "first": 505,
+    "last": 581,
+    "frames": 76,
+    "trim": 8.0,
+    "motion": 3.04,
+    "stretch": 1.0,
+    "area": [
+      0,
+      324,
+      720,
+      632
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        12,
+        50
+      ],
+      [
+        13,
+        26
+      ]
+    ],
+    "content": "12"
+  },
+  {
+    "id": 11,
+    "key": "476fa6194833a90c91d65f9a469f5051db4547b3b4a52260137089df6d9b153d",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\合作画面（剪辑\\1.mp4",
+    "first": 581,
+    "last": 633,
+    "frames": 52,
+    "trim": 0.25,
+    "motion": 2.08,
+    "stretch": 1.0,
+    "area": [
+      0,
+      324,
+      720,
+      632
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.52,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        14,
+        52
+      ]
+    ],
+    "content": "1"
+  },
+  {
+    "id": 12,
+    "key": "967279ed22e4cf455b4d359acb18b56f62877caaa10eeafc6388b7d648881ccc",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.11.2\\祛湿黑瓶理瓶生产线（竖屏）.mp4",
+    "first": 633,
+    "last": 670,
+    "frames": 37,
+    "trim": 10.9,
+    "motion": 1.48,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "transfer": "arib-std-b67",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        15,
+        37
+      ]
+    ],
+    "content": "祛湿黑瓶理瓶生产线（竖屏）",
+    "hlg_highlight_peak": 40
+  },
+  {
+    "id": 13,
+    "key": "566e747886e8d411a0036feea8322527123cf25b3ba00f973b1d5e73accaa910",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\横屏剪辑素材\\26.11.2\\祛湿黑瓶贴瓶标（横屏）.mp4",
+    "first": 670,
+    "last": 732,
+    "frames": 62,
+    "trim": 18.9,
+    "motion": 2.48,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1920,
+      1080
+    ],
+    "transfer": "arib-std-b67",
+    "mode": "fill",
+    "fx": 0.6,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        16,
+        62
+      ]
+    ],
+    "content": "祛湿黑瓶贴瓶标（横屏）",
+    "hlg_highlight_peak": 40
+  },
+  {
+    "id": 14,
+    "key": "2b8e39be1e0b4bb233af166c9fae0e92346f16ead1d6112b1c64acabfe893202",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.11.2\\祛湿黑瓶贴瓶标（竖屏）.mp4",
+    "first": 732,
+    "last": 811,
+    "frames": 79,
+    "trim": 27.3,
+    "motion": 3.16,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "transfer": "arib-std-b67",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        17,
+        24
+      ],
+      [
+        18,
+        55
+      ]
+    ],
+    "content": "祛湿黑瓶贴瓶标（竖屏）",
+    "hlg_highlight_peak": 40
+  }
+]

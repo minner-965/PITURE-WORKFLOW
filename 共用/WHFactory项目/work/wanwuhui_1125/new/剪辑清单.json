@@ -1,0 +1,56 @@
+{
+  "04": {
+    "music": "42effb2137245851f6124ad5e9a9bb3f.m4a", "music_in": 31.2, "bpm": 100.2,
+    "shots": [
+      [0, "23dada12d762", 0.55], [1, "42d18283bedc", 0.58], [2, "41567ee6f7b6", 1.05],
+      [3, "cf60b3d052e6", 4.4, 0.48], [4, "41bcd3c561da", 9.8, 0.58],
+      [5, "45b8edb0664b", 0.7], [6, "c469a17ed2ef", 0.65], [7, "566e747886e8", 8.2, 0.64],
+      [8, "46f0adbeae64", 0.8], [9, "09b9d0cf4c3a", 0.3],
+      [10, "7f83f72a5c87", 7.1, 0.50], [12, "1d055abc83df", 4.0, 0.60],
+      [13, "8402e512beeb", 3.2], [14, "9c72fbaf2bea", 0.4],
+      [16, "0eb7f521e48c", 15.1, 0.48], ["end", "abd86f774f36", 0.8],
+      ["end2", "9caae44f3b50", 1.1]
+    ]
+  },
+  "05": {
+    "music": "e21773ba536aa4f2fe11ee271005f6d5.m4a", "music_in": 34.75, "bpm": 109.9,
+    "reviewed_recordings": {
+      "2": {"name":"p2.wav","sha256":"7e1acea3c3adce60af5150d70b20d6f7c4aa0cd857ff8ff8ddb7c57ef5022b7e","checked_word":"胶囊样","transcript":"aligned/second-recognizer.txt"}
+    },
+    "voice_reviews": {
+      "5f44ffc0": {
+        "0": {"name":"p0h.wav","sha256":"7b6af1fa48aaa2526354ce797f97d0d76196bf3dab86f74650c36cd009e994ce","checked_word":"先数六十粒再挑胶囊瓶","transcript":"takes/p0h.asr.json",
+              "pickup":{"prefix":{"stem":"p0f","seed":51924,"spoken_text":"先数六十粒，再挑胶囊瓶。比如，你给跨境店做一款硬胶囊，一瓶打算装六十粒。"},"prefix_end":1.048,"suffix":{"stem":"p0b","seed":7681},"suffix_start":1.360}},
+        "1": {"name":"p1d.wav","seed":36871,"sha256":"190bde1f74832a5956b89eb758a07456479a56f7b03c44a2c6a9785b22d14b34","checked_word":"设计师看中一只瓶子","transcript":"takes/p1d.studio.txt"},
+        "2": {"name":"p2d.wav","seed":51739,"spoken_text":"在万物荟谈瓶装方案，我建议拿定好的胶囊样。照这个数，实装。","sha256":"7a0cb636f55c6ae7c8a49ccbf65ac95656708130cce5ec0704839fbda6c22cde","checked_word":"拿定好的胶囊样","transcript":"takes/p2d.studio.txt"},
+        "3": {"name":"p3b.wav","seed":7684,"sha256":"8d7fa0752eadfc11faf5b98efc99a4321b461d4f5ffe25ef46b8b8c24ee77501","checked_word":"往手心倒两粒瓶口顺不顺手","transcript":"takes/p3b.asr.json"},
+        "4": {"name":"p4.wav","seed":6436,"sha256":"5b7e94161d197d728ad72c5a6bdf5399daed3d391355d660b461a5cf00ec6a23","checked_word":"选中的瓶子交给设计师","transcript":"takes/p4.asr.json"}
+      }
+    },
+    "shots": [
+      [0, "e2b2c91efc30", 0.2], [0.55, "bda13c59ddb3", 0.08], [1, "c5e072f6670e", 6.7], [3, "5119fd9cad5e", 0.35],
+      [4, "bf2619dc5543", 0.45], [5, "75446a75fa32", 0.5],
+      [6, "a497b2aa9b75", 2.2, 0.57, true], [8, "a62fd6ea38bf", 0.45],
+      [9, "c9f567e40c21", 7.1], [11, "54a0a0da1680", 4.8],
+      [12, "32de5fa3b4e8", 2.95, 0.53, true], [13, "8967549cf7e9", 5.25, 0.50, true],
+      [14, "68406ed629f2", 0.45],
+      [15, "fac156bf85dd", 0.65], [16, "2b8e39be1e0b", 10.4],
+      ["end", "ad10cf68b664", 0.75], ["end2", "679c4e62dafb", 0.2]
+    ]
+  },
+  "06": {
+    "music": "922abfa29e4d93e91e77e1d3801084ac.m4a", "music_in": 11.8, "bpm": 89.0,
+    "shots": [
+      [0, "511720be1bc1", 0.7, 0.56, true], [2, "9caae44f3b50", 1.3],
+      [3, "5a47613c8d24", 0.45, 0.51], [4, "5411e667155d", 1.1],
+      [5, "df4252a98668", 0.65, 0.51], [6, "2b8e39be1e0b", 20.8, 0.49],
+      [7, "f4aafafaaf7d", 0.2, 0.47, true], [8, "566e747886e8", 15.6, 0.63],
+      [9, "4504dc3c8269", 0.93, 0.5, true], [10, "f65c47e8f363", 0.1],
+      [11, "ab3f03d091a5", 4.3, 0.51, true], [12, "0645e1821e7a", 0.12, 0.58, true],
+      [13, "1567b8216377", 5.2, 0.52, true], [15, "8ce0cf9caf0a", 1.3, 0.50, true],
+      [16, "4583acb6fbd5", 10.6, 0.52, true], [17, "ab8a6da15247", 6.4, 0.48, true],
+      [18, "d11c38f10c27", 4.0, 0.49, true], ["end", "b03864a00f62", 6.4, 0.5, true],
+      ["end2", "eb8b0873e9a1", 8.1, 0.50, true]
+    ]
+  }
+}

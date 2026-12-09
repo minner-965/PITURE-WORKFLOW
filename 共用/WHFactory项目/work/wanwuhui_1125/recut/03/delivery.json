@@ -1,0 +1,157 @@
+{
+  "file": "F:\\codex\\WHFactory\\project\\outputs\\万物荟新素材混剪\\03-首单的钱，可能压在哪儿-新素材混剪版.mp4",
+  "bytes": 30346124,
+  "approved_audio_source": "F:\\codex\\WHFactory\\project\\outputs\\万物荟语速试片\\03-首单的钱，可能压在哪儿-杨平1.1倍速.mp4",
+  "indexed_at": "2026-11-26T10:21:43+08:00",
+  "library_unique_counts": {
+    "video": 213,
+    "audio": 27
+  },
+  "frames": 957,
+  "seconds": 38.28,
+  "shots": 15,
+  "distinct_video_sources": 15,
+  "captions": 20,
+  "minimum_caption_match": 0.9998,
+  "photo_differences_from_previous": [
+    100.7,
+    57.53,
+    70.48,
+    61.17,
+    88.88,
+    64.27,
+    50.38,
+    84.79,
+    62.58,
+    75.68,
+    85.24,
+    104.5,
+    52.18,
+    79.2,
+    48.55
+  ],
+  "audio_sha256": "2229e728eb113c081edea72831b57cf3193ab7b61da6715c3ca6aea63d31f3a9",
+  "voice_tempo": 1.1,
+  "exported_pause_check": {
+    "checked_gaps": [
+      {
+        "start": 1.87,
+        "end": 2.64,
+        "seconds": 0.77,
+        "kind": "sentence",
+        "context": "得压几千瓶吗｜先问工厂一句",
+        "limit_seconds": 1.05
+      },
+      {
+        "start": 5.08,
+        "end": 5.63,
+        "seconds": 0.55,
+        "kind": "clause",
+        "context": "你说的起订量｜指装好的成品",
+        "limit_seconds": 0.83
+      },
+      {
+        "start": 9.24,
+        "end": 10.0,
+        "seconds": 0.76,
+        "kind": "sentence",
+        "context": "品牌名的彩盒｜比如你的跨境",
+        "limit_seconds": 1.05
+      },
+      {
+        "start": 12.38,
+        "end": 12.91,
+        "seconds": 0.53,
+        "kind": "clause",
+        "context": "想先试三百瓶｜一瓶配一个盒",
+        "limit_seconds": 0.83
+      },
+      {
+        "start": 13.89,
+        "end": 14.52,
+        "seconds": 0.63,
+        "kind": "clause",
+        "context": "一瓶配一个盒｜这次只用得上",
+        "limit_seconds": 0.83
+      },
+      {
+        "start": 16.14,
+        "end": 16.91,
+        "seconds": 0.77,
+        "kind": "sentence",
+        "context": "用得上三百个｜要是彩盒得多",
+        "limit_seconds": 1.05
+      },
+      {
+        "start": 18.46,
+        "end": 18.92,
+        "seconds": 0.46,
+        "kind": "clause",
+        "context": "是彩盒得多印｜可能货已经卖",
+        "limit_seconds": 0.83
+      },
+      {
+        "start": 20.15,
+        "end": 20.75,
+        "seconds": 0.6,
+        "kind": "clause",
+        "context": "货已经卖完了｜钱还压在一摞",
+        "limit_seconds": 0.83
+      },
+      {
+        "start": 22.62,
+        "end": 23.44,
+        "seconds": 0.82,
+        "kind": "sentence",
+        "context": "一摞空盒子上｜在万物荟聊首",
+        "limit_seconds": 1.05
+      },
+      {
+        "start": 24.48,
+        "end": 24.92,
+        "seconds": 0.44,
+        "kind": "clause",
+        "context": "万物荟聊首单｜我会跟你分开",
+        "limit_seconds": 0.83
+      },
+      {
+        "start": 25.85,
+        "end": 26.4,
+        "seconds": 0.55,
+        "kind": "clause",
+        "context": "会跟你分开核｜成品最少做多",
+        "limit_seconds": 0.83
+      },
+      {
+        "start": 27.73,
+        "end": 28.51,
+        "seconds": 0.78,
+        "kind": "clause",
+        "context": "最少做多少瓶｜彩盒最少印多",
+        "limit_seconds": 0.83
+      },
+      {
+        "start": 29.72,
+        "end": 30.36,
+        "seconds": 0.64,
+        "kind": "sentence",
+        "context": "最少印多少个｜多出来的盒子",
+        "limit_seconds": 1.05
+      },
+      {
+        "start": 33.54,
+        "end": 34.3,
+        "seconds": 0.76,
+        "kind": "sentence",
+        "context": "货还能不能用｜两笔账算完再",
+        "limit_seconds": 1.05
+      }
+    ],
+    "longest_internal_pause_seconds": 0.82,
+    "decoded_voice_correlation": 0.999992
+  },
+  "music_source": "e21773ba536aa4f2fe11ee271005f6d5.m4a",
+  "speaking_margin_db": 21.36,
+  "integrated_lufs": -13.0,
+  "true_peak_dbtp": -1.56
+}

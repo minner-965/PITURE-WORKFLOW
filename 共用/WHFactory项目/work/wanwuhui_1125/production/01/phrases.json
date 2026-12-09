@@ -1,0 +1,149 @@
+[
+  {
+    "text": "第一款粉包，我为什么",
+    "first": 0,
+    "hook": true,
+    "onset": 0.45,
+    "last": 56
+  },
+  {
+    "text": "让你先冲一杯？",
+    "first": 56,
+    "hook": true,
+    "onset": 2.31,
+    "last": 114
+  },
+  {
+    "text": "你想给跨境店",
+    "first": 114,
+    "hook": false,
+    "onset": 4.807,
+    "last": 156
+  },
+  {
+    "text": "做一款自己的粉包",
+    "first": 156,
+    "hook": false,
+    "onset": 6.307,
+    "last": 194
+  },
+  {
+    "text": "说味道要淡一点",
+    "first": 194,
+    "hook": false,
+    "onset": 8.013,
+    "last": 272
+  },
+  {
+    "text": "我先问两件事",
+    "first": 272,
+    "hook": false,
+    "onset": 12.246,
+    "last": 360
+  },
+  {
+    "text": "第一，是入口太甜",
+    "first": 360,
+    "hook": false,
+    "onset": 14.535,
+    "last": 422
+  },
+  {
+    "text": "还是喝完嘴里还甜？",
+    "first": 422,
+    "hook": false,
+    "onset": 17.157,
+    "last": 486
+  },
+  {
+    "text": "咱俩试同一杯",
+    "first": 486,
+    "hook": false,
+    "onset": 19.527,
+    "last": 515
+  },
+  {
+    "text": "你一说我就懂",
+    "first": 515,
+    "hook": false,
+    "onset": 20.667,
+    "last": 575
+  },
+  {
+    "text": "第二，你的顾客",
+    "first": 575,
+    "hook": false,
+    "onset": 23.076,
+    "last": 613
+  },
+  {
+    "text": "平时用什么杯子？",
+    "first": 613,
+    "hook": false,
+    "onset": 24.576,
+    "last": 678
+  },
+  {
+    "text": "同样一条粉",
+    "first": 678,
+    "hook": false,
+    "onset": 27.486,
+    "last": 713
+  },
+  {
+    "text": "小杯冲着刚好",
+    "first": 713,
+    "hook": false,
+    "onset": 28.566,
+    "last": 771
+  },
+  {
+    "text": "换成办公室的大杯",
+    "first": 771,
+    "hook": false,
+    "onset": 31.073,
+    "last": 814
+  },
+  {
+    "text": "味道可能就淡了",
+    "first": 814,
+    "hook": false,
+    "onset": 32.744,
+    "last": 876
+  },
+  {
+    "text": "在万物荟，我会先挑一款",
+    "first": 876,
+    "hook": false,
+    "onset": 35.04,
+    "last": 935
+  },
+  {
+    "text": "合适的成熟配方跟你试",
+    "first": 935,
+    "hook": false,
+    "onset": 37.44,
+    "last": 1013
+  },
+  {
+    "text": "喝完这一杯，我们再定",
+    "first": 1013,
+    "hook": false,
+    "onset": 41.002,
+    "last": 1079
+  },
+  {
+    "text": "下一版该调甜味",
+    "first": 1079,
+    "hook": false,
+    "onset": 43.254,
+    "last": 1120
+  },
+  {
+    "text": "还是该改每条装多少",
+    "first": 1120,
+    "hook": false,
+    "onset": 44.968,
+    "last": 1200
+  }
+]

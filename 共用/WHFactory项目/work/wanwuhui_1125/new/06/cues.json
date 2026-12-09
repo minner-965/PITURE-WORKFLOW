@@ -1,0 +1,135 @@
+[
+  {
+    "id": 0,
+    "text": "两家都说“一站式”",
+    "first": 0,
+    "last": 53,
+    "hook": true
+  },
+  {
+    "id": 1,
+    "text": "让他们各填三行",
+    "first": 53,
+    "last": 105,
+    "hook": false
+  },
+  {
+    "id": 2,
+    "text": "第一行，打样",
+    "first": 105,
+    "last": 153,
+    "hook": false
+  },
+  {
+    "id": 3,
+    "text": "要改样，找谁？",
+    "first": 153,
+    "last": 215,
+    "hook": false
+  },
+  {
+    "id": 4,
+    "text": "下一版由谁寄给你确认？",
+    "first": 215,
+    "last": 277,
+    "hook": false
+  },
+  {
+    "id": 5,
+    "text": "第二行，包装",
+    "first": 277,
+    "last": 336,
+    "hook": false
+  },
+  {
+    "id": 6,
+    "text": "标签改过两次",
+    "first": 336,
+    "last": 379,
+    "hook": false
+  },
+  {
+    "id": 7,
+    "text": "谁确认最后的印稿？",
+    "first": 379,
+    "last": 442,
+    "hook": false
+  },
+  {
+    "id": 8,
+    "text": "工厂拿哪一版去印？",
+    "first": 442,
+    "last": 494,
+    "hook": false
+  },
+  {
+    "id": 9,
+    "text": "第三行，交货",
+    "first": 494,
+    "last": 559,
+    "hook": false
+  },
+  {
+    "id": 10,
+    "text": "万物荟做香港生产",
+    "first": 559,
+    "last": 604,
+    "hook": false
+  },
+  {
+    "id": 11,
+    "text": "发内地的订单",
+    "first": 604,
+    "last": 647,
+    "hook": false
+  },
+  {
+    "id": 12,
+    "text": "香港这边的出货资料我们跟进",
+    "first": 647,
+    "last": 718,
+    "hook": false
+  },
+  {
+    "id": 13,
+    "text": "交货地点也要写清",
+    "first": 718,
+    "last": 757,
+    "hook": false
+  },
+  {
+    "id": 14,
+    "text": "是交给你的货代",
+    "first": 757,
+    "last": 787,
+    "hook": false
+  },
+  {
+    "id": 15,
+    "text": "还是送到指定仓？",
+    "first": 787,
+    "last": 835,
+    "hook": false
+  },
+  {
+    "id": 16,
+    "text": "两家填完，要是交货地点不同",
+    "first": 835,
+    "last": 915,
+    "hook": false
+  },
+  {
+    "id": 17,
+    "text": "中间那段谁安排、谁付钱？",
+    "first": 915,
+    "last": 983,
+    "hook": false
+  },
+  {
+    "id": 18,
+    "text": "问清了再比总价",
+    "first": 983,
+    "last": 1039,
+    "hook": false
+  }
+]

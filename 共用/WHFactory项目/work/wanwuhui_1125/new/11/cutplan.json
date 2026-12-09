@@ -1,0 +1,437 @@
+[
+  {
+    "id": 0,
+    "key": "9c72fbaf2bea729433e9976541b7fb03a7bee26a47bb8714273fa1da4940c619",
+    "source": "F:\\codex\\WHFactory\\media\\openings\\开头素材1\\阳光下的棕色补充剂瓶-去水印版.mp4",
+    "first": 0,
+    "last": 26,
+    "frames": 26,
+    "trim": 0.22,
+    "motion": 1.04,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      720,
+      1280
+    ],
+    "transfer": "",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        0,
+        26
+      ]
+    ],
+    "content": "阳光下的棕色补充剂瓶-去水印版"
+  },
+  {
+    "id": 1,
+    "key": "5411e667155dccae8eb4f6db5061af24972352039015f4deb17c75c51c6aa0a3",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\开头\\药罐产品短视频制作需求.mp4",
+    "first": 26,
+    "last": 74,
+    "frames": 48,
+    "trim": 0.08,
+    "motion": 1.92,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      720,
+      1280
+    ],
+    "transfer": "",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        1,
+        48
+      ]
+    ],
+    "content": "药罐产品短视频制作需求"
+  },
+  {
+    "id": 2,
+    "key": "9f867ef1f9d52a028bee8607f9ff89d1a0651ca42ee72add55b61a7c56141f8d",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\剂型（剪辑\\白色片剂玻璃瓶.mp4",
+    "first": 74,
+    "last": 138,
+    "frames": 64,
+    "trim": 3.6,
+    "motion": 2.56,
+    "stretch": 1.0,
+    "area": [
+      0,
+      328,
+      720,
+      628
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.51,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        2,
+        64
+      ]
+    ],
+    "content": "白色片剂玻璃瓶"
+  },
+  {
+    "id": 3,
+    "key": "511720be1bc1ceac3d1c3498159301b5807e2c118744fa48866c374e1485169c",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\合作画面（剪辑\\17.mp4",
+    "first": 138,
+    "last": 211,
+    "frames": 73,
+    "trim": 0.5,
+    "motion": 2.92,
+    "stretch": 1.0,
+    "area": [
+      0,
+      304,
+      720,
+      672
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.59,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        3,
+        42
+      ],
+      [
+        4,
+        31
+      ]
+    ],
+    "content": "17"
+  },
+  {
+    "id": 4,
+    "key": "67cf9521d60b6d90e161e81130138b866fe872546aacb67eaf1cd6306d794037",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.10.30\\磨砂玻璃瓶流水线.mov",
+    "first": 211,
+    "last": 260,
+    "frames": 49,
+    "trim": 1.3,
+    "motion": 1.96,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1728,
+      3072
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        5,
+        49
+      ]
+    ],
+    "content": "磨砂玻璃瓶流水线"
+  },
+  {
+    "id": 5,
+    "key": "a62fd6ea38bffcce2e1c18f30ebf4271f50a752a9ac2441d07c879e477206dd2",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.10.30\\磨砂玻璃瓶成品3.mp4",
+    "first": 260,
+    "last": 313,
+    "frames": 53,
+    "trim": 0.53,
+    "motion": 2.12,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      496,
+      864
+    ],
+    "transfer": "",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        6,
+        53
+      ]
+    ],
+    "content": "磨砂玻璃瓶成品3"
+  },
+  {
+    "id": 6,
+    "key": "5411e667155dccae8eb4f6db5061af24972352039015f4deb17c75c51c6aa0a3",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\开头\\药罐产品短视频制作需求.mp4",
+    "first": 313,
+    "last": 429,
+    "frames": 116,
+    "trim": 0.376,
+    "motion": 4.64,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      720,
+      1280
+    ],
+    "transfer": "",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        7,
+        57
+      ],
+      [
+        8,
+        59
+      ]
+    ],
+    "content": "药罐产品短视频制作需求"
+  },
+  {
+    "id": 7,
+    "key": "75446a75fa320ff0355f15d771bb461f59b277cd10684beb29b6a4567dbec670",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.10.30\\棕色玻璃瓶流水线移动.mp4",
+    "first": 429,
+    "last": 482,
+    "frames": 53,
+    "trim": 0.2,
+    "motion": 2.12,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      720,
+      1280
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        9,
+        35
+      ],
+      [
+        10,
+        18
+      ]
+    ],
+    "content": "棕色玻璃瓶流水线移动"
+  },
+  {
+    "id": 8,
+    "key": "1a7166bd89483b2097ed32f5d2763ceef526a21ca34a7f44d98c2f81c6772809",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.10.30\\瓶子在流水线上移动.mp4",
+    "first": 482,
+    "last": 569,
+    "frames": 87,
+    "trim": 2.2,
+    "motion": 3.48,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "transfer": "arib-std-b67",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        10,
+        19
+      ],
+      [
+        11,
+        68
+      ]
+    ],
+    "content": "瓶子在流水线上移动",
+    "hlg_highlight_peak": 40
+  },
+  {
+    "id": 9,
+    "key": "df4252a986684b96f409f6837f73dbd77bce4186db88f5358ecb1e55c624673c",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.10.30\\磨砂玻璃瓶成品.mov",
+    "first": 569,
+    "last": 666,
+    "frames": 97,
+    "trim": 2.4,
+    "motion": 3.88,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      3840,
+      2160
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.64,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        12,
+        42
+      ],
+      [
+        13,
+        55
+      ]
+    ],
+    "content": "磨砂玻璃瓶成品"
+  },
+  {
+    "id": 10,
+    "key": "67cf9521d60b6d90e161e81130138b866fe872546aacb67eaf1cd6306d794037",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.10.30\\磨砂玻璃瓶流水线.mov",
+    "first": 666,
+    "last": 733,
+    "frames": 67,
+    "trim": 0.15,
+    "motion": 2.68,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1728,
+      3072
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        14,
+        32
+      ],
+      [
+        15,
+        35
+      ]
+    ],
+    "content": "磨砂玻璃瓶流水线"
+  },
+  {
+    "id": 11,
+    "key": "679c4e62dafbbbcccf45e5ca6816ca4995788cf9a28aa3b34a38d6d2d7940b0a",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.10.30\\已完成灌装扣合瓶盖、流水线移动.mp4",
+    "first": 733,
+    "last": 804,
+    "frames": 71,
+    "trim": 0.48,
+    "motion": 2.84,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      720,
+      1280
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        16,
+        71
+      ]
+    ],
+    "content": "已完成灌装扣合瓶盖、流水线移动"
+  },
+  {
+    "id": 12,
+    "key": "3f16658bdee67b013ed78df41c68258526cf2857265c2b52b4c268ea02091193",
+    "source": "F:\\codex\\WHFactory\\media\\openings\\开头素材1\\豆包-172223-木桌上的补充剂瓶-去水印版.mp4",
+    "first": 804,
+    "last": 842,
+    "frames": 38,
+    "trim": 1.0,
+    "motion": 1.52,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      720,
+      1280
+    ],
+    "transfer": "",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        17,
+        38
+      ]
+    ],
+    "content": "豆包-172223-木桌上的补充剂瓶-去水印版"
+  },
+  {
+    "id": 13,
+    "key": "5411e667155dccae8eb4f6db5061af24972352039015f4deb17c75c51c6aa0a3",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\开头\\药罐产品短视频制作需求.mp4",
+    "first": 842,
+    "last": 910,
+    "frames": 68,
+    "trim": 0.08,
+    "motion": 2.72,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      720,
+      1280
+    ],
+    "transfer": "",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        18,
+        36
+      ],
+      [
+        19,
+        32
+      ]
+    ],
+    "content": "药罐产品短视频制作需求"
+  }
+]

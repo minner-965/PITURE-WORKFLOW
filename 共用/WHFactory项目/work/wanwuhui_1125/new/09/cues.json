@@ -1,0 +1,135 @@
+[
+  {
+    "id": 0,
+    "text": "“有货。”",
+    "first": 0,
+    "last": 26,
+    "hook": true
+  },
+  {
+    "id": 1,
+    "text": "“好，今晚那场能给我留多少瓶？”",
+    "first": 26,
+    "last": 95,
+    "hook": false
+  },
+  {
+    "id": 2,
+    "text": "你给跨境店排直播",
+    "first": 95,
+    "last": 137,
+    "hook": false
+  },
+  {
+    "id": 3,
+    "text": "光听“有货”还报不了数",
+    "first": 137,
+    "last": 191,
+    "hook": false
+  },
+  {
+    "id": 4,
+    "text": "原料到了，后面还有生产",
+    "first": 191,
+    "last": 242,
+    "hook": false
+  },
+  {
+    "id": 5,
+    "text": "白瓶已经灌满了",
+    "first": 242,
+    "last": 277,
+    "hook": false
+  },
+  {
+    "id": 6,
+    "text": "你那版标签可能还没贴",
+    "first": 277,
+    "last": 327,
+    "hook": false
+  },
+  {
+    "id": 7,
+    "text": "就算成品摆了一排",
+    "first": 327,
+    "last": 359,
+    "hook": false
+  },
+  {
+    "id": 8,
+    "text": "分给你这张单的又有多少？",
+    "first": 359,
+    "last": 423,
+    "hook": false
+  },
+  {
+    "id": 9,
+    "text": "跟万物荟对货",
+    "first": 423,
+    "last": 453,
+    "hook": false
+  },
+  {
+    "id": 10,
+    "text": "你可以直接问一句",
+    "first": 453,
+    "last": 486,
+    "hook": false
+  },
+  {
+    "id": 11,
+    "text": "“按我确认的这版包装",
+    "first": 486,
+    "last": 526,
+    "hook": false
+  },
+  {
+    "id": 12,
+    "text": "到约好的交货日",
+    "first": 526,
+    "last": 555,
+    "hook": false
+  },
+  {
+    "id": 13,
+    "text": "能给我留多少瓶成品？”",
+    "first": 555,
+    "last": 602,
+    "hook": false
+  },
+  {
+    "id": 14,
+    "text": "确认能交的数",
+    "first": 602,
+    "last": 630,
+    "hook": false
+  },
+  {
+    "id": 15,
+    "text": "发给主播上库存",
+    "first": 630,
+    "last": 668,
+    "hook": false
+  },
+  {
+    "id": 16,
+    "text": "还在生产的那部分",
+    "first": 668,
+    "last": 706,
+    "hook": false
+  },
+  {
+    "id": 17,
+    "text": "记在补货表里",
+    "first": 706,
+    "last": 738,
+    "hook": false
+  },
+  {
+    "id": 18,
+    "text": "写上哪天再确认",
+    "first": 738,
+    "last": 784,
+    "hook": false
+  }
+]

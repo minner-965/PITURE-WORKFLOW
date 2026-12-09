@@ -1,0 +1,9 @@
+{
+  "text": "确认能交的数，发给主播上库存。还在生产的那部分，记在补货表里，写上哪天再确认。",
+  "spoken_text": "确认能交的数，发给主播上库存。还在生产的那部分，记在补货表里，写上哪天再确认。",
+  "profile": "5f44ffc0",
+  "name": "真真",
+  "studio": "VoiceStudio",
+  "engine": "cosyvoice-gguf",
+  "seed": 42
+}

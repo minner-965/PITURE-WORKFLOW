@@ -1,0 +1,344 @@
+[
+  {
+    "id": 0,
+    "text": "“有货。”",
+    "first": 0,
+    "last": 26,
+    "hook": true,
+    "box": [
+      203,
+      1213,
+      876,
+      1346
+    ],
+    "nominal_px": 116,
+    "font_px": 133,
+    "ink_width": 673,
+    "width_fraction": 0.6231,
+    "rows": 1
+  },
+  {
+    "id": 1,
+    "text": "“好，今晚那场能给我留多少瓶？”",
+    "first": 26,
+    "last": 95,
+    "hook": false,
+    "box": [
+      67,
+      1473,
+      1012,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 945,
+    "width_fraction": 0.875,
+    "rows": 1
+  },
+  {
+    "id": 2,
+    "text": "你给跨境店排直播",
+    "first": 95,
+    "last": 137,
+    "hook": false,
+    "box": [
+      87,
+      1471,
+      993,
+      1572
+    ],
+    "nominal_px": 93,
+    "font_px": 99,
+    "ink_width": 906,
+    "width_fraction": 0.8389,
+    "rows": 1
+  },
+  {
+    "id": 3,
+    "text": "光听“有货”还报不了数",
+    "first": 137,
+    "last": 191,
+    "hook": false,
+    "box": [
+      67,
+      1473,
+      1012,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 945,
+    "width_fraction": 0.875,
+    "rows": 1
+  },
+  {
+    "id": 4,
+    "text": "原料到了，后面还有生产",
+    "first": 191,
+    "last": 242,
+    "hook": false,
+    "box": [
+      67,
+      1474,
+      1012,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 945,
+    "width_fraction": 0.875,
+    "rows": 1
+  },
+  {
+    "id": 5,
+    "text": "白瓶已经灌满了",
+    "first": 242,
+    "last": 277,
+    "hook": false,
+    "box": [
+      102,
+      1467,
+      977,
+      1575
+    ],
+    "nominal_px": 93,
+    "font_px": 107,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 6,
+    "text": "你那版标签可能还没贴",
+    "first": 277,
+    "last": 327,
+    "hook": false,
+    "box": [
+      67,
+      1474,
+      1012,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 945,
+    "width_fraction": 0.875,
+    "rows": 1
+  },
+  {
+    "id": 7,
+    "text": "就算成品摆了一排",
+    "first": 327,
+    "last": 359,
+    "hook": false,
+    "box": [
+      87,
+      1471,
+      992,
+      1572
+    ],
+    "nominal_px": 93,
+    "font_px": 99,
+    "ink_width": 905,
+    "width_fraction": 0.838,
+    "rows": 1
+  },
+  {
+    "id": 8,
+    "text": "分给你这张单的又有多少？",
+    "first": 359,
+    "last": 423,
+    "hook": false,
+    "box": [
+      67,
+      1473,
+      1012,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 945,
+    "width_fraction": 0.875,
+    "rows": 1
+  },
+  {
+    "id": 9,
+    "text": "跟万物荟对货",
+    "first": 423,
+    "last": 453,
+    "hook": false,
+    "box": [
+      102,
+      1467,
+      977,
+      1575
+    ],
+    "nominal_px": 93,
+    "font_px": 107,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 10,
+    "text": "你可以直接问一句",
+    "first": 453,
+    "last": 486,
+    "hook": false,
+    "box": [
+      89,
+      1471,
+      990,
+      1571
+    ],
+    "nominal_px": 93,
+    "font_px": 99,
+    "ink_width": 901,
+    "width_fraction": 0.8343,
+    "rows": 1
+  },
+  {
+    "id": 11,
+    "text": "“按我确认的这版包装",
+    "first": 486,
+    "last": 526,
+    "hook": false,
+    "box": [
+      90,
+      1474,
+      990,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 900,
+    "width_fraction": 0.8333,
+    "rows": 1
+  },
+  {
+    "id": 12,
+    "text": "到约好的交货日",
+    "first": 526,
+    "last": 555,
+    "hook": false,
+    "box": [
+      102,
+      1467,
+      977,
+      1576
+    ],
+    "nominal_px": 93,
+    "font_px": 107,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 13,
+    "text": "能给我留多少瓶成品？”",
+    "first": 555,
+    "last": 602,
+    "hook": false,
+    "box": [
+      73,
+      1473,
+      1006,
+      1569
+    ],
+    "nominal_px": 93,
+    "font_px": 93,
+    "ink_width": 933,
+    "width_fraction": 0.8639,
+    "rows": 1
+  },
+  {
+    "id": 14,
+    "text": "确认能交的数",
+    "first": 602,
+    "last": 630,
+    "hook": false,
+    "box": [
+      102,
+      1467,
+      977,
+      1576
+    ],
+    "nominal_px": 93,
+    "font_px": 107,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 15,
+    "text": "发给主播上库存",
+    "first": 630,
+    "last": 668,
+    "hook": false,
+    "box": [
+      102,
+      1467,
+      977,
+      1575
+    ],
+    "nominal_px": 93,
+    "font_px": 107,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 16,
+    "text": "还在生产的那部分",
+    "first": 668,
+    "last": 706,
+    "hook": false,
+    "box": [
+      87,
+      1471,
+      993,
+      1572
+    ],
+    "nominal_px": 93,
+    "font_px": 99,
+    "ink_width": 906,
+    "width_fraction": 0.8389,
+    "rows": 1
+  },
+  {
+    "id": 17,
+    "text": "记在补货表里",
+    "first": 706,
+    "last": 738,
+    "hook": false,
+    "box": [
+      102,
+      1467,
+      977,
+      1576
+    ],
+    "nominal_px": 93,
+    "font_px": 107,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  },
+  {
+    "id": 18,
+    "text": "写上哪天再确认",
+    "first": 738,
+    "last": 784,
+    "hook": false,
+    "box": [
+      102,
+      1467,
+      977,
+      1576
+    ],
+    "nominal_px": 93,
+    "font_px": 107,
+    "ink_width": 875,
+    "width_fraction": 0.8102,
+    "rows": 1
+  }
+]

@@ -1,0 +1,438 @@
+[
+  {
+    "id": 0,
+    "key": "vertical:32",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟素材库\\工厂竖屏素材\\26.11.2\\祛湿黑瓶理瓶生产线（竖屏）.mp4",
+    "frames": 94,
+    "first": 0,
+    "last": 94,
+    "trim": 1.9,
+    "motion": 3.76,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "transfer": "arib-std-b67",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1,
+    "cards": [
+      [
+        0,
+        94
+      ]
+    ]
+  },
+  {
+    "id": 1,
+    "key": "factory:34",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟素材库\\10.12工厂视频素材\\2026-10-08 171302.mov",
+    "frames": 110,
+    "first": 94,
+    "last": 204,
+    "trim": 6.3,
+    "motion": 4.4,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1728,
+      3072
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.55,
+    "fy": 0.53,
+    "zoom": 1,
+    "cards": [
+      [
+        1,
+        64
+      ],
+      [
+        2,
+        46
+      ]
+    ]
+  },
+  {
+    "id": 2,
+    "key": "vertical:25",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟素材库\\工厂竖屏素材\\26.10.30\\磨砂玻璃瓶成品3.mp4",
+    "frames": 48,
+    "first": 204,
+    "last": 252,
+    "trim": 0.3,
+    "motion": 1.92,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      496,
+      864
+    ],
+    "transfer": "",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.45,
+    "zoom": 1,
+    "cards": [
+      [
+        3,
+        48
+      ]
+    ]
+  },
+  {
+    "id": 3,
+    "key": "factory:31",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟素材库\\10.12工厂视频素材\\2026-10-08 171210.mov",
+    "frames": 85,
+    "first": 252,
+    "last": 337,
+    "trim": 0.75,
+    "motion": 3.4,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1728,
+      3072
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.52,
+    "fy": 0.5,
+    "zoom": 1.06,
+    "cards": [
+      [
+        4,
+        85
+      ]
+    ]
+  },
+  {
+    "id": 4,
+    "key": "factory:55",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟素材库\\10.12工厂视频素材\\2026-10-09 163538.mov",
+    "frames": 72,
+    "first": 337,
+    "last": 409,
+    "trim": 2.7,
+    "motion": 2.88,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1728,
+      3072
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1,
+    "cards": [
+      [
+        5,
+        30
+      ],
+      [
+        6,
+        42
+      ]
+    ]
+  },
+  {
+    "id": 5,
+    "key": "fddf237c902c",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\开头\\药罐产品短视频制作需求.mp4",
+    "frames": 119,
+    "first": 409,
+    "last": 528,
+    "trim": 0.16,
+    "motion": 4.76,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      720,
+      1280
+    ],
+    "transfer": "",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1,
+    "cards": [
+      [
+        7,
+        41
+      ],
+      [
+        8,
+        78
+      ]
+    ]
+  },
+  {
+    "id": 6,
+    "key": "factory:32",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟素材库\\10.12工厂视频素材\\2026-10-08 171228.mov",
+    "frames": 49,
+    "first": 528,
+    "last": 577,
+    "trim": 0.8,
+    "motion": 1.96,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1728,
+      3072
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.52,
+    "zoom": 1.05,
+    "cards": [
+      [
+        9,
+        49
+      ]
+    ]
+  },
+  {
+    "id": 7,
+    "key": "factory:3",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟素材库\\10.12工厂视频素材\\2026-10-08 104408.mov",
+    "frames": 47,
+    "first": 577,
+    "last": 624,
+    "trim": 6.5,
+    "motion": 1.88,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.52,
+    "fy": 0.48,
+    "zoom": 1.04,
+    "cards": [
+      [
+        10,
+        47
+      ]
+    ]
+  },
+  {
+    "id": 8,
+    "key": "factory:62",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟素材库\\10.12工厂视频素材\\2026-10-09 203023.mov",
+    "frames": 82,
+    "first": 624,
+    "last": 706,
+    "trim": 1.35,
+    "motion": 3.28,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1088,
+      1920
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.48,
+    "fy": 0.51,
+    "zoom": 1.04,
+    "cards": [
+      [
+        11,
+        82
+      ]
+    ]
+  },
+  {
+    "id": 9,
+    "key": "expo:10",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟素材库\\北京展会10.21\\2026-10-21 092348.mp4",
+    "frames": 84,
+    "first": 706,
+    "last": 790,
+    "trim": 3.6,
+    "motion": 3.36,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1728,
+      3072
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.48,
+    "zoom": 1,
+    "cards": [
+      [
+        12,
+        36
+      ],
+      [
+        13,
+        48
+      ]
+    ]
+  },
+  {
+    "id": 10,
+    "key": "horiz:23",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟素材库\\横屏剪辑素材\\26.11.2\\祛湿黑瓶贴瓶标（横屏）.mp4",
+    "frames": 59,
+    "first": 790,
+    "last": 849,
+    "trim": 3.8,
+    "motion": 2.36,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1920,
+      1080
+    ],
+    "transfer": "arib-std-b67",
+    "mode": "fill",
+    "fx": 0.52,
+    "fy": 0.53,
+    "zoom": 1,
+    "cards": [
+      [
+        14,
+        59
+      ]
+    ]
+  },
+  {
+    "id": 11,
+    "key": "factory:30",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟素材库\\10.12工厂视频素材\\2026-10-08 170820.mov",
+    "frames": 57,
+    "first": 849,
+    "last": 906,
+    "trim": 0.3,
+    "motion": 2.28,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1728,
+      3072
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.49,
+    "fy": 0.51,
+    "zoom": 1,
+    "cards": [
+      [
+        15,
+        57
+      ]
+    ]
+  },
+  {
+    "id": 12,
+    "key": "factory:37",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟素材库\\10.12工厂视频素材\\2026-10-08 173819.mov",
+    "frames": 50,
+    "first": 906,
+    "last": 956,
+    "trim": 0.2,
+    "motion": 2.0,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.55,
+    "fy": 0.6,
+    "zoom": 1.14,
+    "cards": [
+      [
+        16,
+        50
+      ]
+    ]
+  },
+  {
+    "id": 13,
+    "key": "factory:4",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟素材库\\10.12工厂视频素材\\2026-10-08 115634.mov",
+    "frames": 68,
+    "first": 956,
+    "last": 1024,
+    "trim": 0.05,
+    "motion": 2.72,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      974,
+      1732
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.53,
+    "zoom": 1,
+    "cards": [
+      [
+        17,
+        68
+      ]
+    ]
+  },
+  {
+    "id": 14,
+    "key": "factory:35",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟素材库\\10.12工厂视频素材\\2026-10-08 171330.mov",
+    "frames": 126,
+    "first": 1024,
+    "last": 1150,
+    "trim": 3.4,
+    "motion": 5.04,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1728,
+      3072
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.53,
+    "fy": 0.53,
+    "zoom": 1,
+    "cards": [
+      [
+        18,
+        126
+      ]
+    ]
+  }
+]

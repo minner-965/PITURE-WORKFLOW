@@ -1,0 +1,153 @@
+{
+  "studio": "VoiceStudio",
+  "profile": "5f44ffc0",
+  "name": "真真",
+  "engine": "cosyvoice-gguf",
+  "model": "CosyVoice3-2512_Q8_0",
+  "reference_sha256": "f2dabdcb3a7bf42b4fa1598f61b204c2f988b3184136c8f8de6e39a13c63e31f",
+  "original_speed": 1,
+  "sample_rate": 24000,
+  "sha256": "5b4bf85a676949cbfc981ac17bdc9cc7487d24d1df777aee7cafb99ae7172610",
+  "seconds": 42.7962,
+  "script": "都写五百毫克，怎么差了一半？你给跨境店选蓝莓粉胶囊，两家都报六十粒一瓶，蓝莓粉那一栏也都写着五百毫克。往旁边看两个字，一家写“每粒”，另一家写“每份”。再往下看，两粒才算一份。算到一粒，后一家放的蓝莓粉就只有二百五十毫克。在万物荟谈打样，我会跟你先定每粒要放多少。下次询价，你可以直接说，“每粒蓝莓粉五百毫克，六十粒装一瓶，按这个报。”同一句话发给两家，这回再比一瓶差多少钱。",
+  "parts": [
+    {
+      "file": "takes\\part1-42.wav",
+      "sha256": "998ba86eaa23bc1b76b1942ad47f487a25317e9d275eedeafd8759c680e02882",
+      "seed": 42,
+      "first_sample": 0,
+      "last_sample": 65604,
+      "trim": [
+        0,
+        65604
+      ],
+      "script": "都写五百毫克，怎么差了一半？",
+      "readback": {
+        "score": 1.0,
+        "differences": [],
+        "heard": "都写五百毫克怎么差了一半"
+      }
+    },
+    {
+      "file": "takes\\part2-42.wav",
+      "sha256": "8987fb377a52d29cf7c8ec9a83d22a16a7d2a65f66230035ba311f36a2c3eaf1",
+      "seed": 42,
+      "first_sample": 70404,
+      "last_sample": 258886,
+      "trim": [
+        0,
+        188482
+      ],
+      "script": "你给跨境店选蓝莓粉胶囊，两家都报六十粒一瓶，蓝莓粉那一栏也都写着五百毫克。",
+      "readback": {
+        "score": 1.0,
+        "differences": [],
+        "heard": "你给跨境店选蓝莓粉胶囊两家都报六十粒一瓶蓝莓粉那一栏也都写着五百毫克"
+      }
+    },
+    {
+      "file": "takes\\part3-42.wav",
+      "sha256": "97355b4a482d760f7e3c3661ad675d720b1440c2f644ab03463d9a039ad2c89e",
+      "seed": 42,
+      "first_sample": 263686,
+      "last_sample": 470297,
+      "trim": [
+        0,
+        206611
+      ],
+      "script": "往旁边看两个字，一家写“每粒”，另一家写“每份”。再往下看，两粒才算一份。",
+      "readback": {
+        "score": 0.96552,
+        "differences": [
+          [
+            "",
+            "儿"
+          ],
+          [
+            "",
+            "儿"
+          ]
+        ],
+        "heard": "往旁边看两个字一家写美丽另一家写每份儿再往下看两粒才算一份儿"
+      }
+    },
+    {
+      "file": "takes\\part4-5631.wav",
+      "sha256": "9a563c9de619d92177b27d70e31cc5deb57e0a8e6fa247cde0fd430995a0b5ee",
+      "seed": 5631,
+      "first_sample": 475097,
+      "last_sample": 589266,
+      "trim": [
+        0,
+        114169
+      ],
+      "script": "算到一粒，后一家放的蓝莓粉就只有二百五十毫克。",
+      "readback": {
+        "score": 1.0,
+        "differences": [],
+        "heard": "算到一粒后一家放的蓝莓粉就只有二百五十毫克"
+      }
+    },
+    {
+      "file": "takes\\part5-42.wav",
+      "sha256": "a566fed5c3492667602b68d8d5f72d2ca45d452b0d1374cdd83f0830c5668485",
+      "seed": 42,
+      "first_sample": 594066,
+      "last_sample": 710617,
+      "trim": [
+        0,
+        116551
+      ],
+      "script": "在万物荟谈打样，我会跟你先定每粒要放多少。",
+      "readback": {
+        "score": 1.0,
+        "differences": [],
+        "heard": "在万物会谈打样我会跟你先定美丽要放多少"
+      }
+    },
+    {
+      "file": "takes\\part6-42.wav",
+      "sha256": "2bb4e018af1f99600ba5da2b6382a383aad6a30d4bbf055d3e84e3f4dc7b9c66",
+      "seed": 42,
+      "first_sample": 715417,
+      "last_sample": 915268,
+      "trim": [
+        0,
+        199851
+      ],
+      "script": "下次询价，你可以直接说，“每粒蓝莓粉五百毫克，六十粒装一瓶，按这个报。”",
+      "readback": {
+        "score": 1.0,
+        "differences": [],
+        "heard": "下次询价你可以直接说美粒蓝莓粉五百毫克六十粒装一瓶按这个报"
+      }
+    },
+    {
+      "file": "takes\\part7-42.wav",
+      "sha256": "f94d79a3d15800fede28ef68277fa852964d9c4805f55071d4e2c00bad27954d",
+      "seed": 42,
+      "first_sample": 920068,
+      "last_sample": 1027108,
+      "trim": [
+        0,
+        107040
+      ],
+      "script": "同一句话发给两家，这回再比一瓶差多少钱。",
+      "readback": {
+        "score": 1.0,
+        "differences": [],
+        "heard": "同一句话发给两家这回再比一瓶差多少钱"
+      }
+    }
+  ],
+  "readback": {
+    "score": 0.99379,
+    "differences": [
+      [
+        "定",
+        "进"
+      ]
+    ],
+    "heard": "都写五百毫克怎么差了一半你给跨境店选蓝莓粉胶囊两家都报六十粒一瓶蓝莓粉那一栏也都写着五百毫克往旁边看两个字一家写每粒另一家写每份再往下看两粒才算一份算到一粒后一家放的蓝莓粉就只有二百五十毫克在万物会谈打样我会跟你先进每粒要放多少下次询价你可以直接说每粒蓝莓粉五百毫克六十粒装一瓶按这个报同一句话发给两家这回再比一瓶差多少钱"
+  }
+}

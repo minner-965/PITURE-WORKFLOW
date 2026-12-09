@@ -1,0 +1,42 @@
+[
+  {
+    "file": "p0b.wav",
+    "profile": "ce105936",
+    "reference": "首单就得压几千瓶吗？先问工厂一句，你说的起订量，指装好的成品，还是印着我品牌名的彩盒？",
+    "heard": "首单就得压几千瓶嘛先问工厂一句你说的起订量只装好的成品还是印着我品牌名的彩盒",
+    "phonetic_score": 1.0,
+    "differences": []
+  },
+  {
+    "file": "p1.wav",
+    "profile": "ce105936",
+    "reference": "比如你的跨境店想先试三百瓶，一瓶配一个盒，这次只用得上三百个。",
+    "heard": "比如你的跨境电想先是三百瓶一瓶配一个盒这次只用得上三百个",
+    "phonetic_score": 1.0,
+    "differences": []
+  },
+  {
+    "file": "p2.wav",
+    "profile": "ce105936",
+    "reference": "要是彩盒得多印，可能货已经卖完了，钱还压在一摞空盒子上。",
+    "heard": "要是彩喝得多印可能货已经卖完了钱还压在一摞空盒子上",
+    "phonetic_score": 1.0,
+    "differences": []
+  },
+  {
+    "file": "p3.wav",
+    "profile": "ce105936",
+    "reference": "在万物荟聊首单，我会跟你分开核，成品最少做多少瓶，彩盒最少印多少个。",
+    "heard": "在万物汇撩首单我会跟你分开合成品最少做多少瓶彩盒最少印多少个",
+    "phonetic_score": 1.0,
+    "differences": []
+  },
+  {
+    "file": "p4.wav",
+    "profile": "ce105936",
+    "reference": "多出来的盒子要花多少钱，下次补货还能不能用？两笔账算完，再定第一批做多少。",
+    "heard": "多出来的盒子要花多少钱下次补货还能不能用两笔账算完再定第一批做多少",
+    "phonetic_score": 1.0,
+    "differences": []
+  }
+]

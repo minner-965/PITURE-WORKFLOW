@@ -1,0 +1,510 @@
+[
+  {
+    "id": 0,
+    "key": "23dada12d762c2e8987db2a6365e145375c251e31dcca2b4a254407832790924",
+    "source": "F:\\codex\\WHFactory\\media\\openings\\开头素材1\\豆包-170457-红色背景手持补充剂瓶-去水印版.mp4",
+    "first": 0,
+    "last": 83,
+    "frames": 83,
+    "trim": 0.55,
+    "motion": 3.32,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      720,
+      1280
+    ],
+    "transfer": "",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        0,
+        83
+      ]
+    ],
+    "content": "豆包-170457-红色背景手持补充剂瓶-去水印版"
+  },
+  {
+    "id": 1,
+    "key": "42d18283bedc1d114ea62e9198511812c3e0998697e65f19513d8d3714aa3b57",
+    "source": "F:\\codex\\WHFactory\\media\\openings\\开头素材1\\豆包-162538-窗边三瓶补充剂-去水印版.mp4",
+    "first": 83,
+    "last": 139,
+    "frames": 56,
+    "trim": 0.58,
+    "motion": 2.24,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      720,
+      1280
+    ],
+    "transfer": "",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        1,
+        56
+      ]
+    ],
+    "content": "豆包-162538-窗边三瓶补充剂-去水印版"
+  },
+  {
+    "id": 2,
+    "key": "41567ee6f7b670335addd65fb6fa7f7fc4109d8e4fd11bb010d3a7eed472548d",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\开头\\药罐产品短视频制作需求 (2).mp4",
+    "first": 139,
+    "last": 189,
+    "frames": 50,
+    "trim": 1.05,
+    "motion": 2.0,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      720,
+      1280
+    ],
+    "transfer": "",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        2,
+        50
+      ]
+    ],
+    "content": "药罐产品短视频制作需求 (2)"
+  },
+  {
+    "id": 3,
+    "key": "cf60b3d052e6b1800c0ac12f46aeb4fd1599170f67627b86b777bfb19f1eee4b",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\横屏剪辑素材\\26.10.30\\2026-10-08 140030.mov",
+    "first": 189,
+    "last": 235,
+    "frames": 46,
+    "trim": 4.4,
+    "motion": 1.84,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1920,
+      1080
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.48,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        3,
+        46
+      ]
+    ],
+    "content": "2026-10-08 140030"
+  },
+  {
+    "id": 4,
+    "key": "41bcd3c561daa0430ff74faab20ad7d01bfd79083be46c71c00eb2a8f56f499e",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\横屏剪辑素材\\26.10.30\\2026-10-08 170124.mp4",
+    "first": 235,
+    "last": 305,
+    "frames": 70,
+    "trim": 9.8,
+    "motion": 2.8,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      3840,
+      2160
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.58,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        4,
+        70
+      ]
+    ],
+    "content": "2026-10-08 170124"
+  },
+  {
+    "id": 5,
+    "key": "45b8edb0664bd1ae5ad79b13c0f987bb0c159a4a7070b3871e001fb8ae02909a",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\开头\\药罐产品短视频制作需求 (7).mp4",
+    "first": 305,
+    "last": 380,
+    "frames": 75,
+    "trim": 0.7,
+    "motion": 3.0,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      720,
+      1280
+    ],
+    "transfer": "",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        5,
+        75
+      ]
+    ],
+    "content": "药罐产品短视频制作需求 (7)"
+  },
+  {
+    "id": 6,
+    "key": "c469a17ed2ef5ad42e22c592c8688c99bdfbc461b8769a7051a6273177343cb5",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\开头\\药罐产品短视频制作需求 (8).mp4",
+    "first": 380,
+    "last": 420,
+    "frames": 40,
+    "trim": 0.65,
+    "motion": 1.6,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      720,
+      1280
+    ],
+    "transfer": "",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        6,
+        40
+      ]
+    ],
+    "content": "药罐产品短视频制作需求 (8)"
+  },
+  {
+    "id": 7,
+    "key": "566e747886e8d411a0036feea8322527123cf25b3ba00f973b1d5e73accaa910",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\横屏剪辑素材\\26.11.2\\祛湿黑瓶贴瓶标（横屏）.mp4",
+    "first": 420,
+    "last": 486,
+    "frames": 66,
+    "trim": 8.2,
+    "motion": 2.64,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1920,
+      1080
+    ],
+    "transfer": "arib-std-b67",
+    "mode": "fill",
+    "fx": 0.64,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        7,
+        66
+      ]
+    ],
+    "content": "祛湿黑瓶贴瓶标（横屏）",
+    "hlg_highlight_peak": 40
+  },
+  {
+    "id": 8,
+    "key": "46f0adbeae64ff268928f1722c7e9a2afdd3d7d7bb207508454122584aecb238",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\开头\\药罐产品短视频制作需求 (6).mp4",
+    "first": 486,
+    "last": 536,
+    "frames": 50,
+    "trim": 0.8,
+    "motion": 2.0,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      720,
+      1280
+    ],
+    "transfer": "",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        8,
+        50
+      ]
+    ],
+    "content": "药罐产品短视频制作需求 (6)"
+  },
+  {
+    "id": 9,
+    "key": "09b9d0cf4c3a4223af0216ae94b00a9fdd03870f40845859d6ae70fbc5bc25fa",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.10.30\\添加原材料.mp4",
+    "first": 536,
+    "last": 581,
+    "frames": 45,
+    "trim": 0.3,
+    "motion": 1.8,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1728,
+      3072
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        9,
+        45
+      ]
+    ],
+    "content": "添加原材料"
+  },
+  {
+    "id": 10,
+    "key": "7f83f72a5c87ce65f1acf7bc56474092b97747e6e68080cc7b4d4ec77805bb57",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\横屏剪辑素材\\26.10.30\\2026-10-08 164444.mp4",
+    "first": 581,
+    "last": 668,
+    "frames": 87,
+    "trim": 7.1,
+    "motion": 3.48,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      3840,
+      2160
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        10,
+        45
+      ],
+      [
+        11,
+        42
+      ]
+    ],
+    "content": "2026-10-08 164444"
+  },
+  {
+    "id": 11,
+    "key": "1d055abc83df8031847144a9c6f77b7a03a192903797d9655eccc473bf5cb9fd",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\横屏剪辑素材\\26.10.30\\2026-10-08 164932.mp4",
+    "first": 668,
+    "last": 709,
+    "frames": 41,
+    "trim": 4.0,
+    "motion": 1.64,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      3840,
+      2160
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.6,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        12,
+        41
+      ]
+    ],
+    "content": "2026-10-08 164932"
+  },
+  {
+    "id": 12,
+    "key": "8402e512beebe3427ed930ef7b3c2d7453356f0d7792702bc4583167f0af5e78",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.10.30\\混料.mp4",
+    "first": 709,
+    "last": 780,
+    "frames": 71,
+    "trim": 3.2,
+    "motion": 2.84,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      846,
+      1502
+    ],
+    "transfer": "arib-std-b67",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        13,
+        71
+      ]
+    ],
+    "content": "混料",
+    "hlg_highlight_peak": 40
+  },
+  {
+    "id": 13,
+    "key": "9c72fbaf2bea729433e9976541b7fb03a7bee26a47bb8714273fa1da4940c619",
+    "source": "F:\\codex\\WHFactory\\media\\openings\\开头素材1\\阳光下的棕色补充剂瓶-去水印版.mp4",
+    "first": 780,
+    "last": 866,
+    "frames": 86,
+    "trim": 0.4,
+    "motion": 3.44,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      720,
+      1280
+    ],
+    "transfer": "",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        14,
+        34
+      ],
+      [
+        15,
+        52
+      ]
+    ],
+    "content": "阳光下的棕色补充剂瓶-去水印版"
+  },
+  {
+    "id": 14,
+    "key": "0eb7f521e48cf674480639e27155f303e7d42096ba598cab4382c6d0e15f02fd",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\横屏剪辑素材\\26.10.30\\2026-10-08 170546_20261030_172050.mp4",
+    "first": 866,
+    "last": 951,
+    "frames": 85,
+    "trim": 15.1,
+    "motion": 3.4,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      3840,
+      2160
+    ],
+    "transfer": "bt709",
+    "mode": "fill",
+    "fx": 0.48,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        16,
+        36
+      ],
+      [
+        17,
+        49
+      ]
+    ],
+    "content": "2026-10-08 170546_20261030_172050"
+  },
+  {
+    "id": 15,
+    "key": "abd86f774f36454b903f7b0f50ff2a92e4774f5158b6bd649bc6dc036a4b48ae",
+    "source": "F:\\codex\\WHFactory\\media\\openings\\开头素材1\\豆包-171659-橙色背景举起白色补充剂瓶-去水印版.mp4",
+    "first": 951,
+    "last": 1014,
+    "frames": 63,
+    "trim": 0.8,
+    "motion": 2.52,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      720,
+      1280
+    ],
+    "transfer": "",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        18,
+        63
+      ]
+    ],
+    "content": "豆包-171659-橙色背景举起白色补充剂瓶-去水印版"
+  },
+  {
+    "id": 16,
+    "key": "9caae44f3b50e47c2f537ead1d34c8a6a0058b8316d73a210bcf8194500a75b0",
+    "source": "F:\\codex\\WHFactory\\media\\shared\\素材库\\万物荟工厂\\工厂竖屏素材\\26.10.30\\清洁机器.mp4",
+    "first": 1014,
+    "last": 1126,
+    "frames": 112,
+    "trim": 1.1,
+    "motion": 4.48,
+    "stretch": 1.0,
+    "area": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "transfer": "arib-std-b67",
+    "mode": "fill",
+    "fx": 0.5,
+    "fy": 0.5,
+    "zoom": 1.0,
+    "cards": [
+      [
+        19,
+        112
+      ]
+    ],
+    "content": "清洁机器",
+    "hlg_highlight_peak": 40
+  }
+]

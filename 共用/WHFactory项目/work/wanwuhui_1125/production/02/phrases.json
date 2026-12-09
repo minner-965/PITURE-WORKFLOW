@@ -1,0 +1,128 @@
+[
+  {
+    "text": "明明从香港发货",
+    "first": 0,
+    "hook": true,
+    "onset": 0.44,
+    "last": 46
+  },
+  {
+    "text": "产地还得再问",
+    "first": 46,
+    "hook": true,
+    "onset": 1.88,
+    "last": 94
+  },
+  {
+    "text": "你给跨境店上新，顾客问",
+    "first": 94,
+    "hook": false,
+    "onset": 3.948,
+    "last": 158
+  },
+  {
+    "text": "这瓶东西在哪儿生产",
+    "first": 158,
+    "hook": false,
+    "onset": 6.384,
+    "last": 212
+  },
+  {
+    "text": "快递面单摊开，上面写的是",
+    "first": 212,
+    "hook": false,
+    "onset": 8.543,
+    "last": 273
+  },
+  {
+    "text": "香港仓库的地址",
+    "first": 273,
+    "hook": false,
+    "onset": 10.983,
+    "last": 349
+  },
+  {
+    "text": "三句话就能问明白",
+    "first": 349,
+    "hook": false,
+    "onset": 14.011,
+    "last": 423
+  },
+  {
+    "text": "谁发货？看面单",
+    "first": 423,
+    "hook": false,
+    "onset": 17.821,
+    "last": 520
+  },
+  {
+    "text": "谁生产？问清厂名",
+    "first": 520,
+    "hook": false,
+    "onset": 20.854,
+    "last": 588
+  },
+  {
+    "text": "和生产地址",
+    "first": 588,
+    "hook": false,
+    "onset": 23.588,
+    "last": 682
+  },
+  {
+    "text": "有什么能说明是港产？",
+    "first": 682,
+    "hook": false,
+    "onset": 27.809,
+    "last": 758
+  },
+  {
+    "text": "看这批货对应的产地文件",
+    "first": 758,
+    "hook": false,
+    "onset": 30.732,
+    "last": 840
+  },
+  {
+    "text": "我们万物荟做香港生产",
+    "first": 840,
+    "hook": false,
+    "onset": 33.658,
+    "last": 888
+  },
+  {
+    "text": "发往内地的订单",
+    "first": 888,
+    "hook": false,
+    "onset": 35.578,
+    "last": 922
+  },
+  {
+    "text": "会跟进香港产地来源证",
+    "first": 922,
+    "hook": false,
+    "onset": 37.045,
+    "last": 996
+  },
+  {
+    "text": "拿到证，把货物描述",
+    "first": 996,
+    "hook": false,
+    "onset": 40.18,
+    "last": 1048
+  },
+  {
+    "text": "跟你订的那款对一遍",
+    "first": 1048,
+    "hook": false,
+    "onset": 41.98,
+    "last": 1092
+  },
+  {
+    "text": "再给商品页填产地",
+    "first": 1092,
+    "hook": false,
+    "onset": 43.82,
+    "last": 1175
+  }
+]

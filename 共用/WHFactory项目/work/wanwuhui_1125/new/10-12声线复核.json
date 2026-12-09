@@ -1,0 +1,76 @@
+{
+  "reference": {
+    "median_f0_band_hz": [
+      221.5,
+      271.5,
+      385.5
+    ],
+    "mean_heldout_cosine": 0.876
+  },
+  "readings": {
+    "work/wanwuhui_1125/new/08/narration.wav": {
+      "mean_heldout_cosine": 0.761,
+      "heldout_cosines": [
+        0.761,
+        0.767,
+        0.8,
+        0.706,
+        0.756,
+        0.776
+      ],
+      "f0_band_hz": [
+        216,
+        296,
+        400
+      ]
+    },
+    "work/wanwuhui_1125/new/10/narration.wav": {
+      "mean_heldout_cosine": 0.775,
+      "heldout_cosines": [
+        0.762,
+        0.772,
+        0.821,
+        0.728,
+        0.774,
+        0.793
+      ],
+      "f0_band_hz": [
+        219,
+        276,
+        390
+      ]
+    },
+    "work/wanwuhui_1125/new/11/narration.wav": {
+      "mean_heldout_cosine": 0.765,
+      "heldout_cosines": [
+        0.763,
+        0.768,
+        0.808,
+        0.7,
+        0.772,
+        0.777
+      ],
+      "f0_band_hz": [
+        224,
+        296,
+        390
+      ]
+    },
+    "work/wanwuhui_1125/new/12/narration.wav": {
+      "mean_heldout_cosine": 0.777,
+      "heldout_cosines": [
+        0.769,
+        0.779,
+        0.82,
+        0.724,
+        0.772,
+        0.797
+      ],
+      "f0_band_hz": [
+        213,
+        296,
+        390
+      ]
+    }
+  }
+}
