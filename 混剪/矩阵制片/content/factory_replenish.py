@@ -1,8 +1,8 @@
 """Search, download and visually vet real food-production footage for the factory library."""
 from runtime_paths import path as runtime_path
-import importlib.util, json, math, os, re, shutil, sqlite3, subprocess, sys, time, uuid
+import importlib.util, json, math, os, re, shutil, sqlite3, subprocess, sys, threading, time, uuid
 from contextlib import ExitStack, contextmanager
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from store import ROOT, DATA, BIN, connect, settings, sha
 from downloads import fetch, profile
@@ -603,7 +603,15 @@ def _replenish_batch(*, keywords=(), links=(), job_id=None, keyword_document=Fal
                  'verification_required':False, 'runs':[{'keyword':w,'searched':False,'candidates':[],'results':[]} for w in all_words]}
         if found_links:
             state['runs'].append({'keyword':'指定链接','searched':True,'candidates':[{'url':u,'id':'','desc':''} for u in found_links], 'results':[]})
-    def save(): atomic(path, json.dumps(state, ensure_ascii=False, indent=2))
+    guard = threading.RLock()  # state and checkpoint: searching, downloading and worker threads share them
+    def save():
+        with guard:
+            for attempt in range(5):
+                try: text = json.dumps(state, ensure_ascii=False, indent=2); break
+                except RuntimeError:  # the search thread changed the state mid-dump; take it again
+                    if attempt == 4: raise
+                    time.sleep(.05)
+            atomic(path, text)
     def result(): return {**state, 'checkpoint':str(path)}
     save()
     if state['phase'] == 'completed': return result()
@@ -613,64 +621,6 @@ def _replenish_batch(*, keywords=(), links=(), job_id=None, keyword_document=Fal
     db = connect()
     try:
         state['phase']='searching'
-        save()
-        search_module=importlib.util.spec_from_file_location('mixcut_search_batch',PROTOTYPES/'search_batch.py')
-        search_batch=importlib.util.module_from_spec(search_module)
-        search_module.loader.exec_module(search_batch)
-        if not str(job_id).startswith('render-'):
-            # Per typed keyword (user rules, 2026-12-09): one level of Douyin 「大家都在搜」 words, then every
-            # typed and related word split into 跨境/进口 + product + factory parts and recombined. Render rounds
-            # stay on their own keywords; added words are never expanded again.
-            def add(seed, words):
-                known = {run['keyword'] for run in state['runs']}
-                state['runs'].extend({'keyword':w,'searched':False,'candidates':[],'results':[],'related_from':seed['keyword']}
-                                     for w in dict.fromkeys(words) if w not in known)
-            # Added words still waiting for their search are re-checked against the current word gate.
-            state['runs'] = [run for run in state['runs'] if not run.get('related_from') or run['searched']
-                             or search_word_allowed(run['keyword'])]
-            for seed in [run for run in state['runs'] if run['keyword'] != '指定链接' and not run.get('related_from')]:
-                if not seed.get('variants_checked'):
-                    add(seed, keyword_variants(seed['keyword']))
-                    seed['variants_checked'] = True; save()
-                if seed.get('related_checked') or search_paused(): continue
-                if on_progress: on_progress('读取抖音相关搜索：'+seed['keyword'])
-                try:
-                    found = related_keywords(seed['keyword'], {run['keyword'] for run in state['runs']})
-                except (OSError, subprocess.TimeoutExpired) as exc:
-                    seed['related_error'] = '相关搜索暂不可读：'+type(exc).__name__; save(); continue
-                except MaterialChallenge as exc:
-                    seed['related_error'] = str(exc); save(); continue
-                except ValueError as exc:
-                    seed['related_error'] = str(exc); save(); continue
-                seed.pop('related_error', None)
-                seed['related_checked'] = True
-                seed['related'] = found
-                add(seed, [v for w in found for v in [w, *keyword_variants(w)]])
-                save()
-        runs={run['keyword']:run for run in state['runs'] if not run['searched']}
-        def search_word(word):
-            if on_progress: on_progress('搜索抖音：'+word)
-            return search_material(word,'抖音',limit=None)
-        for word,response in search_batch.pending_results(runs,lambda word: None if search_paused() else search_word(word)):
-            if response is None: break
-            run=runs[word]
-            if response.get('error') and response.get('items'):
-                # Verification interrupted deep paging: keep the pages already found for this keyword.
-                run.update(candidates=list(response['items']), found=len(response['items']), searched=True, partial=True)
-            if response.get('error'):
-                pending = [x for x in verification_status() if x.get('platform') == '抖音']
-                if pending:
-                    state['error'] = response['error']; save(); break
-                # Not a verification (e.g. the search API is throttled): keep this keyword unsearched,
-                # go on with the others, and search it again the next time this batch runs.
-                run['search_error'] = response['error']; save()
-                continue
-            run.pop('search_error', None)
-            run['candidates'] = list(response.get('items') or [])
-            run['found'] = len(response.get('items') or [])
-            run['searched'] = True
-            state.pop('error', None); save()
-        state['phase']='downloading'
         save()
         from factory_product_scope import source_is_only_excluded
         for run in state['runs']:
@@ -682,32 +632,14 @@ def _replenish_batch(*, keywords=(), links=(), job_id=None, keyword_document=Fal
         save()
         prefetched={item['url']:item for run in state['runs'] for item in run.get('prefetched',[])}
         finished={item['url'] for run in state['runs'] for item in run['results']}
-        for run in state['runs']:
-            for candidate in run['candidates']:
-                url=str(candidate.get('url') or '')
-                if not url or url in prefetched or url in finished:
-                    continue
-                title=str(candidate.get('desc') or '')
-                if (str(candidate.get('id') or '') in EXCLUDED_REFERENCE_IDS
-                        or source_is_only_excluded(title) or excluded_factory_media('', source_title=title)):
-                    receipt={'url':url,'downloads':[],'reason':'作品有已登记的排除证据，或标题只指向不支持的产品'}
-                else:
-                    if on_progress: on_progress('下载候选原片：'+url)
-                    downloaded=fetch(db,url,settings(db),None)
-                    receipt={'url':url,'downloads':downloaded}
-                    reference=next((item['id'] for item in downloaded if item.get('id') and
-                                    item.get('status') in ('成功','跳过')),None)
-                    if reference:
-                        receipt['reference']=reference
-                    else:
-                        receipt['reason']=next((item.get('reason') for item in downloaded if item.get('reason')),
-                                               '没有读到可用原片')
-                prefetched[url]=receipt
-                run.setdefault('prefetched',[]).append(receipt)
-                save()
-        state['phase']='processing'
-        save()
         from gpu_slot import GpuBusy, yield_to_gpu_jobs
+        from concurrent.futures import ThreadPoolExecutor
+        workers = max(1, int(os.environ.get('MIXCUT_REPLENISH_WORKERS') or 4))
+        # One vision server for the whole batch (2026-12-09): it stays loaded between works and serves
+        # the worker threads in parallel slots; per-work model starts and idle GPU time are gone.
+        shared = SharedVision(lambda: Model(cpu_when_busy=True, parallel=workers))
+        def locked_save():
+            with guard: save()
         def process(run, candidate, defer_gpu):
             url = str(candidate.get('url') or '')
             receipt=prefetched.get(url,{})
@@ -715,55 +647,218 @@ def _replenish_batch(*, keywords=(), links=(), job_id=None, keyword_document=Fal
             # single saved candidate; no second platform search is made.
             def candidate_search(keyword, platform):
                 return {'items':[candidate] if platform == '抖音' else [], 'error':None}
-            report = auto_find(db, run['keyword'], .8, search_fn=candidate_search,
-                               model_factory=lambda: Model(cpu_when_busy=True), on_progress=on_progress,
-                               collect_all=True, archive_original=True, downloaded_sources={url:receipt['reference']},
-                               defer_gpu=defer_gpu)
-            purged = purge_unusable_source(db, receipt['reference'], url, report)
-            run['results'].append({'url':url, 'downloads':receipt['downloads'], 'accepted':report['accepted'],
-                                   'rejected':report['rejected'], 'archived':report.get('archived', []), 'report_path':report['report_path'],
-                                   **({'purged':purged} if purged else {})})
-            save()
+            work_db = connect()  # sqlite connections stay on the thread that opened them
+            try:
+                report = auto_find(work_db, run['keyword'], .8, search_fn=candidate_search,
+                                   model_factory=lambda: shared, on_progress=on_progress,
+                                   collect_all=True, archive_original=True, downloaded_sources={url:receipt['reference']},
+                                   defer_gpu=defer_gpu)
+                purged = None if halt.is_set() else purge_unusable_source(work_db, receipt['reference'], url, report)
+            finally:
+                work_db.close()
+            with guard:
+                run['results'].append({'url':url, 'downloads':receipt['downloads'], 'accepted':report['accepted'],
+                                       'rejected':report['rejected'], 'archived':report.get('archived', []), 'report_path':report['report_path'],
+                                       **({'purged':purged} if purged else {})})
+                count_funnel(report)
+                save()
+        # Stage tally for this run (2026-12-09): shots seen, passed the visual judge, registered, and
+        # where the rest were lost. Shots passing the judge with none registered pause the batch.
+        funnel = {'works':0, 'shots':0, 'passed_visual':0, 'registered':0, 'lost_after_visual':{}}
+        state['funnel'] = funnel
+        halt = threading.Event()
+        last_report = [time.monotonic()]
+        def count_funnel(report):
+            accepted = report.get('accepted') or []
+            rejected = [x for x in report.get('rejected') or [] if 'file' in x]
+            funnel['works'] += 1
+            funnel['shots'] += len(accepted) + len(rejected)
+            funnel['registered'] += len(accepted)
+            lost = [x for x in rejected if x.get('reason') not in JUDGE_REASONS]
+            funnel['passed_visual'] += len(accepted) + len(lost)
+            for x in lost:
+                key = str(x.get('reason') or '未说明') + ('：' + str(x.get('detail'))[:60] if x.get('detail') else '')
+                funnel['lost_after_visual'][key] = funnel['lost_after_visual'].get(key, 0) + 1
+            if on_progress and time.monotonic() - last_report[0] >= 600:
+                last_report[0] = time.monotonic()
+                on_progress('漏斗：作品 %(works)d，镜头 %(shots)d，过画面判断 %(passed_visual)d，入库 %(registered)d' % funnel)
+            if funnel['passed_visual'] >= FUNNEL_ALARM and not funnel['registered'] and not halt.is_set():
+                halt.set()
+                worst = sorted(funnel['lost_after_visual'].items(), key=lambda kv: -kv[1])[:3]
+                state['funnel_alarm'] = ('%d 个镜头过了画面判断，入库 0，批次已暂停。卡在：' % funnel['passed_visual']
+                                         + '；'.join('%s（%d）' % kv for kv in worst))
+                if on_progress: on_progress('漏斗报警：' + state['funnel_alarm'])
         # Pass 1 runs while other jobs hold the GPU: CPU screening finishes every source it can;
         # a source with a shot that needs GPU text cleanup waits for pass 2 (not saved, so a restart retries it).
+        # Downloads (one at a time, fixed account) run on this thread while the pool processes
+        # what has already arrived (2026-12-09).
         waiting = []
-        for run in state['runs']:
-            for candidate in run['candidates']:
-                url = str(candidate.get('url') or '')
-                if not url or any(x.get('url') == url for x in run['results']): continue
+        scheduled = set()
+        duplicates = []
+        def screen(item):
+            run, candidate = item
+            url = str(candidate.get('url') or '')
+            if halt.is_set(): return  # paused by the funnel alarm; not recorded, so a rerun does it
+            if on_progress: on_progress('处理素材：' + url)
+            try:
+                process(run, candidate, True)
+            except GpuBusy:
+                with guard:
+                    waiting.append((run, candidate))
+                    state['gpu_waiting'] = len(waiting); save()
+                if on_progress: on_progress('等显卡去字：' + url)
+        def ready(run, candidate):
+            """Record a work that needs no processing, or tell the caller to schedule it."""
+            url = str(candidate.get('url') or '')
+            with guard:
+                if not url or any(x.get('url') == url for x in run['results']): return False
+                if url in scheduled:
+                    duplicates.append((run, url)); return False
                 previous=next((x for prior in state['runs'] if prior is not run for x in prior['results'] if x.get('url')==url),None)
                 if previous:
                     run['results'].append({'url':url,'downloads':[],'accepted':[],'rejected':[],
                                            'reused_report':previous.get('report_path'),
                                            'reason':'同一批次已处理此作品'})
                     save()
-                    continue
-                if any(c.get('url') == url for _, c in waiting): continue
-                if on_progress: on_progress('处理素材：' + url)
+                    return False
                 receipt=prefetched.get(url,{})
                 if not receipt.get('reference'):
                     run['results'].append({'url':url,'downloads':receipt.get('downloads',[]),
                                            'accepted':[],'rejected':[],
                                            'reason':receipt.get('reason') or '没有原片供核对'})
                     save()
-                    continue
+                    return False
                 if purged_source(db, receipt['reference']):
                     run['results'].append({'url':url,'downloads':receipt.get('downloads',[]),'accepted':[],'rejected':[],
                                            'reason':'整篇已核过没有可用镜头，原片已删除'})
                     save()
+                    return False
+                scheduled.add(url)
+                return True
+        # Works already downloaded start processing now; searching and downloading continue on this
+        # thread and feed the pool as new works arrive (2026-12-09).
+        futures = []
+        pool = ThreadPoolExecutor(max_workers=workers, thread_name_prefix='replenish')
+        def submit(run, candidate):
+            if ready(run, candidate): futures.append(pool.submit(screen, (run, candidate)))
+        try:
+            for run in list(state['runs']):
+                for candidate in run['candidates']:
+                    if str(candidate.get('url') or '') in prefetched: submit(run, candidate)
+            search_module=importlib.util.spec_from_file_location('mixcut_search_batch',PROTOTYPES/'search_batch.py')
+            search_batch=importlib.util.module_from_spec(search_module)
+            search_module.loader.exec_module(search_batch)
+            if not str(job_id).startswith('render-'):
+                # Per typed keyword (user rules, 2026-12-09): one level of Douyin 「大家都在搜」 words, then every
+                # typed and related word split into 跨境/进口 + product + factory parts and recombined. Render rounds
+                # stay on their own keywords; added words are never expanded again.
+                def add(seed, words):
+                    known = {run['keyword'] for run in state['runs']}
+                    state['runs'].extend({'keyword':w,'searched':False,'candidates':[],'results':[],'related_from':seed['keyword']}
+                                         for w in dict.fromkeys(words) if w not in known)
+                # Added words still waiting for their search are re-checked against the current word gate.
+                state['runs'] = [run for run in state['runs'] if not run.get('related_from') or run['searched']
+                                 or search_word_allowed(run['keyword'])]
+                for seed in [run for run in state['runs'] if run['keyword'] != '指定链接' and not run.get('related_from')]:
+                    if not seed.get('variants_checked'):
+                        add(seed, keyword_variants(seed['keyword']))
+                        seed['variants_checked'] = True; save()
+                    if seed.get('related_checked') or search_paused(): continue
+                    if on_progress: on_progress('读取抖音相关搜索：'+seed['keyword'])
+                    try:
+                        found = related_keywords(seed['keyword'], {run['keyword'] for run in state['runs']})
+                    except (OSError, subprocess.TimeoutExpired) as exc:
+                        seed['related_error'] = '相关搜索暂不可读：'+type(exc).__name__; save(); continue
+                    except MaterialChallenge as exc:
+                        seed['related_error'] = str(exc); save(); continue
+                    except ValueError as exc:
+                        seed['related_error'] = str(exc); save(); continue
+                    seed.pop('related_error', None)
+                    seed['related_checked'] = True
+                    seed['related'] = found
+                    add(seed, [v for w in found for v in [w, *keyword_variants(w)]])
+                    save()
+            runs={run['keyword']:run for run in state['runs'] if not run['searched']}
+            def search_word(word):
+                if on_progress: on_progress('搜索抖音：'+word)
+                return search_material(word,'抖音',limit=None)
+            for word,response in search_batch.pending_results(runs,lambda word: None if search_paused() else search_word(word)):
+                if response is None: break
+                run=runs[word]
+                if response.get('error') and response.get('items'):
+                    # Verification interrupted deep paging: keep the pages already found for this keyword.
+                    run.update(candidates=list(response['items']), found=len(response['items']), searched=True, partial=True)
+                if response.get('error'):
+                    pending = [x for x in verification_status() if x.get('platform') == '抖音']
+                    if pending:
+                        state['error'] = response['error']; save(); break
+                    # Not a verification (e.g. the search API is throttled): keep this keyword unsearched,
+                    # go on with the others, and search it again the next time this batch runs.
+                    run['search_error'] = response['error']; save()
                     continue
-                try:
-                    process(run, candidate, True)
-                except GpuBusy:
-                    waiting.append((run, candidate))
-                    state['gpu_waiting'] = len(waiting); save()
-                    if on_progress: on_progress('等显卡去字：' + url)
-        # Pass 2: GPU text cleanup for the queued sources, after the other GPU jobs.
-        for number, (run, candidate) in enumerate(waiting, 1):
-            yield_to_gpu_jobs(on_progress)
-            if on_progress: on_progress(f'显卡去字 {number}/{len(waiting)}：' + str(candidate.get('url')))
-            process(run, candidate, False)
-            state['gpu_waiting'] = len(waiting) - number; save()
+                run.pop('search_error', None)
+                run['candidates'] = list(response.get('items') or [])
+                run['found'] = len(response.get('items') or [])
+                run['searched'] = True
+                state.pop('error', None); save()
+            state['phase']='downloading'
+            save()
+            for run in state['runs']:
+                for candidate in run['candidates']:
+                    url=str(candidate.get('url') or '')
+                    if halt.is_set() or not url or url in prefetched or url in finished:
+                        continue
+                    title=str(candidate.get('desc') or '')
+                    if (str(candidate.get('id') or '') in EXCLUDED_REFERENCE_IDS
+                            or source_is_only_excluded(title) or excluded_factory_media('', source_title=title)):
+                        receipt={'url':url,'downloads':[],'reason':'作品有已登记的排除证据，或标题只指向不支持的产品'}
+                    else:
+                        if on_progress: on_progress('下载候选原片：'+url)
+                        downloaded=fetch(db,url,settings(db),None)
+                        receipt={'url':url,'downloads':downloaded}
+                        reference=next((item['id'] for item in downloaded if item.get('id') and
+                                        item.get('status') in ('成功','跳过')),None)
+                        if reference:
+                            receipt['reference']=reference
+                        else:
+                            receipt['reason']=next((item.get('reason') for item in downloaded if item.get('reason')),
+                                                   '没有读到可用原片')
+                    with guard:
+                        prefetched[url]=receipt
+                        run.setdefault('prefetched',[]).append(receipt)
+                        save()
+                    for other in state['runs']:
+                        for item in other['candidates']:
+                            if str(item.get('url') or '') == url: submit(other, item)
+            for future in futures:
+                future.result()
+        except BaseException:
+            pool.shutdown(wait=True); shared.shutdown(); raise
+        pool.shutdown(wait=True)
+        if halt.is_set():
+            shared.shutdown()
+            state.update(phase='funnel_alarm', error=state['funnel_alarm']); save()
+            return result()
+        state['phase']='processing'
+        save()
+        try:
+            # Pass 2: GPU text cleanup for the queued sources, after the other GPU jobs.
+            for number, (run, candidate) in enumerate(waiting, 1):
+                yield_to_gpu_jobs(on_progress)
+                if on_progress: on_progress(f'显卡去字 {number}/{len(waiting)}：' + str(candidate.get('url')))
+                process(run, candidate, False)
+                state['gpu_waiting'] = len(waiting) - number; save()
+        finally:
+            shared.shutdown()
+        # The same work found under a second keyword points at the report of its first run.
+        for run, url in duplicates:
+            if any(x.get('url') == url for x in run['results']): continue
+            previous=next((x for prior in state['runs'] if prior is not run for x in prior['results'] if x.get('url')==url),None)
+            if previous:
+                run['results'].append({'url':url,'downloads':[],'accepted':[],'rejected':[],
+                                       'reused_report':previous.get('report_path'),
+                                       'reason':'同一批次已处理此作品'})
+        save()
         state.pop('gpu_waiting', None)
         unsearched = [run['keyword'] for run in state['runs'] if not run['searched']]
         if search_paused():
@@ -784,6 +879,82 @@ def _replenish_batch(*, keywords=(), links=(), job_id=None, keyword_document=Fal
     finally: db.close()
 
 
+class SharedVision:
+    """One vision model for a whole batch, shared by its worker threads.
+
+    auto_find closes its model after every source; here that close is a no-op and the server
+    stays loaded. It is restarted only with no request in flight: given up to the CPU when another
+    job queues for the GPU, and moved back to the GPU once the GPU is free again.
+    """
+    def __init__(self, factory, check_every=10):
+        self.model = factory()
+        self.cond = threading.Condition()
+        self.active = 0
+        self.draining = False
+        self.checked = 0.
+        self.check_every = check_every
+
+    @property
+    def can_caption(self): return self.model.can_caption
+
+    def _should_restart(self):
+        from gpu_slot import held_by_other, others_waiting
+        vision = getattr(self.model, 'vision', None)
+        if vision is None or vision.proc is None or vision.proc.poll() is not None: return False
+        if vision.on_gpu: return others_waiting()
+        return not held_by_other() and not others_waiting()
+
+    def _restart_locked(self):
+        self.draining = True
+        try:
+            self.cond.wait_for(lambda: self.active == 0)
+            self.model.close()
+            self.broken = False
+        finally:
+            self.draining = False
+            self.cond.notify_all()
+
+    def caption_shots(self, ref, shots):
+        # A failing request must not take the server down under the other threads (2026-12-09: one
+        # unreadable frame closed it and every in-flight request was reset, so shots were rejected
+        # unseen). Errors go to the caller; the server restarts only once it is idle.
+        with self.cond:
+            while self.draining: self.cond.wait()
+            now = time.monotonic()
+            vision = getattr(self.model, 'vision', None)
+            dead = vision is not None and vision.proc is not None and vision.proc.poll() is not None
+            if getattr(self, 'broken', False) or dead:
+                self._restart_locked()
+            elif now - self.checked >= self.check_every:
+                self.checked = now
+                if self._should_restart(): self._restart_locked()
+            if hasattr(self.model, 'start_vision'): self.model.start_vision()
+            vision = getattr(self.model, 'vision', None)
+            self.active += 1
+        try:
+            if vision is None:
+                return self.model.caption_shots(ref, shots)
+            try:
+                return vision.caption_shots(ref, shots)
+            except (TimeoutError, subprocess.TimeoutExpired):
+                raise
+            except OSError as exc:  # connection reset or server gone: restart when idle
+                with self.cond: self.broken = True
+                raise ValueError('本机视觉模型连接中断：' + str(exc)) from exc
+            except (RuntimeError, KeyError, IndexError, subprocess.SubprocessError) as exc:
+                raise ValueError('画面读取失败：' + str(exc)[:200]) from exc
+        finally:
+            with self.cond:
+                self.active -= 1
+                self.cond.notify_all()
+
+    def ask(self, *args, **kwargs): return self.model.ask(*args, **kwargs)
+
+    def close(self): pass
+
+    def shutdown(self): self.model.close()
+
+
 TRANSIENT_DOWNLOAD = ('浏览器档案操作未完成', '浏览器档案暂时不可用')
 
 
@@ -792,6 +963,11 @@ def transient_download_failure(receipt):
 
 
 PURGED_LOG = '无可用镜头已删除.jsonl'
+QUARANTINE = '_待删除'
+QUARANTINE_DAYS = 14
+# Rejections decided by the visual judge; anything else means a shot passed it and was lost later.
+JUDGE_REASONS = ('出现拒收场景', '动作不足', '剂型不明', '出现拒收产品', '食品用途未确认', '三帧观察不完整', '画面证据不确定')
+FUNNEL_ALARM = int(os.environ.get('MIXCUT_FUNNEL_ALARM') or 10)
 
 
 def purged_source(db, parent_sha):
@@ -818,18 +994,26 @@ def purge_unusable_source(db, parent_sha, url, report):
     if registered.is_dir() and any(registered.rglob('*.mp4')):
         return None
     run_dir = Path(report['report_path']).parent
+    # 2026-12-09 (user): nothing is deleted outright any more. The original and its split shots move
+    # to the archive drive's 待删除 folder for 14 days; deleting them is a separate, later step.
+    hold = ARCHIVE / QUARANTINE / parent_sha
+    hold.mkdir(parents=True, exist_ok=True)
     removed = []
     for path in (ARCHIVE / (parent_sha + '.mp4'), DATA / 'benchmark_inbox' / (parent_sha + '.mp4')):
         if path.is_file():
-            path.unlink(); removed.append(str(path))
+            target = hold / (path.parent.name + '-' + path.name)
+            shutil.move(str(path), str(target)); removed.append(str(path) + ' -> ' + str(target))
     split = run_dir / parent_sha
     if split.is_dir() and split.parent.parent == DATA / '自动补素材':
-        shutil.rmtree(split); removed.append(str(split))
+        target = hold / 'shots'
+        shutil.move(str(split), str(target)); removed.append(str(split) + ' -> ' + str(target))
     reasons = {}
     for item in rejected:
         reasons[item.get('reason') or '未说明'] = reasons.get(item.get('reason') or '未说明', 0) + 1
-    note = {'at': datetime.now(timezone.utc).isoformat(timespec='seconds'), 'url': url, 'shots': len(rejected),
-            'reasons': reasons, 'removed': removed}
+    now = datetime.now(timezone.utc)
+    note = {'at': now.isoformat(timespec='seconds'), 'url': url, 'shots': len(rejected),
+            'reasons': reasons, 'removed': removed, 'quarantine': str(hold),
+            'delete_after': (now + timedelta(days=QUARANTINE_DAYS)).isoformat(timespec='seconds')}
     row = db.execute('SELECT data FROM refs WHERE id=?', (parent_sha,)).fetchone()
     if row:
         record = json.loads(row[0]); record.update(purged_unusable=note, reference_purpose='补镜')
@@ -868,8 +1052,93 @@ def replenish_batch(*, keywords=(), links=(), job_id=None, keyword_document=Fals
     job_id = str(job_id or uuid.uuid4().hex)
     if not re.fullmatch(r'[A-Za-z0-9_-]{1,120}', job_id): raise ValueError('任务编号无效')
     with _batch_lock(job_id):
+        smoke = smoke_gate(on_progress=on_progress)
+        if smoke is not None and not smoke['ok']:
+            return {'job_id':job_id, 'phase':'smoke_failed', 'smoke':smoke,
+                    'error':'试跑只有 %d/%d 个镜头入库（至少 %d 个），批次没有开始。%s' % (
+                        smoke['passed'], smoke['total'], smoke['min_pass'], smoke['summary'])}
         return _replenish_batch(keywords=keywords, links=links, job_id=job_id,
                                 keyword_document=keyword_document, on_progress=on_progress)
+
+
+# Smoke test (2026-12-09, user): a fixed set of shots that must get through the real intake path
+# (visual judge, text cleanup, post-cleanup checks) before any batch starts. It runs once per version
+# of the judging and cleanup code, in parallel on one shared model, and is skipped only when the
+# set is not installed (unit tests patch DATA to an empty folder).
+SMOKE_DIR = '补素材试跑'
+SMOKE_CODE = ('network_shots.py', 'factory_product_scope.py', 'shot_cleanup.py', 'source_caption_guard.py',
+              'benchmark_vision.py', 'vsr_inpaint.py', 'graphic_overlay.py', 'model.py', 'factory_replenish.py')
+
+
+def smoke_code_version():
+    import hashlib
+    digest = hashlib.sha256()
+    here = Path(__file__).resolve().parent
+    for name in SMOKE_CODE:
+        file = here / name
+        digest.update(name.encode() + b'|' + (file.read_bytes() if file.is_file() else b''))
+    return digest.hexdigest()[:16]
+
+
+def smoke_test(*, on_progress=None, workers=None):
+    """Run every smoke shot through vet_production_shot in parallel; nothing is registered."""
+    from concurrent.futures import ThreadPoolExecutor
+    from network_shots import ShotReviewError, vet_production_shot
+    from shot_cleanup import probe
+    from store import atomic
+    root = DATA / SMOKE_DIR
+    manifest = json.loads((root / '试跑镜头.json').read_text('utf-8-sig'))
+    workers = max(1, int(workers or os.environ.get('MIXCUT_REPLENISH_WORKERS') or 4))
+    run_dir = root / 'runs' / datetime.now().strftime('%Y%m%d-%H%M%S')
+    run_dir.mkdir(parents=True, exist_ok=True)
+    shared = SharedVision(lambda: Model(cpu_when_busy=True, parallel=workers))
+    def one(entry):
+        file = root / '镜头' / entry['name']
+        started = time.monotonic()
+        row = {'name':entry['name'], 'kind':entry.get('kind'), 'stage':entry.get('stage')}
+        try:
+            if sha(file) != entry['sha256']: raise ValueError('试跑镜头指纹不符')
+            info = probe(file)
+            item = {'id':entry['sha256']+'@0', 'file':str(file), 'sha':entry['sha256'], 'start':0., 'end':float(info['duration']),
+                    'text':'食品工厂', 'origin':'external', 'factory_context':None, 'original_size':[info['width'], info['height']]}
+            verified, proof, _ = vet_production_shot(item, run_dir / entry['name'].rsplit('.', 1)[0], query='食品工厂',
+                                                     shared_model=shared)
+            row.update(ok=True, result=verified['file'], cleanup=proof.get('classification'))
+        except ShotReviewError as exc:
+            row.update(ok=False, reason=exc.reason, detail=str(exc.detail or '')[-300:])
+        except Exception as exc:
+            row.update(ok=False, reason='技术错误', detail=(type(exc).__name__ + ': ' + str(exc))[-300:])
+        row['seconds'] = round(time.monotonic() - started, 1)
+        if on_progress: on_progress('试跑 %s：%s' % (entry['name'], '入库' if row['ok'] else row['reason']))
+        return row
+    try:
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            rows = list(pool.map(one, manifest['items']))
+    finally:
+        shared.shutdown()
+    passed = sum(r['ok'] for r in rows)
+    losses = {}
+    for r in rows:
+        if not r['ok']: losses[r['reason']] = losses.get(r['reason'], 0) + 1
+    report = {'at':datetime.now(timezone.utc).isoformat(timespec='seconds'), 'code_version':smoke_code_version(),
+              'passed':passed, 'total':len(rows), 'min_pass':int(manifest.get('min_pass') or 8), 'rows':rows,
+              'summary':('没过的原因：' + '；'.join('%s（%d）' % kv for kv in losses.items())) if losses else '全部通过'}
+    report['ok'] = passed >= report['min_pass']
+    atomic(run_dir / '试跑结果.json', json.dumps(report, ensure_ascii=False, indent=2))
+    atomic(root / '最近一次.json', json.dumps({**report, 'run_dir':str(run_dir)}, ensure_ascii=False, indent=2))
+    if on_progress: on_progress('试跑结果：%d/%d 入库。%s' % (passed, len(rows), report['summary']))
+    return report
+
+
+def smoke_gate(*, on_progress=None):
+    """The smoke report for the current code, running the smoke test when there is none."""
+    root = DATA / SMOKE_DIR
+    if not (root / '试跑镜头.json').is_file(): return None
+    last = root / '最近一次.json'
+    if last.is_file():
+        report = json.loads(last.read_text('utf-8-sig'))
+        if report.get('code_version') == smoke_code_version() and report.get('ok'): return report
+    return smoke_test(on_progress=on_progress)
 
 
 

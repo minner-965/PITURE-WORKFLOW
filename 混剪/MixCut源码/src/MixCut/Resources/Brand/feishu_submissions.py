@@ -190,6 +190,15 @@ def reconcile(db, adapter, token, table, records, callbacks, allowed, *, source_
                 continue
             if not job:
                 key = fields.get('稿件编号') or uuid.uuid5(uuid.NAMESPACE_URL,f'feishu-submission:{token}:{table}:{record_id}').hex
+                if (db.execute('SELECT 1 FROM feishu_review_jobs WHERE draft_id=?',(key,)).fetchone()
+                        or db.execute('SELECT 1 FROM refs WHERE id=?',('submission-'+key,)).fetchone()):
+                    # A copied row reuses another row's 稿件编号; never let it stop the whole sync.
+                    with db:
+                        db.execute('INSERT OR REPLACE INTO feishu_review_notice VALUES(?,?,?)',
+                                   ('duplicate_row:'+record_id,
+                                    f'飞书有一行稿件编号 {key} 与已有稿件重复（{copy["title"]}），已跳过，请删除重复行或清空其稿件编号',
+                                    review._now()))
+                    continue
                 job = dict(draft_id=key,ref_id='submission-'+key,version=1,payload={})
             external=[]
             for other in records:

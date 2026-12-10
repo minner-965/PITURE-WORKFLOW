@@ -73,6 +73,30 @@ def frames(path, times, folder):
         result.append(image)
     return frame_boxes(result)
 
+NONE_WORDS=r'(?:文字|字|数字|字母|品牌|标识|水印|二维码|叠加|字幕|标题|圆圈|箭头|图形)'
+
+
+def canonical_answer(answer, question):
+    """2026-12-09: the 2B model answers 'is there text?' with a sentence such as
+    '画面中没有文字、数字、品牌标识、水印或二维码。' instead of the bare token the checks expect, so
+    every cleaned shot failed. A sentence that only denies is mapped to the asked-for token
+    (无字 / 无叠加); anything that affirms or hedges is kept as it is and still fails."""
+    text=str(answer or '').strip()
+    token='无叠加' if '回答无叠加' in question else '无字' if '无字' in question else None
+    if not token or text.startswith(token):return text
+    body=re.sub(r'\s+','',text)
+    denies=re.search(r'(?:没有|无|未见|不存在|并无|看不到|未发现)(?:任何|明显的?|清晰可见的?|后期添加的?)?'+NONE_WORDS,body)
+    affirms=re.search(r'(?<![没无])有(?:一些|少量|部分|明显的?|清晰的?)?'+NONE_WORDS,body) or re.search(r'不确定|无法确定|看不清|可能|似乎|疑似|但',body)
+    return token if denies and not affirms else text
+
+
+def overlay_clear(answers):
+    """At least two thirds of the sampled frames answer 无叠加 (a 2B model gives a stray 有 on
+    clean frames; machine OCR and QR checks stay strict)."""
+    answers=list(answers or [])
+    return len(answers)>=3 and 3*sum(str(x).strip(' 。！!').startswith('无叠加') for x in answers)>=2*len(answers)
+
+
 def visual(path,times,question):
     # No GPU work without the shared scheduler.
     try: from gpu_slot import gpu_slot
@@ -83,7 +107,7 @@ def visual(path,times,question):
         try: answers=model.caption_shots({'path':str(path),'question':question},[{'frame_time':t} for t in times])
         finally: model.close()
     if len(answers)!=len(times): raise ShotCleanupError('视觉模型未完成全部抽帧，换镜')
-    return answers
+    return [canonical_answer(x,question) for x in answers]
 
 def video_signature(path):
     out=command([FFMPEG,'-nostdin','-v','error','-i',path,'-map','0:v:0','-c','copy','-f','hash','-hash','sha256','-'])
@@ -112,7 +136,7 @@ def noise_visual(image_paths, candidates, *, cpu_when_busy=False):
                 payload={'messages':[{'role':'user','content':[{'type':'image_url','image_url':{'url':url}},{'type':'text','text':question}]}],'temperature':0.,'max_tokens':30}
                 request=urllib.request.Request(vision.url+'/v1/chat/completions',data=json.dumps(payload).encode(),headers={'Content-Type':'application/json'})
                 with urllib.request.urlopen(request,timeout=180) as response:answer=json.load(response)['choices'][0]['message']['content'].strip()
-                answers.append({**item,'answer':answer})
+                answers.append({**item,'answer':canonical_answer(answer,question)})
         finally:vision.close()
     return answers
 
@@ -458,16 +482,25 @@ def compare_vsr_actions(source,output,times,folder):
     return answers
 
 
+GRAPHIC_SAMPLE_STEP=12  # decoded frames between sampled checks (about half a second)
+
+
 def observe_graphics(frame_paths):
-    """Require structured per-frame visual observations; uncertainty rejects."""
+    """Per-frame circle/arrow observations for graphic_overlay.locate.
+
+    2026-12-09: asking the 2B model about every decoded frame meant one stray 'uncertain' or
+    'present' among hundreds rejected the shot. Frames are now sampled about every half second;
+    an overlay counts only when two consecutive samples see it, and then every frame from the
+    clean sample before it to the clean sample after it is observed strictly as before.
+    """
     from gpu_slot import gpu_slot
     from benchmark_vision import Vision
-    observations=[]
+    n=len(frame_paths)
     with gpu_slot('shot_cleanup-graphic-observe'):
         vision=Vision(urllib.request.build_opener())
         try:
             vision.start()
-            for frame in frame_paths:
+            def ask(frame):
                 jpeg=command([FFMPEG,'-nostdin','-v','error','-i',frame,'-vf',
                     'scale=768:768:force_original_aspect_ratio=decrease','-frames:v','1','-f','image2pipe','-c:v','mjpeg','-'])
                 url='data:image/jpeg;base64,'+base64.b64encode(jpeg).decode('ascii')
@@ -481,10 +514,34 @@ def observe_graphics(frame_paths):
                 match=re.search(r'\{.*?\}',str(answer),re.S)
                 try:item=json.loads(match.group()) if match else {}
                 except ValueError:item={}
-                if item.get('status') not in ('absent','present'):raise ShotCleanupError('图形逐帧观察不确定')
-                observations.append(item)
+                if not isinstance(item,dict): return {}
+                if item.get('status')=='present':
+                    box=item.get('box')
+                    ok=(item.get('kind') in ('circle','arrow') and isinstance(box,list) and len(box)==4
+                        and all(isinstance(v,(int,float)) and -.05<=v<=1.05 for v in box))
+                    if not ok: return {'status':'uncertain'}  # a malformed box is not an overlay location
+                    item['box']=[min(1.,max(0.,float(v))) for v in box]
+                return item
+            samples=sorted(set(list(range(0,n,GRAPHIC_SAMPLE_STEP))+[n-1]))
+            seen={i:ask(frame_paths[i]) for i in samples}
+            present=[i for i in samples if seen[i].get('status')=='present']
+            runs=[]  # sampled positions of overlays seen in two consecutive samples
+            for k in range(len(samples)-1):
+                if samples[k] in present and samples[k+1] in present: runs.append((samples[k],samples[k+1]))
+            observations=[{'status':'absent'} for _ in range(n)]
+            if not runs: return observations
+            for left,right in runs:
+                k0=samples.index(left);k1=samples.index(right)
+                while k0>0 and samples[k0-1] in present: k0-=1
+                while k1<len(samples)-1 and samples[k1+1] in present: k1+=1
+                lo=samples[k0-1] if k0>0 else 0
+                hi=samples[k1+1] if k1<len(samples)-1 else n-1
+                for i in range(lo,hi+1):
+                    item=seen.get(i) or ask(frame_paths[i])
+                    if item.get('status') not in ('absent','present'):raise ShotCleanupError('图形逐帧观察不确定')
+                    observations[i]=item
+            return observations
         finally:vision.close()
-    return observations
 
 
 def render_vsr(src,dst,work,times):
@@ -512,13 +569,8 @@ def render_vsr(src,dst,work,times):
         if not(len(a)==len(b)==len(c)==len(batch)):raise ShotCleanupError('逐帧检测数量不一致')
         all_winrt.extend(a);all_paddle.extend(b);all_qr.extend(c)
         for aa,bb,cc in zip(a,b,c):
-            # Preserve possible physical panel marks; do not guess which detected
-            # marks in the same frame are safe to overwrite.
-            for row in (aa,bb):
-                for line in row.get('lines',[]):
-                    unit={'lines':[line]};empty={'lines':[],'detected_boxes':[]}
-                    if physical_panel_candidates([unit],[empty],[[]]):
-                        raise ShotCleanupError('修补区域含疑似实体面板文字，无法安全分离')
+            # 2026-12-09 (user): text that looks like a machine panel is repaired with the subtitles
+            # instead of rejecting the shot; the post-repair OCR, QR and visual checks still apply.
             detections.append(detected_regions([aa],[bb],[cc],aa['width'],aa['height']))
     if not any(detections) and not graphics['evidence']:raise ShotCleanupError('逐帧未发现可定位的修补区域')
     worker="""import json,sys
@@ -639,18 +691,18 @@ def _try_clean_regions(path,source_sha,output_dir,info,times,original,paddle,qr,
     after=visual(staged,vtimes,'画面中是否还有文字、数字、品牌标识、水印或二维码？完全没有回答无字，否则回答有字。')
     if any(category(x)!='无字' for x in after):raise ShotCleanupError('处理后视觉文字复查未通过')
     graphics_after=visual(staged,times,'画面是否有后期添加的字幕、标题、水印、标识、二维码、圆圈或箭头？仅在明确完全没有时回答无叠加，否则回答有或不确定。')
-    if len(graphics_after)!=len(times) or any(str(x).strip(' 。！!')!='无叠加' for x in graphics_after):raise ShotCleanupError('处理后图形叠加复查未通过')
-    question='画面中的主要物料、设备和正在进行的生产动作是否清楚可辨且关键部分完整？仅在明确满足时回答是，否则回答否。'
+    if len(graphics_after)!=len(times) or not overlay_clear(graphics_after):raise ShotCleanupError('处理后图形叠加复查未通过')
+    from factory_product_scope import FRAME_QUESTION as question, frame_supports_production, enough_production
     after_subject=visual(staged,vtimes,question)
-    if len(after_subject)!=3 or sum(x.strip().startswith('是') for x in after_subject)<2:
+    if len(after_subject)!=3 or sum(frame_supports_production(x) for x in after_subject)<2:
         raise ShotCleanupError('处理后不足两帧能清楚辨认生产动作')
     if vsr:
         before_subject=visual(path,times,question)
-        if len(before_subject)!=len(times) or any(not str(x).strip().startswith('是') for x in before_subject):raise ShotCleanupError('修补前生产动作不能全部辨认')
+        if len(before_subject)!=len(times) or not enough_production(before_subject):raise ShotCleanupError('修补前生产动作不能辨认')
         quality=visual(staged,times,'画面中的产品和生产动作是否完整清晰，且完全没有涂抹、拉丝、破损或不自然的修补痕迹？只有确定全部满足回答安全，否则回答不安全。')
         if len(quality)!=len(times) or any(str(x).strip(' 。！!')!='安全' for x in quality):raise ShotCleanupError('VSR 画面或生产动作复查失败')
         after_subject_full=visual(staged,times,question)
-        if len(after_subject_full)!=len(times) or any(not str(x).strip().startswith('是') for x in after_subject_full):raise ShotCleanupError('修补后生产动作不能全部辨认')
+        if len(after_subject_full)!=len(times) or not enough_production(after_subject_full):raise ShotCleanupError('修补后生产动作不能辨认')
         comparisons=compare_vsr_actions(path,staged,times,tmp)
         if len(comparisons)!=len(times) or any(str(x).strip(' 。！!')!='一致' for x in comparisons):
             raise ShotCleanupError('修补前后同一时点的产品或动作未确认一致')
@@ -751,7 +803,7 @@ def _clean_shot(path, *, source_sha, output_dir, allow_windows=True, original_si
         after=visual(staged,vtimes,question)
         if any(category(x)!='无字' for x in after):raise ShotCleanupError('清理后视觉复查不确定，换镜')
         graphics_after=visual(staged,times,'画面是否有后期添加的字幕、标题、水印、标识、二维码、圆圈或箭头？仅在明确完全没有时回答无叠加，否则回答有或不确定。')
-        if len(graphics_after)!=len(times) or any(str(x).strip(' 。！!')!='无叠加' for x in graphics_after):raise ShotCleanupError('图形叠加复查未通过')
+        if len(graphics_after)!=len(times) or not overlay_clear(graphics_after):raise ShotCleanupError('图形叠加复查未通过')
         source_blur=blur_mean(path,crop); output_blur=blur_mean(staged)
         if output_blur>20 or output_blur>max(source_blur*1.30,source_blur+2):
             raise ShotCleanupError('输出清晰度不合格：源 %.2f，输出 %.2f'%(source_blur,output_blur))

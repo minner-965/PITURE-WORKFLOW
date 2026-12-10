@@ -239,6 +239,10 @@ def execute(db, p, model):
         return replenish_batch(keywords=p.get("keywords") or (), links=p.get("links") or (),
             keyword_document=p.get("keyword_document") is True,
             job_id=p.get("job_id"), on_progress=progress)
+    if op == "v2-material-smoke":
+        from factory_replenish import smoke_test
+        from model import progress
+        return smoke_test(on_progress=progress)
     if op == "v2-material-resume":
         from factory_replenish import resume_manual_batches
         return resume_manual_batches() or {"worked": False}

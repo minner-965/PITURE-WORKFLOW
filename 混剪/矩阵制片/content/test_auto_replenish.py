@@ -1,4 +1,4 @@
-import hashlib, json, tempfile, unittest
+import hashlib, json, os, tempfile, unittest
 from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import patch
@@ -143,6 +143,9 @@ class AutoReplenish(unittest.TestCase):
                 note=f.purge_unusable_source(db,sha_,'u',report)
                 self.assertEqual(note['reasons'],{'动作不足':1})
                 self.assertFalse((archive/(sha_+'.mp4')).exists()); self.assertFalse((run/sha_).exists())
+                hold=archive/f.QUARANTINE/sha_  # moved aside for 14 days, not deleted
+                self.assertTrue((hold/('archive-'+sha_+'.mp4')).exists()); self.assertTrue((hold/'shots'/'shot.mp4').exists())
+                self.assertIn('delete_after',note)
                 self.assertTrue(f.purged_source(db,sha_))
                 self.assertEqual(len((data/'补素材批次'/f.PURGED_LOG).read_text('utf-8').splitlines()),1)
 
@@ -213,8 +216,211 @@ class AutoReplenish(unittest.TestCase):
                 return {'accepted':[],'rejected':[],'report_path':'r'}
             with patch.object(f,'DATA',root), patch.object(material_search,'search_material',side_effect=search),                  patch.object(material_search,'verification_status',return_value=[]), patch.object(material_search,'related_keywords',return_value=[]),                  patch.object(f,'connect',return_value=SimpleNamespace(close=lambda:None)), patch.object(f,'settings',return_value={}),                  patch.object(f,'fetch',side_effect=lambda db,url,*a:[{'status':'成功','id':'sha'+url[-1]}]),                  patch.object(f,'purged_source',return_value=None), patch.object(f,'purge_unusable_source',return_value=None),                  patch('gpu_slot.yield_to_gpu_jobs',side_effect=lambda *a:order.append('yield')), patch.object(f,'auto_find',side_effect=find):
                 r=f.replenish_batch(keywords=['甲'],job_id='t5')
-            self.assertEqual(calls,[('1',True),('2',True),('1',False)]); self.assertEqual(order,['yield'])
+            self.assertEqual(sorted(calls[:2]),[('1',True),('2',True)]); self.assertEqual(calls[2:],[('1',False)]); self.assertEqual(order,['yield'])
             self.assertEqual(r['phase'],'completed'); self.assertEqual(len(r['runs'][0]['results']),2); self.assertNotIn('gpu_waiting',r)
 
 
+    def test_search_verification_pauses_search_but_not_downloads(self):
+        import material_search
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp); fetched=[]; searched=[]; pending=[]
+            def search(word,platform,limit=10):
+                searched.append(word)
+                if word=='乙': pending.append({'platform':'抖音'}); return {'items':[],'error':'抖音需要人工验证，已保留搜索进度'}
+                return {'items':[{'id':'1','url':'https://www.douyin.com/video/1','desc':'工厂'}],'error':None}
+            with patch.object(f,'DATA',root), patch.object(material_search,'search_material',side_effect=search),                  patch.object(material_search,'verification_status',side_effect=lambda:list(pending)), patch.object(material_search,'related_keywords',return_value=[]),                  patch.object(f,'connect',return_value=SimpleNamespace(close=lambda:None)), patch.object(f,'settings',return_value={}),                  patch('gpu_slot.yield_to_gpu_jobs'), patch.object(f,'fetch',side_effect=lambda db,url,*a:fetched.append(url) or []):
+                r=f.replenish_batch(keywords=['甲','乙','丙'],job_id='t6')
+            self.assertEqual(searched,['甲','乙']); self.assertEqual(fetched,['https://www.douyin.com/video/1'])
+            self.assertEqual(r['phase'],'verification_required'); self.assertTrue(r['verification_required'])
+
+    def test_works_are_screened_in_parallel_with_one_shared_model(self):
+        import material_search, threading
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp); models=[]; seen=set(); barrier=threading.Barrier(3,timeout=10)
+            items=[{'id':str(i),'url':f'https://www.douyin.com/video/{i}','desc':'工厂'} for i in (1,2,3)]
+            class Model:
+                def __init__(self,**k): self.kwargs=k; self.closed=0; models.append(self)
+                def close(self): self.closed+=1
+            def find(db,keyword,length,*,model_factory=None,downloaded_sources=None,**k):
+                model=model_factory(); model.close(); seen.add(id(model.model))
+                barrier.wait()  # all three works are in flight at the same time
+                return {'accepted':[],'rejected':[],'report_path':'r'}
+            with patch.dict(os.environ,{'MIXCUT_REPLENISH_WORKERS':'3'}), patch.object(f,'Model',Model),                  patch.object(f,'DATA',root), patch.object(material_search,'search_material',return_value={'items':items,'error':None}),                  patch.object(material_search,'verification_status',return_value=[]), patch.object(material_search,'related_keywords',return_value=[]),                  patch.object(f,'connect',return_value=SimpleNamespace(close=lambda:None)), patch.object(f,'settings',return_value={}),                  patch.object(f,'fetch',side_effect=lambda db,url,*a:[{'status':'成功','id':'sha'+url[-1]}]),                  patch.object(f,'purged_source',return_value=None), patch.object(f,'purge_unusable_source',return_value=None),                  patch('gpu_slot.yield_to_gpu_jobs'), patch.object(f,'auto_find',side_effect=find):
+                r=f.replenish_batch(keywords=['甲'],job_id='t7')
+            self.assertEqual(len(models),1); self.assertEqual(models[0].kwargs,{'cpu_when_busy':True,'parallel':3})
+            self.assertEqual(len(seen),1); self.assertEqual(models[0].closed,1)  # closed once, at the end of the batch
+            self.assertEqual(sorted(x['url'][-1] for x in r['runs'][0]['results']),['1','2','3'])
+
+    def test_shared_model_steps_aside_for_queued_gpu_jobs_and_returns_when_free(self):
+        import gpu_slot
+        class Vision:
+            def __init__(self,on_gpu,events): self.on_gpu=on_gpu; self.proc=SimpleNamespace(poll=lambda:None); self.events=events
+            def caption_shots(self,ref,shots): self.events.append('caption'); return ['x']
+        class Model:
+            def __init__(self): self.events=[]; self.vision=Vision(True,self.events); self.can_caption=True
+            def close(self): self.events.append('close'); self.vision=None
+            def start_vision(self):
+                if self.vision is None: self.vision=Vision(not busy['held'] and not busy['waiting'],self.events); self.events.append('start')
+            def caption_shots(self,ref,shots): self.events.append('caption'); return ['x']
+        busy={'held':False,'waiting':True}
+        with patch.object(gpu_slot,'others_waiting',side_effect=lambda:busy['waiting']),              patch.object(gpu_slot,'held_by_other',side_effect=lambda:busy['held']):
+            shared=f.SharedVision(Model,check_every=0); model=shared.model
+            shared.caption_shots({},[{}]); self.assertEqual(model.events,['close','start','caption'])
+            self.assertFalse(model.vision.on_gpu)  # gave the GPU to the queued job, works on the CPU
+            busy.update(held=True,waiting=False); model.events.clear()
+            shared.caption_shots({},[{}]); self.assertEqual(model.events,['caption'])  # GPU still taken
+            busy.update(held=False); model.events.clear()
+            shared.caption_shots({},[{}]); self.assertEqual(model.events,['close','start','caption'])
+            self.assertTrue(model.vision.on_gpu)
+            shared.close(); self.assertIsNotNone(model.vision)  # auto_find's per-source close keeps it loaded
+            shared.shutdown(); self.assertIsNone(model.vision)
+
 if __name__=='__main__':unittest.main()
+
+
+class FixedChoiceFrameTest(unittest.TestCase):
+    """2026-12-09: dense frames answered with fixed choices; the code decides."""
+    def line(self, kind, act, form='看不出', liquid='没有', desc='画面'):
+        return f'类型={kind}｜动作={act}｜形态={form}｜液体={liquid}｜描述={desc}'
+
+    def test_workshop_action_and_hand_display_are_usable(self):
+        from factory_product_scope import classify_frames
+        work = [self.line('生产车间实拍', '投料倒料', '粉末')] * 4 + [self.line('生产车间实拍', '人站着走路或讲话')] * 2
+        self.assertTrue(classify_frames(work)['eligible'])
+        self.assertEqual(classify_frames(work)['dosage_tags'], ['粉剂'])
+        shown = [self.line('手拿产品展示或桌面摆拍', '人只看不动手', '软胶囊')] * 3
+        result = classify_frames(shown)
+        self.assertTrue(result['eligible']); self.assertEqual(result['stage_tags'], ['成品展示'])
+
+    def test_vetoes_and_idle_frames(self):
+        from factory_product_scope import classify_frames, NO_ACTION, EXCLUDED_SCENE, EXCLUDED_PRODUCT
+        talk = [self.line('人对镜头讲话', '人站着走路或讲话')] * 3
+        self.assertEqual(classify_frames(talk)['reason'], EXCLUDED_SCENE)
+        cartoon = [self.line('动画插画或电脑图', '投料倒料', '粉末')] * 2 + [self.line('生产车间实拍', '投料倒料', '粉末')] * 4
+        self.assertEqual(classify_frames(cartoon)['reason'], EXCLUDED_SCENE)
+        liquid = [self.line('生产车间实拍', '装瓶', '液体', '有配液罐或液体灌装')] * 3
+        self.assertEqual(classify_frames(liquid)['reason'], EXCLUDED_PRODUCT)
+        idle = [self.line('生产车间实拍', '人站着走路或讲话', '粉末')] * 5 + [self.line('生产车间实拍', '称量', '粉末')]
+        self.assertEqual(classify_frames(idle)['reason'], NO_ACTION)
+
+    def test_legacy_answers_and_cleanup_proof_still_read(self):
+        from factory_product_scope import classify_frames, frame_supports_production, enough_production
+        legacy = ['是，可见证据：工作人员正在操作V型混合机混合粉料，食品车间'] * 3
+        self.assertTrue(classify_frames(legacy)['eligible'])
+        self.assertTrue(frame_supports_production(legacy[0]))
+        self.assertTrue(enough_production([self.line('实验室实拍', '取样化验')] * 2 + [self.line('实验室实拍', '人只看不动手')]))
+        self.assertFalse(frame_supports_production('否'))
+
+    def test_dense_frames_cover_the_whole_shot(self):
+        from network_shots import frame_times, evidence_frames
+        times = frame_times(10, 16)
+        self.assertEqual(len(times), 11); self.assertAlmostEqual(times[0], 10.3); self.assertAlmostEqual(times[-1], 15.7)
+        self.assertEqual(len(frame_times(0, 1)), 3); self.assertEqual(len(frame_times(0, 60)), 12)
+        self.assertEqual(evidence_frames([1, 4, 6, 9], 10), [1, 6, 9])
+        self.assertEqual(evidence_frames([3, 7], 10), [0, 3, 7])
+
+
+class SharedVisionFailureTest(unittest.TestCase):
+    def test_a_failed_request_does_not_close_the_server_under_others(self):
+        import factory_replenish
+        events = []
+        class Proc:
+            def poll(self): return None
+        class Vision:
+            proc = Proc(); on_gpu = True
+            def caption_shots(self, ref, shots):
+                if ref.get('bad'): raise OSError(10054, 'reset')
+                return ['ok']
+        class FakeModel:
+            can_caption = True
+            def __init__(self): self.vision = Vision()
+            def start_vision(self):
+                if self.vision is None: self.vision = Vision(); events.append('start')
+            def close(self): events.append('close'); self.vision = None
+        shared = factory_replenish.SharedVision(FakeModel, check_every=10**9)
+        with self.assertRaises(ValueError):
+            shared.caption_shots({'bad': True}, [{}])
+        self.assertEqual(events, [])  # nothing closed at the failure itself
+        self.assertEqual(shared.caption_shots({}, [{}]), ['ok'])
+        self.assertEqual(events, ['close', 'start'])  # restarted once, while idle
+
+    def test_unreadable_frames_are_retried_then_left_out(self):
+        import network_shots
+        calls = []
+        class Model:
+            def caption_shots(self, ref, shots):
+                calls.append(shots[0]['frame_time'])
+                if shots[0]['frame_time'] > 9: raise ValueError('画面读取失败')
+                return ['类型=生产车间实拍｜动作=压片｜形态=片剂｜液体=没有｜描述=压片机运转']
+        out = network_shots._caption_parallel(Model(), {}, [1., 2., 3., 9.5])
+        self.assertEqual(out[-1], ''); self.assertTrue(all(out[:3]))
+        self.assertEqual(sum(1 for t in calls if t > 9), 2)
+
+
+class GraphicSamplingTest(unittest.TestCase):
+    def run_observe(self, answers):
+        import shot_cleanup, benchmark_vision, json as _json, io
+        from unittest.mock import patch
+        asked = []
+        class V:
+            url = 'http://x'
+            def __init__(self, *a): pass
+            def start(self): pass
+            def close(self): pass
+        def urlopen(req, timeout=0):
+            i = int(asked[-1])
+            status = answers(i)
+            body = {'choices':[{'message':{'content':_json.dumps(status)}}]}
+            class R(io.BytesIO):
+                def __enter__(s): return s
+                def __exit__(s, *a): pass
+            return R(_json.dumps(body).encode())
+        def command(args, *a):
+            asked.append(args[args.index('-i') + 1]); return b'jpg'
+        with patch.object(benchmark_vision, 'Vision', V), patch.object(shot_cleanup, 'command', command), \
+             patch('urllib.request.urlopen', urlopen), patch('gpu_slot.gpu_slot'):
+            return shot_cleanup.observe_graphics([str(i) for i in range(100)]), asked
+
+    def test_stray_answers_do_not_reject_and_frames_are_sampled(self):
+        obs, asked = self.run_observe(lambda i: {'status':'uncertain'} if i == 24 else
+                                      {'status':'present','kind':'arrow','box':[.1,.1,.2,.2]} if i == 48 else {'status':'absent'})
+        self.assertTrue(all(o['status'] == 'absent' for o in obs))
+        self.assertLess(len(asked), 12)
+
+    def test_sustained_overlay_is_observed_frame_by_frame(self):
+        box = {'status':'present','kind':'circle','box':[.4,.4,.5,.5]}
+        obs, asked = self.run_observe(lambda i: box if 30 <= i <= 50 else {'status':'absent'})
+        self.assertEqual([i for i, o in enumerate(obs) if o['status'] == 'present'], list(range(30, 51)))
+        self.assertEqual(obs[24]['status'], 'absent'); self.assertEqual(obs[60]['status'], 'absent')
+
+
+class OffFormatFrameTest(unittest.TestCase):
+    def test_one_off_format_frame_does_not_drop_the_shot_to_the_old_path(self):
+        from factory_product_scope import classify_frames
+        line = '类型=生产车间实拍｜动作=压片｜形态=片剂｜液体=没有｜描述=压片机运转'
+        result = classify_frames([line, line, '画面中有一台机器', line, line])
+        self.assertTrue(result['eligible']); self.assertEqual(result['production_count'], 4)
+
+
+class FunnelAlarmTest(unittest.TestCase):
+    def test_batch_pauses_when_judged_shots_never_register(self):
+        import material_search
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp); purged=[]
+            items=[{'id':str(i),'url':f'https://www.douyin.com/video/{i}','desc':'工厂'} for i in range(1,7)]
+            class Model:
+                def __init__(self,**k): pass
+                def close(self): pass
+            def find(db,keyword,length,**k):  # every shot passes the judge, then fails cleanup
+                return {'accepted':[],'rejected':[{'file':'s%d'%i,'reason':'字处理不了','detail':'VSR failed'} for i in range(4)],'report_path':'r'}
+            with patch.dict(os.environ,{'MIXCUT_REPLENISH_WORKERS':'1'}), patch.object(f,'FUNNEL_ALARM',5), patch.object(f,'Model',Model), \
+                 patch.object(f,'DATA',root), patch.object(material_search,'search_material',return_value={'items':items,'error':None}), \
+                 patch.object(material_search,'verification_status',return_value=[]), patch.object(material_search,'related_keywords',return_value=[]), \
+                 patch.object(f,'connect',return_value=SimpleNamespace(close=lambda:None)), patch.object(f,'settings',return_value={}), \
+                 patch.object(f,'fetch',side_effect=lambda db,url,*a:[{'status':'成功','id':'sha'+url[-1]}]), \
+                 patch.object(f,'purged_source',return_value=None), patch.object(f,'purge_unusable_source',side_effect=lambda *a:purged.append(1)), \
+                 patch('gpu_slot.yield_to_gpu_jobs'), patch.object(f,'auto_find',side_effect=find):
+                r=f.replenish_batch(keywords=['甲'],job_id='t9')
+            self.assertEqual(r['phase'],'funnel_alarm'); self.assertIn('字处理不了',r['error'])
+            self.assertLess(len(r['runs'][0]['results']),6)  # stopped before finishing every work
+            self.assertEqual(r['funnel']['registered'],0); self.assertGreaterEqual(r['funnel']['passed_visual'],5)

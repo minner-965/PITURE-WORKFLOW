@@ -9,17 +9,22 @@ import subprocess
 import time
 import urllib.request
 from contextlib import ExitStack
-from gpu_slot import gpu_slot
+from gpu_slot import gpu_slot, others_waiting
 from local_llama import runtime_server, start_server
 
 from store import BIN, DATA, ROOT
 
 
+# The local vision model. Source, revision, license and checksums: vision/SOURCE.txt.
+VISION_MODEL = 'Qwen3VL-2B-Instruct'
+
+
 def paths():
     home = Path(os.environ.get('MIXCUT_CONTENT_LOCAL_MODEL_DIR', ROOT / 'WechatVideo/work/revision-tools/local-editor'))
     vision = home / 'vision'
-    return (home / 'runtime/llama-server.exe', vision / 'Qwen3VL-2B-Instruct-Q4_K_M.gguf',
-            vision / 'mmproj-Qwen3VL-2B-Instruct-Q8_0.gguf')
+    name = os.environ.get('MIXCUT_VISION_MODEL') or VISION_MODEL  # override only for side-by-side tests
+    return (home / 'runtime/llama-server.exe', vision / (name + '-Q4_K_M.gguf'),
+            vision / ('mmproj-' + name + '-Q8_0.gguf'))
 
 
 def available():
@@ -28,8 +33,11 @@ def available():
 
 
 class Vision:
-    def __init__(self, opener, progress=None, *, force_backend=None, cpu_when_busy=False):
+    def __init__(self, opener, progress=None, *, force_backend=None, cpu_when_busy=False, parallel=1):
+        # parallel: request slots of one server, for a batch whose worker threads share this model.
         self.opener = opener
+        self.parallel = max(1, int(parallel))
+        self.on_gpu = False
         self.progress = progress or (lambda message: None)
         self.proc = None
         self.force_backend = force_backend
@@ -50,6 +58,9 @@ class Vision:
     def start(self):
         self.close()
         backend = self.force_backend
+        if backend is None and self.cpu_when_busy and others_waiting():
+            backend = 'CPU'  # another job is queued for the GPU: do not take it back from under it
+            self.progress('其他任务在等显卡，使用 CPU 核对当前画面')
         if backend != 'CPU':
             try:
                 self.gpu.enter_context(gpu_slot("MixCut 画面核查", on_wait=self.progress,
@@ -66,9 +77,10 @@ class Vision:
         self.url = f'http://127.0.0.1:{port}'
         DATA.mkdir(parents=True, exist_ok=True)
         start_server(self, server, ['-m', weights, '--mmproj', projector,
-            '--host', '127.0.0.1', '--port', port, '-c', '4096', '-np', '1',
+            '--host', '127.0.0.1', '--port', port, '-c', 4096 * self.parallel, '-np', self.parallel,
             '-t', min(12, os.cpu_count() or 4)], DATA / 'local-vision.log', self.opener, self.progress,
             force_backend=backend)
+        self.on_gpu = backend != 'CPU'
 
     def caption_shots(self, ref, shots):
         if not available():
@@ -81,7 +93,7 @@ class Vision:
             self.progress(f'正在分析画面：第 {number} 镜 / 共 {len(shots)} 镜')
             frame = subprocess.check_output([str(runtime_path('ffmpeg')), '-nostdin', '-v', 'error',
                 '-ss', str(shot['frame_time']), '-i', str(ref['path']), '-frames:v', '1',
-                '-vf', 'scale=384:384:force_original_aspect_ratio=decrease', '-f', 'image2pipe',
+                '-vf', 'scale={0}:{0}:force_original_aspect_ratio=decrease'.format(int(ref.get('scale') or 384)), '-f', 'image2pipe',
                 '-c:v', 'mjpeg', '-'], stderr=subprocess.PIPE, timeout=60, creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
             if not frame:
                 raise ValueError('无法读取镜头关键帧')
@@ -89,7 +101,7 @@ class Vision:
             payload = {'messages': [{'role': 'user', 'content': [
                 {'type': 'image_url', 'image_url': {'url': url}},
                 {'type': 'text', 'text': ref.get('question') or '用一句简体中文概括画面中能直接看到的人、机器和场景，不要猜测具体动作、产品、工序和用途；不要读取或提及任何文字。'}]}],
-                'temperature': 0.1, 'max_tokens': 100}
+                'temperature': 0.1, 'max_tokens': int(ref.get('max_tokens') or 100)}
             request = urllib.request.Request(self.url + '/v1/chat/completions',
                 data=json.dumps(payload).encode(), headers={'Content-Type': 'application/json'})
             with self.opener.open(request, timeout=180) as response:

@@ -29,6 +29,7 @@ STAGES = {
     '清洗消毒':('清洁','清洗','消毒','洗机','清场'),
     '设备操作':('设备操作','操作设备','操作机器','调试设备','操作机台','操作生产设备','设备运行','设备运转'),
     '质量检验':('质检','检验','检测','实验室','取样','化验','检重','称重','复核'),
+    '成品展示':('成品展示',),
 }
 NON_FACTORY = ('广告','宣传海报','门店','商店','店铺','货架陈列','展示柜','直播带货','产品摆拍','口播','对着镜头讲话','对着镜头说话','三维动画','3d动画','电脑动画','ai生成','虚拟工厂','口罩生产','口罩制造','包装设计打样')
 NON_FACTORY_ONLY = ('门店','商店','店铺','货架陈列','展示柜','直播带货','产品摆拍','口播','对着镜头讲话','对着镜头说话','三维动画','3d动画','电脑动画','ai生成','虚拟工厂','虚拟图像','分子模型','户外拍照','纯文字画面','办公室场景','人在办公室交谈')
@@ -199,6 +200,108 @@ def classify_scene(description, *, factory_context=None):
             'process_tags':[form+'／'+stage for form in forms for stage in specific], 'reason':reason}
 
 
+# 2026-12-09: the 2B vision model answered a yes/no question with a bare 否 even while describing
+# a worker in action, so intake rejected every shot. It now fills in fixed choices per frame
+# (dense frames across the whole shot) and this code decides. Calibrated on 30 library shots and
+# the 30 reviewed rejects; a hand holding an allowed form counts as usable once text is removed.
+FRAME_QUESTION = """只看画面本身，逐项选择，严格按下面格式输出一行，不要解释：
+类型=?｜动作=?｜形态=?｜液体=?｜描述=?
+类型 只能选一个：生产车间实拍、实验室实拍、仓库实拍、家里或厨房、手拿产品展示或桌面摆拍、办公室会议室、门店展厅、户外、人对镜头讲话、动画插画或电脑图、海报或纯文字图表、其他
+动作 只能选一个：投料倒料、称量、混合搅拌、过筛、制粒、压片、充填胶囊、压丸、封口封袋、装瓶、贴标、装盒装箱、清洗消毒、取样化验、按设备面板屏幕、手在机器上装料取料调试、机器自己在运转、设备静止没人动、人只看不动手、人站着走路或讲话、没有人也没有设备
+形态 只能选一个：粉末、颗粒、片剂、硬胶囊、软胶囊、液体、看不出
+液体 只能选一个：有配液罐或液体灌装、没有
+描述 用一句话写看到的人、设备和正在做的事。
+规则：
+1. 卡通、插画、三维渲染、电脑合成画面一律选动画插画或电脑图。
+2. 手拿着产品对镜头展示、桌上摆产品拍照，选手拿产品展示或桌面摆拍，即使背景像工厂。
+3. 人只是站着、走路、讲话、摆姿势、看镜头，动作选人站着走路或讲话；人看着设备但手没碰，选人只看不动手。
+4. 只有手正在碰物料、设备、样品，才选具体工序；不确定是哪道工序时，手碰机器选手在机器上装料取料调试，手点屏幕选按设备面板屏幕。
+5. 洗手、冲洗用的水和实验室小试剂瓶不算配液罐或液体灌装。
+6. 字幕、标题、水印和画面上的字都不看，不影响判断。"""
+FRAME_KEYS = ('类型', '动作', '形态', '液体', '描述')
+FRAME_SITES = ('生产车间', '实验室', '仓库实拍')
+FRAME_DISPLAY = ('手拿产品', '桌面摆拍')
+FRAME_NON_FACTORY = ('家里', '厨房', '办公室', '门店', '户外', '人对镜头', '动画', '海报', '纯文字')
+FRAME_IDLE = ('站着走路或讲话', '没有人也没有设备')
+FRAME_FORMS = {'粉末':'粉剂', '颗粒':'粉剂', '片剂':'片剂', '硬胶囊':'硬胶囊', '软胶囊':'软胶囊'}
+FRAME_STAGES = (('原料处理', ('投料', '称量', '混合', '过筛')), ('成型生产', ('制粒', '压片', '充填', '压丸')),
+                ('包装', ('封口', '装瓶', '贴标', '装盒')), ('清洗消毒', ('清洗',)), ('质量检验', ('取样',)),
+                ('设备操作', ('面板', '机器', '设备静止', '只看')))
+
+
+def parse_frame_answer(answer):
+    """Read the fixed-choice line; None for free-text (legacy 是/否) answers."""
+    text = ' '.join(str(answer or '').split())
+    parts = re.split(r'[｜|]', text)
+    if len(parts) < 2:
+        return None
+    fields = {}
+    for i, part in enumerate(parts[:len(FRAME_KEYS)]):
+        part = part.strip()
+        m = re.match(r'^(类型|动作|形态|液体|描述)\s*[=:：]\s*(.*)$', part)
+        if m: fields[m.group(1)] = m.group(2).strip()
+        else: fields.setdefault(FRAME_KEYS[i], part)
+    return fields if fields.get('类型') and fields.get('动作') else None
+
+
+def frame_verdict(answer):
+    """use / non_factory / liquid / idle for a fixed-choice answer; None for legacy answers."""
+    d = parse_frame_answer(answer)
+    if d is None: return None
+    kind, act, form = d.get('类型', ''), d.get('动作', ''), d.get('形态', '')
+    if any(x in kind for x in FRAME_NON_FACTORY): return 'non_factory'
+    if d.get('液体', '').startswith('有') or form.startswith('液体') or excluded_terms(d.get('描述', '')): return 'liquid'
+    if any(x in kind for x in FRAME_SITES) and act and not any(x in act for x in FRAME_IDLE): return 'use'
+    if any(x in kind for x in FRAME_DISPLAY) and any(form.startswith(x) for x in FRAME_FORMS): return 'use'
+    return 'idle'
+
+
+def frame_supports_production(answer):
+    """One frame of post-cleanup proof: a fixed-choice use frame, or a legacy answer starting 是."""
+    verdict = frame_verdict(answer)
+    return verdict == 'use' if verdict is not None else str(answer or '').strip().startswith('是')
+
+
+def enough_production(answers):
+    """Shot rule for dense frames: at least two usable frames and at least 40% of them."""
+    count = sum(frame_supports_production(x) for x in answers)
+    return count >= 2 and count >= .4 * len(answers)
+
+
+def _classify_fixed_choice(answers, factory_context):
+    n = len(answers)
+    parsed = [parse_frame_answer(x) for x in answers]
+    verdicts = [frame_verdict(x) for x in answers]
+    production = [i for i, v in enumerate(verdicts) if v == 'use']
+    non_factory = [i for i, v in enumerate(verdicts) if v == 'non_factory']
+    rejected = [i for i, v in enumerate(verdicts) if v == 'liquid']
+    observed = []
+    for i in production:
+        form = parsed[i].get('形态', '')
+        observed += [v for k, v in FRAME_FORMS.items() if form.startswith(k)] + _forms(parsed[i].get('描述', ''))
+    observed = list(dict.fromkeys(observed))
+    trusted = _trusted_forms(factory_context)
+    own = _owned_kind(factory_context)
+    forms = observed or trusted
+    if observed and trusted and not set(observed).intersection(trusted): forms = []
+    stages = []
+    for i in production:
+        act, kind = parsed[i].get('动作', ''), parsed[i].get('类型', '')
+        if any(x in kind for x in FRAME_DISPLAY): stages.append('成品展示'); continue
+        stages += [name for name, words in FRAME_STAGES if any(w in act for w in words)]
+    stages = list(dict.fromkeys(stages))
+    if n < 3: reason = '三帧观察不完整'
+    elif len(non_factory) * 3 >= n: reason = EXCLUDED_SCENE
+    elif len(rejected) * 3 >= n: reason = EXCLUDED_PRODUCT
+    elif not (len(production) >= 2 and len(production) >= .4 * n): reason = NO_ACTION
+    elif not (forms or own): reason = UNKNOWN_FORM
+    else: reason = '符合工厂生产范围'
+    return {'eligible':reason == '符合工厂生产范围', 'dosage_tags':forms, 'stage_tags':stages, 'process_tags':[],
+            'reason':reason, 'frames':[{'verdict':v, **(parsed[i] or {})} for i, v in enumerate(verdicts)],
+            'production_count':len(production), 'production_frames':production, 'rejected_frames':rejected,
+            'excluded_scene_frames':non_factory}
+
+
 def _describes_visible_action(text, action_words):
     """Read affirmative clauses independently of the model's overall answer."""
     for clause in re.split(r'[，,。；;！？!?]', text):
@@ -215,6 +318,9 @@ def _describes_visible_action(text, action_words):
 def classify_frames(answers, *, factory_context=None):
     """Judge three sampled frames independently, with a veto for visible exclusions."""
     answers = list(answers or [])
+    # Fixed-choice shots: a frame the model answered off-format counts as a frame without action.
+    if answers and sum(1 for x in answers if parse_frame_answer(x)) * 2 >= len(answers):
+        return _classify_fixed_choice(answers, factory_context)
     frames = [classify_scene(x, factory_context=factory_context) for x in answers]
     rejected = [i for i, x in enumerate(answers) if excluded_terms(x)]
     non_factory = [i for i, answer in enumerate(answers)

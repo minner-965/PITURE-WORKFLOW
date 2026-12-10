@@ -296,22 +296,28 @@ class V2FramingTest(unittest.TestCase):
             self.assertEqual(Path(result['shots'][0]['file']), b)
 
     def test_visual_confirmation_uses_one_prompt_and_checks_three_frames(self):
-        import network_shots
+        import network_shots, threading
+        from factory_product_scope import FRAME_QUESTION
+        lock = threading.Lock()
         class FakeModel:
             calls = []
             def caption_shots(self, ref, shots):
-                self.calls.append((ref['question'], shots))
-                return ['否，空镜头', '是，食品厂的硬胶囊经过装盒机，纸盒依次打开。', '是，食品厂的硬胶囊经过装盒机。']
+                with lock: self.calls.append((ref['question'], shots, ref.get('scale')))
+                if shots[0]['frame_time'] < .2:
+                    return ['类型=生产车间实拍｜动作=设备静止没人动｜形态=看不出｜液体=没有｜描述=空镜头']
+                return ['类型=生产车间实拍｜动作=装盒装箱｜形态=硬胶囊｜液体=没有｜描述=硬胶囊经过装盒机，纸盒依次打开']
             def close(self): pass
         item = {**self.item, 'text': '桌上的纸盒'}
         with patch.object(network_shots, 'DATA', self.root):
             first=network_shots.verify_visual('纸盒开合', [item], 1, FakeModel)
             self.assertEqual(first[0]['id'], item['id']);self.assertEqual(len(first[0]['visual_evidence']['answers']),3)
+            self.assertEqual(first[0]['stage_tags'], ['设备操作', '包装']);self.assertEqual(first[0]['dosage_tags'], ['硬胶囊'])
             self.assertEqual(network_shots.verify_visual('纸盒开合', [item], 1, FakeModel), first)
             self.assertEqual(network_shots.verify_visual('食品厂包装', [item], 1, FakeModel), first)
-        self.assertEqual(len(FakeModel.calls), 1)
+        frames = network_shots.frame_times(item['start'], item['end'])
+        self.assertEqual(len(FakeModel.calls), len(frames))  # one request per frame, then cached
+        self.assertTrue(all(call[0] == FRAME_QUESTION and len(call[1]) == 1 and call[2] == 768 for call in FakeModel.calls))
         self.assertNotIn('纸盒开合', FakeModel.calls[0][0])
-        self.assertTrue(all(len(call[1]) == 3 for call in FakeModel.calls))
         self.assertEqual(item['text'], '桌上的纸盒')
 
     def test_indexed_new_clip_and_owned_render_through_real_catalog(self):

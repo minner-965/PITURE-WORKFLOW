@@ -44,3 +44,16 @@ class ShotCleanupTests(unittest.TestCase):
   self.assertEqual(c.category('解说字幕'),'字幕')
   self.assertEqual(c.category('没法判断'),'不确定')
 if __name__=='__main__':unittest.main()
+
+
+class SentenceAnswerTest(unittest.TestCase):
+    def test_denying_sentences_map_to_tokens_and_doubt_does_not(self):
+        from shot_cleanup import canonical_answer, overlay_clear
+        q1='画面中是否还有文字、数字、品牌标识、水印或二维码？完全没有回答无字，否则回答有字。'
+        q2='画面是否有后期添加的字幕、标题、水印、标识、二维码、圆圈或箭头？仅在明确完全没有时回答无叠加，否则回答有或不确定。'
+        self.assertEqual(canonical_answer('画面中没有文字、数字、品牌标识、水印或二维码。', q1), '无字')
+        self.assertEqual(canonical_answer('画面中没有后期添加的字幕、标题、水印。', q2), '无叠加')
+        for doubtful in ('画面右下角有水印', '没有文字，但有一个标识', '可能没有文字', '有字'):
+            self.assertNotIn(canonical_answer(doubtful, q1), ('无字', '无叠加'))
+        self.assertTrue(overlay_clear(['无叠加', '无叠加', '有']))
+        self.assertFalse(overlay_clear(['有', '有', '无叠加']))

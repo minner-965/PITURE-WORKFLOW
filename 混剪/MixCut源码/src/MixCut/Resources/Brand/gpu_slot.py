@@ -12,7 +12,9 @@ import uuid
 
 from store import ROOT
 
-_local = threading.local()
+# One process is one GPU owner: worker threads of a batch share the slot their process holds.
+_held = {}
+_held_lock = threading.RLock()
 
 
 _BOOT_SLACK = 5.0     # boot time from uptime drifts by milliseconds; a lock can only predate boot by being stale
@@ -181,6 +183,35 @@ def held_by_other(folder=None):
     return pid != os.getpid() and owner_alive({**current, "pid": pid})
 
 
+def _queue(folder):
+    return Path(folder) / "显卡排队"
+
+
+def others_waiting(folder=None):
+    """True while a live process other than this one is queued for the GPU lock.
+    A long-running holder (the batch's shared vision model) checks this and steps aside."""
+    root = Path(os.environ.get("MIXCUT_MATRIX_WORKSPACE", ROOT))
+    queue = _queue(folder or os.environ.get("MIXCUT_GPU_BOARD", root / "矩阵制片/看板"))
+    try:
+        entries = list(queue.glob("*.json"))
+    except OSError:
+        return False
+    for entry in entries:
+        record = _read(entry)
+        if not isinstance(record, dict):
+            continue
+        try:
+            pid = int(record.get("pid"))
+        except (TypeError, ValueError):
+            continue
+        if pid == os.getpid():
+            continue
+        if owner_alive({**record, "pid": pid}):
+            return True
+        entry.unlink(missing_ok=True)
+    return False
+
+
 def yield_to_gpu_jobs(on_wait=None, interval=10):
     """Background queues (material intake, reference transcription) call this between items:
     they start new work only while nobody else holds the GPU, so film and face swap go first."""
@@ -196,9 +227,29 @@ def yield_to_gpu_jobs(on_wait=None, interval=10):
 def gpu_slot(owner, *, folder=None, on_wait=None, interval=2, wait_seconds=None):
     root = Path(os.environ.get("MIXCUT_MATRIX_WORKSPACE", ROOT))
     folder = Path(folder or os.environ.get("MIXCUT_GPU_BOARD", root / "矩阵制片/看板")).resolve()
-    held = _local.held = getattr(_local, "held", {})
+    held = _held
     folder.mkdir(parents=True, exist_ok=True)
     path = folder / "显卡占用.lock"
+    _held_lock.acquire()
+    try:
+        _acquire(owner, folder, path, held, on_wait, interval, wait_seconds)
+        held[path][1] += 1
+    finally:
+        _held_lock.release()
+    try:
+        yield
+    finally:
+        with _held_lock:
+            held[path][1] -= 1
+            if held[path][1] == 0:
+                record, _ = held.pop(path)
+                with _guard(folder):
+                    current = _read(path)
+                    if isinstance(current, dict) and current.get("token") == record["token"]:
+                        path.unlink(missing_ok=True)
+
+
+def _acquire(owner, folder, path, held, on_wait, interval, wait_seconds):
     if path not in held:
         record = {"owner": owner, "pid": os.getpid(), "started_at": datetime.now(timezone.utc).isoformat(),
                   "process_started": _process_started(os.getpid()), "boot_time": _boot_time(),
@@ -206,6 +257,7 @@ def gpu_slot(owner, *, folder=None, on_wait=None, interval=2, wait_seconds=None)
         with tempfile.NamedTemporaryFile(mode="w", dir=folder, encoding="utf-8", delete=False) as stage:
             json.dump(record, stage, ensure_ascii=False)
         staged = Path(stage.name)
+        marker = _queue(folder) / (record["token"] + ".json")
         try:
             notified = None
             timeout = os.environ.get("MIXCUT_GPU_WAIT_SECONDS") if wait_seconds is None else wait_seconds
@@ -222,6 +274,9 @@ def gpu_slot(owner, *, folder=None, on_wait=None, interval=2, wait_seconds=None)
                     else:
                         held[path] = [record, 0]
                         break
+                if not marker.exists() and (deadline is None or time.monotonic() < deadline):
+                    marker.parent.mkdir(parents=True, exist_ok=True)
+                    marker.write_text(json.dumps(record, ensure_ascii=False), encoding="utf-8")
                 label = current.get("owner", current.get("占用方", "其他任务")) if isinstance(current, dict) else "其他任务"
                 if on_wait and label != notified:
                     on_wait(f"显卡由{label}使用，正在排队")
@@ -231,14 +286,4 @@ def gpu_slot(owner, *, folder=None, on_wait=None, interval=2, wait_seconds=None)
                 time.sleep(interval)
         finally:
             staged.unlink(missing_ok=True)
-    held[path][1] += 1
-    try:
-        yield
-    finally:
-        held[path][1] -= 1
-        if held[path][1] == 0:
-            record, _ = held.pop(path)
-            with _guard(folder):
-                current = _read(path)
-                if isinstance(current, dict) and current.get("token") == record["token"]:
-                    path.unlink(missing_ok=True)
+            marker.unlink(missing_ok=True)

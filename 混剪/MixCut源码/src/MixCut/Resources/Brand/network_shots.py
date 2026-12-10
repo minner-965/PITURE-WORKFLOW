@@ -136,6 +136,49 @@ def discover(db, query, model_factory=None, limit_dirs=None, limit_shots=None, a
     return result, ('候选镜头缺少可用画面描述' if not result else '')
 
 
+FRAME_STEP = .5      # seconds between sampled frames across the whole shot
+FRAME_MAX = 12
+FRAME_SCALE = 768
+
+
+def frame_times(start, end):
+    """Dense frames from 5% to 95% of the shot: one every half second, 3 to 12 frames."""
+    start, end = float(start), float(end)
+    a, b = start + (end - start) * .05, start + (end - start) * .95
+    count = max(3, min(FRAME_MAX, int((b - a) / FRAME_STEP) + 1))
+    return [round(a + (b - a) * k / (count - 1), 3) for k in range(count)]
+
+
+def evidence_frames(production, count):
+    production = sorted(production)
+    if len(production) >= 3:
+        return [production[0], production[len(production) // 2], production[-1]]
+    keep = list(production)
+    for i in range(count):
+        if len(keep) == 3: break
+        if i not in keep: keep.append(i)
+    return sorted(keep)
+
+
+def _caption_parallel(model, request, times):
+    """Ask frame by frame on the shared server's parallel slots."""
+    from concurrent.futures import ThreadPoolExecutor
+    def one(t):
+        # One unreadable frame (e.g. a time just past the clip end) or a dropped connection
+        # costs that frame only; it is retried once, then left out.
+        for attempt in range(2):
+            try:
+                answer = model.caption_shots(request, [{'frame_time': t if not attempt else max(0., t - .1)}])
+                return answer[0] if answer else ''
+            except ValueError as exc:
+                if attempt:
+                    from model import progress
+                    progress(f'跳过读不出的一帧（{t:.2f} 秒）：' + str(exc)[:160])
+                    return ''
+    with ThreadPoolExecutor(max_workers=min(4, len(times))) as pool:
+        return list(pool.map(one, times))
+
+
 def verify_visual(query, items, length, model_factory=None, limit=None, *, shared_model=None, diagnostics=None):
     """Require object, action and food-production evidence in three frames."""
     requested = terms(query)
@@ -155,29 +198,41 @@ def verify_visual(query, items, length, model_factory=None, limit=None, *, share
     cache.execute('CREATE TABLE IF NOT EXISTS confirmations(sha TEXT, question TEXT, answer TEXT, PRIMARY KEY(sha,question))')
     try:
         for item in (viable[:limit] if limit is not None else viable):
-            from factory_product_scope import classify_frames, _owned_kind
-            question = (WAREHOUSE_QUESTION if _owned_kind(item.get('factory_context')) == '保税仓'
-                        else VISUAL_QUESTION)
+            from factory_product_scope import classify_frames, _owned_kind, FRAME_QUESTION
+            warehouse = _owned_kind(item.get('factory_context')) == '保税仓'
+            question = WAREHOUSE_QUESTION if warehouse else FRAME_QUESTION
+            times = (frame_times(item['start'], item['end']) if not warehouse else
+                     [item['start'] + (item['end'] - item['start']) * x for x in (.15, .5, .85)])
             question_key = question + '\n时间范围:' + repr((float(item['start']),float(item['end'])))
             row = cache.execute('SELECT answer FROM confirmations WHERE sha=? AND question=?', (item['sha'], question_key)).fetchone()
             parts = row[0].splitlines() if row else []
-            if len(parts) != 3 or not all(part.strip() for part in parts):
+            if len(parts) != len(times) or not all(part.strip() for part in parts):
                 if model is None:
                     model = model_factory()
-                duration = item['end'] - item['start']
-                frames = [{'frame_time': item['start'] + duration * fraction} for fraction in (.15, .5, .85)]
-                request = {'path': item['file'], 'question': question}
-                responses = model.caption_shots(request, frames)
-                parts = [' '.join(response.split()) for response in responses]
-                if len(parts) == 3 and all(parts):
+                request = {'path': item['file'], 'question': question,
+                           **({} if warehouse else {'scale': FRAME_SCALE, 'max_tokens': 160})}
+                responses = _caption_parallel(model, request, times)
+                pairs = [(t, ' '.join(str(r).split())) for t, r in zip(times, responses)]
+                if not warehouse and sum(1 for _, a in pairs if a) >= 3:
+                    pairs = [(t, a) for t, a in pairs if a]  # judge on the frames that were read
+                times = [t for t, _ in pairs]; parts = [a for _, a in pairs]
+                if len(parts) == len(times) and all(parts):
                     with cache:
                         cache.execute('INSERT OR REPLACE INTO confirmations VALUES(?,?,?)', (item['sha'], question_key, '\n'.join(parts)))
-            if len(parts) == 3 and all(parts):
+            if len(parts) == len(times) and all(parts):
                 scope = classify_frames(parts, factory_context=item.get('factory_context'))
                 if diagnostics is not None:
                     diagnostics.append({'answers':parts, 'scope':scope})
                 if not scope['eligible']: continue
-                return [{**item, 'dosage_tags': scope['dosage_tags'], 'stage_tags': scope['stage_tags'], 'process_tags': scope.get('process_tags', []), 'visual_evidence': {'question': question, 'frames': [item['start'] + (item['end'] - item['start']) * x for x in (.15, .5, .85)], 'answers': parts, 'scope': scope, 'frame_scopes': scope['frames']}}]
+                # Library proof keeps three frames (film QC and cleanup checks read three):
+                # the first, middle and last usable frames, padded with neighbours if only two.
+                keep = evidence_frames(scope.get('production_frames') or [], len(times))
+                proof_scope = classify_frames([parts[i] for i in keep], factory_context=item.get('factory_context'))
+                if not proof_scope['eligible']: continue
+                return [{**item, 'dosage_tags': scope['dosage_tags'], 'stage_tags': scope['stage_tags'], 'process_tags': scope.get('process_tags', []),
+                         'visual_evidence': {'question': question, 'frames': [times[i] for i in keep], 'answers': [parts[i] for i in keep],
+                                             'scope': proof_scope, 'frame_scopes': proof_scope['frames'],
+                                             'all_frames': times, 'all_answers': parts}}]
     finally:
         if shared_model is None and model is not None:
             model.close()

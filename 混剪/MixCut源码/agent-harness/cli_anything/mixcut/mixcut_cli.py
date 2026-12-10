@@ -312,9 +312,13 @@ def factory_split_shots(destination, group, ref_id, recover_existing):
 @click.option('--job', 'job_id', help='批次编号，可用于继续已有任务。')
 @click.option('--exclude-id', 'exclude_ids', multiple=True, help='本轮已尝试的作品ID，防止重复下载。')
 @click.option('--review-file', type=click.Path(exists=True,dir_okay=False), help='登记已逐镜复核的来源清单。')
-def factory_replenish(keywords, links, keyword_document, job_id, exclude_ids, review_file):
+@click.option('--smoke', is_flag=True, help='试跑：10 个固定镜头并行走完画面判断、去字和复查，至少 8 个通过才能开批次。')
+def factory_replenish(keywords, links, keyword_document, job_id, exclude_ids, review_file, smoke):
     """Search/download/vet food footage, or register a reviewed shot manifest."""
     require_supervisor()
+    if smoke:
+        run_studio({'action':'v2-material-smoke'})
+        return
     if not review_file and not exclude_ids:
         if not (keywords or links or keyword_document or job_id): raise click.UsageError('请提供关键词、抖音链接或关键词文档')
         request={'action':'v2-material-batch','keywords':keywords,'links':links,

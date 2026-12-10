@@ -1,6 +1,7 @@
 """Apply only individually reviewed, source-SHA-bound hard-caption crops."""
 import json, os
 from pathlib import Path
+from factory_product_scope import frame_supports_production, enough_production
 
 RULES = Path(os.environ.get('MIXCUT_SOURCE_CAPTION_RULES', Path(__file__).with_name('source_caption_rules.json')))
 
@@ -92,7 +93,7 @@ def verify_auto_cleanup(path, evidence):
             if inner.get('method')!='stream_copy' or abs(after['duration']-(end-start))>.1 or abs(after['duration']-float(evidence['output_duration']))>.1:
                 raise ValueError('选窗输出时长或方法无效')
             samples=evidence['sample_seconds']; graphics=evidence['window_graphics']
-            if len(samples)<3 or len(graphics)!=len(samples) or any(not str(x).strip().startswith('无叠加') for x in graphics):
+            if len(samples)<3 or len(graphics)!=len(samples) or not __import__('shot_cleanup').overlay_clear(graphics):
                 raise ValueError('选窗图形叠加检查不完整')
             if any(float(t)<0 or float(t)>=after['duration'] for t in samples) or any(float(b)<=float(a) for a,b in zip(samples,samples[1:])):
                 raise ValueError('选窗抽帧时间无效')
@@ -123,7 +124,7 @@ def verify_auto_cleanup(path, evidence):
                     elif item.get('decision')!='keep':raise ValueError('二维码候选处置未知')
         if evidence.get('classification') in ('maximum_clear_crop','vsr_inpaint','no_text'):
             graphics=evidence.get('graphics_after')
-            if not isinstance(graphics,list) or len(graphics)!=len(samples) or any(str(x).strip(' 。！!')!='无叠加' for x in graphics):
+            if not isinstance(graphics,list) or len(graphics)!=len(samples) or not __import__('shot_cleanup').overlay_clear(graphics):
                 raise ValueError('图形叠加复查证据不完整')
         if evidence.get('classification') in ('maximum_clear_crop','vsr_inpaint'):
             import tempfile
@@ -150,9 +151,9 @@ def verify_auto_cleanup(path, evidence):
                 if method!='vsr' or len(attempts)!=len(crops) or evidence.get('crop') is not None or proof.get('backend')!='VSR-STTN-CUDA':raise ValueError('VSR 路径或裁切顺序无效')
                 if (after['width'],after['height'])!=(before['width'],before['height']):raise ValueError('VSR 画幅异常')
                 if len(proof['frame_graphics'])!=proof['frame_count'] or any(x.get('status') not in ('absent','present') for x in proof['frame_graphics']):raise ValueError('逐帧图形观察不完整')
-                if len(proof['subject_before'])!=len(samples) or any(not str(x).strip().startswith('是') for x in proof['subject_before']):raise ValueError('源动作复查不完整')
+                if len(proof['subject_before'])!=len(samples) or not enough_production(proof['subject_before']):raise ValueError('源动作复查不完整')
                 if len(proof['quality_after'])!=len(samples) or any(str(x).strip(' 。！!')!='安全' for x in proof['quality_after']):raise ValueError('VSR 质量复查不完整')
-                if len(proof['subject_after'])!=len(samples) or any(not str(x).strip().startswith('是') for x in proof['subject_after']):raise ValueError('修补后生产动作复查不完整')
+                if len(proof['subject_after'])!=len(samples) or not enough_production(proof['subject_after']):raise ValueError('修补后生产动作复查不完整')
                 if len(proof['paired_comparisons'])!=len(samples) or any(str(x).strip(' 。！!')!='一致' for x in proof['paired_comparisons']):raise ValueError('修补前后同一时点对比未通过')
                 records=proof['vsr_frames']
                 if len(records)!=proof['frame_count'] or any(not x.get('outside_unchanged') or x.get('mode')!='sttn' or not x.get('device') or len(x.get('output_sha256',''))!=64 for x in records):raise ValueError('GPU 修补逐帧证据不完整')
@@ -169,7 +170,7 @@ def verify_auto_cleanup(path, evidence):
             for candidate,check in zip(candidates,checks):
                 if any(check.get(k)!=candidate.get(k) for k in ('frame','box','text','score')) or str(check.get('answer','')).strip(' 。！!，,')!='无字':raise ValueError('处理后文字候选未排除')
             if len(evidence['visual_after'])!=3 or any(not str(x).strip().startswith('无字') for x in evidence['visual_after']):raise ValueError('处理后视觉文字复查失败')
-            if len(evidence['subject_after'])!=3 or sum(str(x).strip().startswith('是') for x in evidence['subject_after'])<2:
+            if len(evidence['subject_after'])!=3 or sum(frame_supports_production(x) for x in evidence['subject_after'])<2:
                 raise ValueError('处理后生产动作复查不足两帧')
             blur=float(evidence['blur_output']);original=float(evidence['blur_source'])
             if not math.isfinite(blur) or not math.isfinite(original) or blur>20 or blur>max(original*1.30,original+2):raise ValueError('处理后清晰度不合格')

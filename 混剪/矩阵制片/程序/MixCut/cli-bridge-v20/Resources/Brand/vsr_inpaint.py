@@ -2,6 +2,10 @@
 
 See VSR运行时.md for pinned upstream, dependencies and limitations.
 """
+import sys as _sys
+from pathlib import Path as _Path
+# The VSR worker runs under an embedded Python whose ._pth file leaves the script folder off sys.path.
+if str(_Path(__file__).resolve().parent) not in _sys.path: _sys.path.insert(0, str(_Path(__file__).resolve().parent))
 from runtime_paths import path as runtime_path
 import hashlib
 import json, os, subprocess, sys

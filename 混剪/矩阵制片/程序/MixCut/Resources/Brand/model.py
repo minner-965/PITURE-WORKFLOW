@@ -57,9 +57,10 @@ class BenchmarkWriter:
     def close(self): self.writer.close()
 
 class Model:
-    def __init__(self, cpu_when_busy=False):
+    def __init__(self, cpu_when_busy=False, parallel=1):
         # cpu_when_busy: run the vision model on the CPU instead of waiting while another job holds the GPU.
         self.cpu_when_busy = cpu_when_busy
+        self.parallel = parallel
         self.opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))
         self.bridge = os.environ.get("MIXCUT_CONTENT_AI") == "native"
         self.vision = None
@@ -74,7 +75,8 @@ class Model:
         if not self.can_caption:
             return []
         if self.vision is None:
-            self.vision = Vision(self.opener, progress=progress, cpu_when_busy=self.cpu_when_busy)
+            self.vision = Vision(self.opener, progress=progress, cpu_when_busy=self.cpu_when_busy,
+                                 parallel=self.parallel)
         try:
             return self.vision.caption_shots(ref, shots)
         except (TimeoutError, subprocess.TimeoutExpired):
@@ -86,6 +88,18 @@ class Model:
             self.vision = None
             progress("本机视觉模型不可用，回退文本模式：" + str(error))
             return []
+
+    def start_vision(self):
+        """Start the vision server now (a shared batch model starts it once, under its own lock)."""
+        from benchmark_vision import Vision
+        if not self.can_caption:
+            return
+        if self.vision is None:
+            self.vision = Vision(self.opener, progress=progress, cpu_when_busy=self.cpu_when_busy,
+                                 parallel=self.parallel)
+        if self.vision.proc is None or self.vision.proc.poll() is not None:
+            self.vision.progress('正在启动本机视觉模型')
+            self.vision.start()
 
     def close(self):
         if self.vision:

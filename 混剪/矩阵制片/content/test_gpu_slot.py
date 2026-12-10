@@ -77,5 +77,43 @@ class GpuSlotTests(unittest.TestCase):
         self.acquire_quickly()  # owner gone: PID no longer exists
 
 
+    def test_threads_of_one_process_share_the_slot(self):
+        import threading
+        entered=[]
+        def inner():
+            with gpu_slot.gpu_slot("worker", folder=self.folder, wait_seconds=0):
+                entered.append(threading.current_thread().name)
+        with gpu_slot.gpu_slot("batch", folder=self.folder):
+            worker=threading.Thread(target=inner, name="w"); worker.start(); worker.join(5)
+            self.assertEqual(entered, ["w"]); self.assertTrue(self.lock.exists())
+        self.assertFalse(self.lock.exists())
+
+    def test_others_waiting_sees_live_queued_processes_only(self):
+        queue = self.folder / "显卡排队"; queue.mkdir()
+        mine = queue / "mine.json"; mine.write_text(json.dumps({"pid": os.getpid()}), encoding="utf-8")
+        self.assertFalse(gpu_slot.others_waiting(self.folder))
+        dead = queue / "dead.json"; dead.write_text(json.dumps({"pid": 4000000}), encoding="utf-8")
+        self.assertFalse(gpu_slot.others_waiting(self.folder)); self.assertFalse(dead.exists())
+        (queue / "other.json").write_text(json.dumps({"pid": self.other.pid}), encoding="utf-8")
+        self.assertTrue(gpu_slot.others_waiting(self.folder))
+
+    def test_a_blocked_waiter_is_listed_until_it_gives_up(self):
+        import threading
+        self.write()
+        errors = []
+        def wait():
+            try:
+                with gpu_slot.gpu_slot("waiter", folder=self.folder, wait_seconds=1.5, interval=0.1): pass
+            except TimeoutError as exc:
+                errors.append(exc)
+        waiter = threading.Thread(target=wait); waiter.start()
+        queue = self.folder / "显卡排队"; listed = False
+        for _ in range(50):
+            if list(queue.glob("*.json")): listed = True; break
+            time.sleep(0.05)
+        waiter.join(5)
+        self.assertTrue(listed); self.assertEqual(len(errors), 1)
+        self.assertEqual(list(queue.glob("*.json")), [])
+
 if __name__ == "__main__":
     unittest.main()
