@@ -3,3 +3,5 @@
 对比结果/
 keep.txt
 补传清单.txt
+__pycache__/
+*.pyc
