@@ -57,9 +57,12 @@ def tracked_files():
 
 
 def digest(path):
+    """SHA-256；文本文件（开头 8KB 没有 NUL 字节）先把 CRLF 换成 LF，换行符不同不算改动。"""
     h = hashlib.sha256()
-    text = path.suffix.lower() in TEXT_EXT
     with open(path, "rb") as f:
+        head = f.read(8192)
+        text = b"\0" not in head
+        f.seek(0)
         for chunk in iter(lambda: f.read(1 << 20), b""):
             h.update(chunk.replace(b"\r\n", b"\n") if text else chunk)
     return h.hexdigest()
@@ -134,12 +137,23 @@ def main():
                     new_dirs.append(f"{repo_rel}/{(rel_dir / entry.name).as_posix()}  （代码和配置文件 {label} 个）")
 
     def write(name, lines):
-        (out / name).write_text("\n".join(lines) + ("\n" if lines else ""), encoding="utf-8")
+        # utf-8-sig：带 BOM，PowerShell 的 Get-Content 才不会把中文显示成乱码
+        (out / name).write_text("\n".join(lines) + ("\n" if lines else ""), encoding="utf-8-sig")
 
     write("已改动.txt", changed)
     write("本机已删除.txt", gone)
     write("本机新增.txt", new_files)
     write("本机新目录.txt", new_dirs)
+
+    def group(lines, depth, top=40):
+        counts = {}
+        for line in lines:
+            key = "/".join(line.split("  （")[0].split("/")[:depth])
+            counts[key] = counts.get(key, 0) + 1
+        return [f"{n:6d}  {k}" for k, n in sorted(counts.items(), key=lambda kv: -kv[1])[:top]]
+
+    write("新增汇总.txt", ["== 本机新增的文件，按所在目录归类（前 40 个）"] + group(new_files, 6)
+          + ["", "== 本机新增的子文件夹，按上级目录归类（前 40 个）"] + group(new_dirs, 5))
     (out / "本机清单.jsonl").write_text("\n".join(json.dumps(m, ensure_ascii=False) for m in manifest) + "\n",
                                         encoding="utf-8")
     summary = [
