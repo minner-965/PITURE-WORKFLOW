@@ -32,6 +32,9 @@ MAX_BYTES = 5 * 1024 * 1024
 COUNT_CAP = 5000
 
 # 仓库目录 -> 本机目录（相对 --source；以 @ 开头的相对 --animateswap）
+# 仓库里有意改过、不能被本机版本覆盖的文件
+KEEP_REPO_VERSION = {"换脸/AnimateSwap/README.md"}
+
 MAP = [
     ("混剪/矩阵制片", "矩阵制片"),
     ("混剪/MixCut源码", "WHFactory/project/work/mixcut-windows-main"),
@@ -78,12 +81,15 @@ def main():
     ap.add_argument("--source", default=r"F:\codex")
     ap.add_argument("--animateswap", default=r"D:\AnimateSwap")
     ap.add_argument("--out", default=str(ROOT / "对比结果"))
+    ap.add_argument("--apply-changed", action="store_true",
+                    help="把“已改动”的文件从本机复制进仓库克隆（只覆盖仓库里的旧版本，本机原文件不动）")
     args = ap.parse_args()
 
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
     changed, gone, new_files, new_dirs, manifest, unmapped = [], [], [], [], [], []
     compared = 0
+    to_copy = []
     pairs = []
     for repo_rel, src_rel in MAP:
         src = Path(args.animateswap) if src_rel == "@" else Path(args.source) / src_rel
@@ -118,6 +124,8 @@ def main():
                 manifest.append({"path": shown, "size": s.stat().st_size, "sha256": digest_src})
                 if digest_src != digest(here / name):
                     changed.append(f"{shown}  （本机 {s.stat().st_size} 字节）")
+                    if shown not in KEEP_REPO_VERSION:
+                        to_copy.append((s, here / name))
             if not src_dir.is_dir():
                 continue
             for entry in sorted(src_dir.iterdir()):
@@ -166,6 +174,12 @@ def main():
     write("摘要.txt", summary)
     print("\n".join(summary))
     print(f"详细结果在 {out}")
+    if args.apply_changed:
+        import shutil
+        for src_file, repo_file in to_copy:
+            shutil.copy2(src_file, repo_file)
+        print(f"已把 {len(to_copy)} 个本机更新过的文件复制进仓库（跳过 {len(changed) - len(to_copy)} 个保留仓库版本的）。")
+        print("下一步：git add -u ; git commit -m \"同步本机更新\" ; git push")
 
 
 if __name__ == "__main__":
